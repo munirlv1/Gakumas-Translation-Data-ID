@@ -13,21 +13,21 @@
       "stepNumber": 1,
       "tutorialStep": 5,
       "stepType": "ProduceStepType_LessonVisualNormal",
-      "name": "Visual Lesson"
+      "name": "Lesson Visual"
     },
     {
       "tutorialType": "TutorialType_GameStart",
       "stepNumber": 2,
       "tutorialStep": 8,
       "stepType": "ProduceStepType_LessonDanceNormal",
-      "name": "Dance Lesson"
+      "name": "Lesson Dance"
     },
     {
       "tutorialType": "TutorialType_GameStart",
       "stepNumber": 3,
       "tutorialStep": 10,
       "stepType": "ProduceStepType_Refresh",
-      "name": "Rest"
+      "name": "Istirahat"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -41,21 +41,21 @@
       "stepNumber": 1,
       "tutorialStep": 5,
       "stepType": "ProduceStepType_LessonDanceNormal",
-      "name": "Dance Lesson"
+      "name": "Lesson Dance"
     },
     {
       "tutorialType": "TutorialType_GameStart",
       "stepNumber": 2,
       "tutorialStep": 8,
       "stepType": "ProduceStepType_LessonVisualNormal",
-      "name": "Visual Lesson"
+      "name": "Lesson Visual"
     },
     {
       "tutorialType": "TutorialType_GameStart",
       "stepNumber": 3,
       "tutorialStep": 10,
       "stepType": "ProduceStepType_Refresh",
-      "name": "Rest"
+      "name": "Istirahat"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -69,21 +69,21 @@
       "stepNumber": 1,
       "tutorialStep": 5,
       "stepType": "ProduceStepType_LessonDanceNormal",
-      "name": "Dance Lesson"
+      "name": "Lesson Dance"
     },
     {
       "tutorialType": "TutorialType_GameStart",
       "stepNumber": 2,
       "tutorialStep": 8,
       "stepType": "ProduceStepType_LessonVocalNormal",
-      "name": "Vocal Lesson"
+      "name": "Lesson Vocal"
     },
     {
       "tutorialType": "TutorialType_GameStart",
       "stepNumber": 3,
       "tutorialStep": 10,
       "stepType": "ProduceStepType_Refresh",
-      "name": "Rest"
+      "name": "Istirahat"
     },
     {
       "tutorialType": "TutorialType_GameStart",

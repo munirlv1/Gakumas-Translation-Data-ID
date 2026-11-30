@@ -9,122 +9,122 @@
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_BeforeFinalLessonHard",
-      "title": "Start of the final exam lesson!"
+      "title": "Mulainya Lesson ujian final!"
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_BeforeMid1LessonHard",
-      "title": "Start of the final exam lesson!"
+      "title": "Mulainya Lesson ujian final!"
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_BeforeMid2LessonHard",
-      "title": "Start of the final exam lesson!"
+      "title": "Mulainya Lesson ujian final!"
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_BeforeFinalAuditionRefresh",
-      "title": "The day before the final exam"
+      "title": "Sehari sebelum ujian final"
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_BeforeMid1AuditionRefresh",
-      "title": "The day before the mid-term exam"
+      "title": "Sehari sebelum ujian tengah"
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_BeforeMid2AuditionRefresh",
-      "title": "The day before the mid-term exam"
+      "title": "Sehari sebelum ujian tengah"
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_Opening",
-      "title": "Regular performance \"Hajime\""
+      "title": "Pertunjukan reguler \"Hajime\""
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultTrueEnd",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultA",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultB",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultC",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultFailedFinal",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultFailedMid1",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_FirstStar",
       "type": "ProduceAdvType_ProduceResultFailedMid2",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeFinalLessonHard",
-      "title": "Start of the final exam lesson!"
+      "title": "Mulainya Lesson ujian final!"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeMid1LessonHard",
-      "title": "Start of the final exam lesson!"
+      "title": "Mulainya Lesson ujian final!"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeMid2LessonHard",
-      "title": "Start of the final exam lesson!"
+      "title": "Mulainya Lesson ujian final!"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeFinalAuditionRefresh",
-      "title": "The day before the final audition"
+      "title": "Sehari sebelum audition final"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeMid1AuditionRefresh",
-      "title": "The day before the 1st audition"
+      "title": "Sehari sebelum audition ke-1"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeMid2AuditionRefresh",
-      "title": "The day before the 2nd audition"
+      "title": "Sehari sebelum audition ke-2"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeFinalAuditionSelect",
-      "title": "Final audition selection"
+      "title": "Pilihan audition final"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeMid1AuditionSelect",
-      "title": "1st audition selection"
+      "title": "Pilihan audition ke-1"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_BeforeMid2AuditionSelect",
-      "title": "2nd audition selection"
+      "title": "Pilihan audition ke-2"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_StepSkip",
-      "title": "Let's take a rest today"
+      "title": "Ayo istirahat hari ini"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
@@ -134,37 +134,37 @@
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultTrueEnd",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultA",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultB",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultC",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultFailedFinal",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultFailedMid1",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "type": "ProduceAdvType_ProduceResultFailedMid2",
-      "title": "The final results are..."
+      "title": "Hasil akhirnya..."
     }
   ]
 }

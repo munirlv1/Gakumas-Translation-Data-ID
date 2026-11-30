@@ -73,7 +73,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "from the deck or discard pile "
+          "text": "dari deck atau discard pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -98,7 +98,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Top 3 Active Skill Cards from the Deck "
+          "text": "Top 3 Active Skill Cards dari Deck "
         }
       ]
     },
@@ -113,7 +113,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Hand "
+          "text": "Di Tangan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -138,7 +138,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -173,7 +173,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skills other than excluded "
+          "text": "Skill selain yang di-exclude "
         }
       ]
     },
@@ -233,7 +233,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Cards in Deck "
+          "text": "Skill Card di Deck "
         }
       ]
     },
@@ -263,7 +263,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -288,7 +288,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -298,7 +298,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -308,7 +308,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-0_023",
-          "text": "Steps Basics "
+          "text": "Dasar Langkah "
         }
       ]
     },
@@ -323,7 +323,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -333,7 +333,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -343,7 +343,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-0_023",
-          "text": "Steps Basics "
+          "text": "Dasar Langkah "
         }
       ]
     },
@@ -358,7 +358,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -368,7 +368,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -378,7 +378,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-0_027",
-          "text": "Performance Basics "
+          "text": "Dasar Penampilan "
         }
       ]
     },
@@ -393,7 +393,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -403,7 +403,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -413,7 +413,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-0_027",
-          "text": "Performance Basics "
+          "text": "Dasar Penampilan "
         }
       ]
     },
@@ -428,7 +428,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -438,7 +438,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -448,7 +448,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-0_032",
-          "text": "Fan Service Basics "
+          "text": "Dasar Fan Service "
         }
       ]
     },
@@ -463,7 +463,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -473,7 +473,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -483,7 +483,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-0_032",
-          "text": "Fan Service Basics "
+          "text": "Dasar Fan Service "
         }
       ]
     },
@@ -498,7 +498,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -508,7 +508,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -518,7 +518,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-0_039",
-          "text": "Sense of Distance Basics "
+          "text": "Dasar Jarak "
         }
       ]
     },
@@ -533,7 +533,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-act-0_001",
-          "text": "Appeal Basics "
+          "text": "Dasar Appeal "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -543,7 +543,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -568,7 +568,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-men-0_003",
-          "text": "Expression Basics "
+          "text": "Dasar Ekspresi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -593,7 +593,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-men-0_003",
-          "text": "Expression Basics "
+          "text": "Dasar Ekspresi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -603,7 +603,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -613,7 +613,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-0_023",
-          "text": "Steps Basics "
+          "text": "Dasar Langkah "
         }
       ]
     },
@@ -628,7 +628,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-men-0_003",
-          "text": "Expression Basics "
+          "text": "Dasar Ekspresi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -638,7 +638,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -648,7 +648,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-0_039",
-          "text": "Sense of Distance Basics "
+          "text": "Dasar Jarak "
         }
       ]
     },
@@ -663,7 +663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-men-0_003",
-          "text": "Expression Basics "
+          "text": "Dasar Ekspresi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -673,7 +673,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -683,7 +683,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-0_039",
-          "text": "Sense of Distance Basics "
+          "text": "Dasar Jarak "
         }
       ]
     },
@@ -698,7 +698,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-men-0_003",
-          "text": "Expression Basics "
+          "text": "Dasar Ekspresi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -708,7 +708,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -718,7 +718,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-0_048",
-          "text": "Speech Basics "
+          "text": "Dasar Bicara "
         }
       ]
     },
@@ -733,7 +733,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-00-men-0_003",
-          "text": "Expression Basics "
+          "text": "Dasar Ekspresi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -743,7 +743,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -753,7 +753,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-0_048",
-          "text": "Speech Basics "
+          "text": "Dasar Bicara "
         }
       ]
     },
@@ -778,7 +778,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -803,7 +803,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -828,7 +828,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -873,7 +873,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -898,7 +898,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -943,7 +943,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -968,7 +968,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -993,7 +993,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1018,7 +1018,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1043,7 +1043,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1058,7 +1058,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Idol-exclusive skill cards "
+          "text": "Skill card khusus idol "
         }
       ]
     },
@@ -1073,7 +1073,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-ido-3_211",
-          "text": "Burning Blue Flames "
+          "text": "Api Biru yang Membara "
         }
       ]
     },
@@ -1103,7 +1103,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_084",
-          "text": "Beyond the Crossing "
+          "text": "Di Balik Perlintasan "
         }
       ]
     },
@@ -1118,7 +1118,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_116",
-          "text": "Rock-Paper-Scissors "
+          "text": "Batu-Gunting-Kertas "
         }
       ]
     },
@@ -1133,7 +1133,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_135",
-          "text": "Towards the sun "
+          "text": "Menuju Matahari "
         }
       ]
     },
@@ -1148,7 +1148,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_144",
-          "text": "Decorate Magic "
+          "text": "Hiasan Magic "
         }
       ]
     },
@@ -1163,7 +1163,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_163",
-          "text": "Overflowing Feelings "
+          "text": "Perasaan Meluap "
         }
       ]
     },
@@ -1178,7 +1178,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_175",
-          "text": "Always by your side "
+          "text": "Selalu di Sisimu "
         }
       ]
     },
@@ -1193,7 +1193,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_197",
-          "text": "Reaching out my hand "
+          "text": "Ulurkan Tanganku "
         }
       ]
     },
@@ -1208,7 +1208,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_245",
-          "text": "I Am the Wind!"
+          "text": "Akulah Angin!"
         }
       ]
     },
@@ -1223,7 +1223,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -1238,7 +1238,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Cards in the Deck or Discard Pile "
+          "text": "3 Active Skill Card teratas dari Deck "
         }
       ]
     },
@@ -1253,7 +1253,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In the Deck or Discard Pile "
+          "text": "Di Deck atau Discard Pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1288,7 +1288,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "from the deck or discard pile "
+          "text": "dari deck atau discard pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1308,7 +1308,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1323,7 +1323,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In the Deck or Discard Pile "
+          "text": "Di Deck atau Discard Pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1343,7 +1343,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1358,7 +1358,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "from the deck or discard pile "
+          "text": "dari deck atau discard pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1378,7 +1378,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1393,7 +1393,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "1 Unique Idol Skill Card from the Deck or Discard Pile "
+          "text": "Skill Card di Deck atau Discard Pile "
         }
       ]
     },
@@ -1408,7 +1408,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In the Deck or Discard Pile "
+          "text": "Di Deck atau Discard Pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1418,7 +1418,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_209",
-          "text": "The Now as a Result "
+          "text": "Sekarang sebagai Hasil "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1443,7 +1443,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "from the deck or discard pile "
+          "text": "dari deck atau discard pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1468,7 +1468,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "1 Skill Card from the Deck "
+          "text": "1 Skill Card dari Deck "
         }
       ]
     },
@@ -1483,7 +1483,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card at the Top of the Deck "
+          "text": "1 Skill Card unik Idol dari Deck atau Discard Pile "
         }
       ]
     },
@@ -1498,7 +1498,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Top 5 Skill Cards from the Deck "
+          "text": "Top 5 Skill Cards dari Deck "
         }
       ]
     },
@@ -1513,7 +1513,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Hand "
+          "text": "Di Tangan "
         }
       ]
     },
@@ -1528,7 +1528,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "1 Skill Card in Hand "
+          "text": "1 Skill Card di Tangan "
         }
       ]
     },
@@ -1543,7 +1543,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "2 Skill Cards in Hand "
+          "text": "2 Skill Card di Tangan "
         }
       ]
     },
@@ -1558,7 +1558,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "3 Skill Cards in Hand "
+          "text": "3 Skill Card di Tangan "
         }
       ]
     },
@@ -1573,7 +1573,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Hand "
+          "text": "Di Tangan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1598,7 +1598,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In hand "
+          "text": "Di tangan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1608,7 +1608,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-ido-3_213",
-          "text": "Natural Charm "
+          "text": "Pesona Alami "
         }
       ]
     },
@@ -1623,7 +1623,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Hold",
-          "text": "On Hold "
+          "text": "Ditahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1633,7 +1633,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Cards in "
+          "text": "Skill Card di "
         }
       ]
     },
@@ -1648,7 +1648,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Hold",
-          "text": "On Hold "
+          "text": "Ditahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1658,7 +1658,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "2 Skill Cards in "
+          "text": "2 Skill Card di "
         }
       ]
     },
@@ -1673,7 +1673,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Hold",
-          "text": "On Hold "
+          "text": "Ditahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1703,7 +1703,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -1718,7 +1718,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Cards in Exclusion "
+          "text": "Skill Card di Exclusion "
         }
       ]
     },
@@ -1733,7 +1733,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1743,7 +1743,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-ido-3_249",
-          "text": "You're My Prey"
+          "text": "Kamu Buruanku"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1768,7 +1768,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1803,7 +1803,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "1 Unique Idol Skill Card in Exclusion "
+          "text": "1 Skill Card unik Idol di Exclusion "
         }
       ]
     },
@@ -1818,7 +1818,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards in Exclusion with stamina cost of 4 or higher "
+          "text": "1 Skill Card dari Deck "
         }
       ]
     },
@@ -1833,7 +1833,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1843,7 +1843,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-ido-3_164",
-          "text": "Birth of a Dark Hero "
+          "text": "Lahirnya Pahlawan Gelap "
         }
       ]
     },
@@ -1858,7 +1858,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1868,7 +1868,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-ido-3_104",
-          "text": "Flying Once Again "
+          "text": "Terbang Lagi "
         }
       ]
     },
@@ -1883,7 +1883,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1893,7 +1893,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-ido-3_190",
-          "text": "Surpass Me (Beyond) "
+          "text": "Lebihilah Aku (Beyond) "
         }
       ]
     },
@@ -1908,7 +1908,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Exclusion "
+          "text": "Di Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1918,7 +1918,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_144",
-          "text": "Decorate Magic "
+          "text": "Hiasan Magic "
         }
       ]
     },
@@ -1948,7 +1948,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In the Deck or Discard Pile "
+          "text": "Di Deck atau Discard Pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -1983,7 +1983,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In Hand "
+          "text": "Di Tangan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -2038,7 +2038,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Random in hand"
+          "text": "Acak di tangan"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -2103,7 +2103,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skills other than excluded "
+          "text": "Skill selain yang di-exclude "
         }
       ]
     },
@@ -2118,7 +2118,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Exists outside of Exclusion "
+          "text": "Ada di luar Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -2128,7 +2128,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-ido-3_146",
-          "text": "Mild Fever Nostalgia"
+          "text": "Nostalgia Demam Ringan"
         }
       ]
     },
@@ -2258,7 +2258,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with Stamina Cost of 6 or More "
+          "text": "Skill Card teratas di Deck "
         }
       ]
     },
@@ -2288,7 +2288,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_002",
-          "text": "Light Footsteps "
+          "text": "Langkah Ringan "
         }
       ]
     },
@@ -2318,7 +2318,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_023",
-          "text": "Go with the flow "
+          "text": "Ikuti Arus "
         }
       ]
     },
@@ -2333,7 +2333,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-3_006",
-          "text": "National Idol "
+          "text": "Idol Nasional "
         }
       ]
     },
@@ -2363,7 +2363,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_031",
-          "text": "Cheer Up! "
+          "text": "Semangat! "
         }
       ]
     },
@@ -2378,7 +2378,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_032",
-          "text": "Reminiscing Laughter "
+          "text": "Tawa Kenangan "
         }
       ]
     },
@@ -2448,7 +2448,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2473,7 +2473,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2498,7 +2498,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2523,7 +2523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2548,7 +2548,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2563,7 +2563,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ExamParameterBuffMultiplePerTurn",
-          "text": "Excellent shape "
+          "text": "Excellent Shape "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2573,7 +2573,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2598,7 +2598,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2623,7 +2623,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2648,7 +2648,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2673,7 +2673,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2688,7 +2688,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ExamStaminaRecoverFix",
-          "text": "Stamina Recovery "
+          "text": "Recovery Stamina "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2698,7 +2698,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -2713,7 +2713,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Idol-exclusive skill cards "
+          "text": "Skill card khusus idol "
         }
       ]
     },
@@ -2728,7 +2728,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Self "
+          "text": "Diri Sendiri "
         }
       ]
     },
@@ -2743,7 +2743,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards with an original stamina cost of 4 or higher "
+          "text": "5 Skill Card teratas dari Deck "
         }
       ]
     },
@@ -2758,7 +2758,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-ido-1_058",
-          "text": "First Reward "
+          "text": "Hadiah Pertama "
         }
       ]
     },
@@ -2803,7 +2803,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_034",
-          "text": "Production Plan "
+          "text": "Rencana Produce "
         }
       ]
     },
@@ -2818,7 +2818,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_028",
-          "text": "Casual Chat "
+          "text": "Obrolan Santai "
         }
       ]
     },
@@ -2833,7 +2833,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_052",
-          "text": "Sunbathing "
+          "text": "Berjemur "
         }
       ]
     },
@@ -2863,7 +2863,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-1_049",
-          "text": "Pleasant Surprise "
+          "text": "Kejutan Menyenangkan "
         }
       ]
     },
@@ -2878,7 +2878,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card in Hand (R) "
+          "text": "Skill Card di Tangan (R) "
         }
       ]
     },
@@ -2908,7 +2908,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "2 Random Skill Cards in Hand (R) "
+          "text": "2 Skill Card acak di Tangan (R) "
         }
       ]
     },
@@ -2923,7 +2923,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (R, SR) that are excluded "
+          "text": "Skill Card di Exclusion dengan biaya Stamina 4 atau lebih "
         }
       ]
     },
@@ -2938,7 +2938,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card (R or higher) "
+          "text": "Skill Card (R atau lebih) "
         }
       ]
     },
@@ -2968,7 +2968,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -2983,7 +2983,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -2998,7 +2998,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -3013,7 +3013,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -3028,7 +3028,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -3043,7 +3043,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill Card with \"Basic\" in its Name "
+          "text": "Skill Card yang namanya ada \"Basic\" "
         }
       ]
     },
@@ -3058,7 +3058,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ExamCardCreateId",
-          "text": "Generate "
+          "text": "Hasilkan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3083,7 +3083,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ExamCardCreateId",
-          "text": "Generate "
+          "text": "Hasilkan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3123,7 +3123,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SR) in Exclusion "
+          "text": "Skill Card (SR) di Exclusion "
         }
       ]
     },
@@ -3138,7 +3138,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SR, SSR) in Exclusion "
+          "text": "Skill Card (SR, SSR) di Exclusion "
         }
       ]
     },
@@ -3168,7 +3168,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SSR) "
+          "text": "Skill card (SSR) "
         }
       ]
     },
@@ -3183,7 +3183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SSR) in the deck or discard pile "
+          "text": "Skill Card (SSR) di deck atau discard pile "
         }
       ]
     },
@@ -3198,7 +3198,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SSR) in Exclusion "
+          "text": "Skill Card (SSR) di Exclusion "
         }
       ]
     },
@@ -3213,7 +3213,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SSR) "
+          "text": "Skill card (SSR) "
         }
       ]
     },
@@ -3228,7 +3228,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "3 random Skill Cards (SSR) from the deck or discard pile "
+          "text": "3 Skill Card (SSR) acak dari deck atau discard pile "
         }
       ]
     },
@@ -3243,7 +3243,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards (SSR) "
+          "text": "Skill card (SSR) "
         }
       ]
     },
@@ -3273,7 +3273,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Self "
+          "text": "Diri Sendiri "
         }
       ]
     },
@@ -3288,7 +3288,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Self "
+          "text": "Diri Sendiri "
         }
       ]
     },
@@ -3318,7 +3318,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_002",
-          "text": "Light Footsteps "
+          "text": "Langkah Ringan "
         }
       ]
     },
@@ -3348,7 +3348,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_023",
-          "text": "Go with the flow "
+          "text": "Ikuti Arus "
         }
       ]
     },
@@ -3363,7 +3363,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-3_006",
-          "text": "National Idol "
+          "text": "Idol Nasional "
         }
       ]
     },
@@ -3393,7 +3393,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_032",
-          "text": "Reminiscing Laughter "
+          "text": "Tawa Kenangan "
         }
       ]
     },
@@ -3448,7 +3448,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3473,7 +3473,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3498,7 +3498,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3523,7 +3523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3548,7 +3548,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3563,7 +3563,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ExamParameterBuffMultiplePerTurn",
-          "text": "Excellent shape "
+          "text": "Excellent Shape "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3573,7 +3573,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3598,7 +3598,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3623,7 +3623,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3648,7 +3648,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3663,7 +3663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ExamStaminaRecoverFix",
-          "text": "Stamina Recovery "
+          "text": "Recovery Stamina "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3673,7 +3673,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cards "
+          "text": "card "
         }
       ]
     },
@@ -3688,7 +3688,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Idol-exclusive skill cards "
+          "text": "Skill card khusus idol "
         }
       ]
     },
@@ -3718,7 +3718,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_002",
-          "text": "Light Footsteps "
+          "text": "Langkah Ringan "
         }
       ]
     },
@@ -3733,7 +3733,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_019",
-          "text": "Charm"
+          "text": "Pesona"
         }
       ]
     },
@@ -3748,7 +3748,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_020",
-          "text": "High-Five"
+          "text": "Tos"
         }
       ]
     },
@@ -3763,7 +3763,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_021",
-          "text": "Talk Time"
+          "text": "Waktu Ngobrol"
         }
       ]
     },
@@ -3793,7 +3793,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_023",
-          "text": "Go with the flow "
+          "text": "Ikuti Arus "
         }
       ]
     },
@@ -3823,7 +3823,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_068",
-          "text": "Course Correction"
+          "text": "Koreksi Arah"
         }
       ]
     },
@@ -3853,7 +3853,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-1_074",
-          "text": "Pacing"
+          "text": "Atur Ritme"
         }
       ]
     },
@@ -3868,7 +3868,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_001",
-          "text": "Cheering"
+          "text": "Sorakan"
         }
       ]
     },
@@ -3883,7 +3883,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_002",
-          "text": "Starting Dash"
+          "text": "Dash Awal"
         }
       ]
     },
@@ -3898,7 +3898,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_003",
-          "text": "Signature Pose"
+          "text": "Pose Andalan"
         }
       ]
     },
@@ -3928,7 +3928,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_031",
-          "text": "Passion Turn"
+          "text": "Turn Semangat"
         }
       ]
     },
@@ -3943,7 +3943,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_032",
-          "text": "Standout Performance"
+          "text": "Penampilan Menonjol"
         }
       ]
     },
@@ -3958,7 +3958,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_033",
-          "text": "Leap"
+          "text": "Lompatan"
         }
       ]
     },
@@ -3973,7 +3973,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_042",
-          "text": "Blessing"
+          "text": "Berkah"
         }
       ]
     },
@@ -3988,7 +3988,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_059",
-          "text": "Position Check"
+          "text": "Cek Posisi"
         }
       ]
     },
@@ -4003,7 +4003,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_061",
-          "text": "Unstoppable Momentum"
+          "text": "Momentum Tak Terbendung"
         }
       ]
     },
@@ -4033,7 +4033,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-act-2_113",
-          "text": "Impulse"
+          "text": "Impuls"
         }
       ]
     },
@@ -4048,7 +4048,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-ido-3_213",
-          "text": "Natural Charm "
+          "text": "Pesona Alami "
         }
       ]
     },
@@ -4063,7 +4063,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_008",
-          "text": "Deep Breath"
+          "text": "Tarik Napas Dalam"
         }
       ]
     },
@@ -4078,7 +4078,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_024",
-          "text": "Sense of Balance"
+          "text": "Keseimbangan"
         }
       ]
     },
@@ -4093,7 +4093,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_025",
-          "text": "Optimistic"
+          "text": "Optimis"
         }
       ]
     },
@@ -4108,7 +4108,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_026",
-          "text": "Competitive Drive"
+          "text": "Dorongan Kompetitif"
         }
       ]
     },
@@ -4123,7 +4123,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_034",
-          "text": "A Breath"
+          "text": "Satu Tarikan Napas"
         }
       ]
     },
@@ -4138,7 +4138,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-1_091",
-          "text": "Stability"
+          "text": "Stabilitas"
         }
       ]
     },
@@ -4153,7 +4153,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_011",
-          "text": "Spotlight"
+          "text": "Sorot Lampu"
         }
       ]
     },
@@ -4168,7 +4168,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_034",
-          "text": "Production Plan "
+          "text": "Rencana Produce "
         }
       ]
     },
@@ -4183,7 +4183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_035",
-          "text": "Quiet Will"
+          "text": "Kehendak Tenang"
         }
       ]
     },
@@ -4198,7 +4198,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_036",
-          "text": "Starting Signal"
+          "text": "Sinyal Mulai"
         }
       ]
     },
@@ -4213,7 +4213,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_037",
-          "text": "Presence"
+          "text": "Kehadiran"
         }
       ]
     },
@@ -4228,7 +4228,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_038",
-          "text": "Power of Wish"
+          "text": "Kekuatan Harapan"
         }
       ]
     },
@@ -4243,7 +4243,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_039",
-          "text": "Insight"
+          "text": "Wawasan"
         }
       ]
     },
@@ -4258,7 +4258,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_040",
-          "text": "Willpower"
+          "text": "Tekad"
         }
       ]
     },
@@ -4273,7 +4273,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_041",
-          "text": "Path to Success"
+          "text": "Jalan Menuju Sukses"
         }
       ]
     },
@@ -4288,7 +4288,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_043",
-          "text": "Big Cheer"
+          "text": "Sorakan Besar"
         }
       ]
     },
@@ -4303,7 +4303,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-01-men-2_104",
-          "text": "Mental Focus"
+          "text": "Fokus Mental"
         }
       ]
     },
@@ -4318,7 +4318,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_003",
-          "text": "Clapping"
+          "text": "Tepuk Tangan"
         }
       ]
     },
@@ -4333,7 +4333,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_004",
-          "text": "Energetic Greeting"
+          "text": "Sapaan Ceria"
         }
       ]
     },
@@ -4348,7 +4348,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_027",
-          "text": "Good Morning Again"
+          "text": "Selamat Pagi Lagi"
         }
       ]
     },
@@ -4363,7 +4363,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_028",
-          "text": "Casual Chat "
+          "text": "Obrolan Santai "
         }
       ]
     },
@@ -4378,7 +4378,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_029",
-          "text": "Just a Little More"
+          "text": "Sedikit Lagi"
         }
       ]
     },
@@ -4393,7 +4393,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_037",
-          "text": "Daydreaming"
+          "text": "Melamun"
         }
       ]
     },
@@ -4408,7 +4408,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_070",
-          "text": "Lucky Charm Miracle"
+          "text": "Keajaiban Jimat"
         }
       ]
     },
@@ -4423,7 +4423,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-1_071",
-          "text": "Reckless"
+          "text": "Nekat"
         }
       ]
     },
@@ -4438,7 +4438,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_044",
-          "text": "Angelic Smile"
+          "text": "Senyum Malaikat"
         }
       ]
     },
@@ -4453,7 +4453,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_045",
-          "text": "Heart Signal"
+          "text": "Sinyal Hati"
         }
       ]
     },
@@ -4468,7 +4468,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_046",
-          "text": "Lovely Wink"
+          "text": "Kedipan Manis"
         }
       ]
     },
@@ -4483,7 +4483,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_047",
-          "text": "Gratitude"
+          "text": "Rasa Syukur"
         }
       ]
     },
@@ -4498,7 +4498,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_048",
-          "text": "Shining"
+          "text": "Bersinar"
         }
       ]
     },
@@ -4513,7 +4513,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_049",
-          "text": "Everyone’s Favorite"
+          "text": "Favorit Semua Orang"
         }
       ]
     },
@@ -4528,7 +4528,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-act-2_062",
-          "text": "Sparkling Confetti"
+          "text": "Konfeti Berkilau"
         }
       ]
     },
@@ -4573,7 +4573,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-ido-3_211",
-          "text": "Burning Blue Flames "
+          "text": "Api Biru yang Membara "
         }
       ]
     },
@@ -4588,7 +4588,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_006",
-          "text": "Rhythmic"
+          "text": "Berirama"
         }
       ]
     },
@@ -4603,7 +4603,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_009",
-          "text": "Encouragement"
+          "text": "Dorongan"
         }
       ]
     },
@@ -4633,7 +4633,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_031",
-          "text": "Cheer Up! "
+          "text": "Semangat! "
         }
       ]
     },
@@ -4648,7 +4648,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_032",
-          "text": "Reminiscing Laughter "
+          "text": "Tawa Kenangan "
         }
       ]
     },
@@ -4663,7 +4663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_033",
-          "text": "Pastel Mood"
+          "text": "Suasana Pastel"
         }
       ]
     },
@@ -4678,7 +4678,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_035",
-          "text": "Happy Charm"
+          "text": "Pesona Ceria"
         }
       ]
     },
@@ -4693,7 +4693,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_076",
-          "text": "Image Change "
+          "text": "Perubahan Citra "
         }
       ]
     },
@@ -4723,7 +4723,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-1_094",
-          "text": "Romantic"
+          "text": "Romantis"
         }
       ]
     },
@@ -4738,7 +4738,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_004",
-          "text": "Non-stop Excitement "
+          "text": "Kegembiraan Non-stop "
         }
       ]
     },
@@ -4753,7 +4753,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_008",
-          "text": "Image Training"
+          "text": "Latihan Imajinasi"
         }
       ]
     },
@@ -4768,7 +4768,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_050",
-          "text": "Happy Time"
+          "text": "Waktu Bahagia"
         }
       ]
     },
@@ -4783,7 +4783,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_051",
-          "text": "Full of Motivation"
+          "text": "Penuh Motivation"
         }
       ]
     },
@@ -4798,7 +4798,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_052",
-          "text": "Sunbathing "
+          "text": "Berjemur "
         }
       ]
     },
@@ -4813,7 +4813,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_053",
-          "text": "Overflowing Memories"
+          "text": "Kenangan Meluap"
         }
       ]
     },
@@ -4828,7 +4828,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_054",
-          "text": "Night Before the Show"
+          "text": "Malam Sebelum Tampil"
         }
       ]
     },
@@ -4843,7 +4843,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_055",
-          "text": "Contact"
+          "text": "Kontak"
         }
       ]
     },
@@ -4858,7 +4858,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_056",
-          "text": "Unstoppable Feelings"
+          "text": "Perasaan Tak Terbendung"
         }
       ]
     },
@@ -4873,7 +4873,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_057",
-          "text": "Dreamy"
+          "text": "Termenung"
         }
       ]
     },
@@ -4888,7 +4888,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_058",
-          "text": "Fancy Charm"
+          "text": "Pesona Mewah"
         }
       ]
     },
@@ -4903,7 +4903,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-02-men-2_060",
-          "text": "Maiden's Heart"
+          "text": "Hati Seorang Gadis"
         }
       ]
     },
@@ -4963,7 +4963,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-1_042",
-          "text": "Accumulation"
+          "text": "Akumulasi"
         }
       ]
     },
@@ -4993,7 +4993,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-1_044",
-          "text": "To The Fullest"
+          "text": "Sepenuh Hati"
         }
       ]
     },
@@ -5008,7 +5008,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-1_046",
-          "text": "One Step"
+          "text": "Satu Langkah"
         }
       ]
     },
@@ -5023,7 +5023,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-1_072",
-          "text": "Turnabout"
+          "text": "Pembalikan"
         }
       ]
     },
@@ -5053,7 +5053,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_063",
-          "text": "Opening Act"
+          "text": "Pembuka"
         }
       ]
     },
@@ -5083,7 +5083,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_067",
-          "text": "Ideal Tempo"
+          "text": "Tempo Ideal"
         }
       ]
     },
@@ -5098,7 +5098,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_068",
-          "text": "Bursting Passion"
+          "text": "Semangat Meledak"
         }
       ]
     },
@@ -5113,7 +5113,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_069",
-          "text": "Sweat and Growth"
+          "text": "Keringat dan Pertumbuhan"
         }
       ]
     },
@@ -5128,7 +5128,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_070",
-          "text": "Beginning Smile"
+          "text": "Senyum Permulaan"
         }
       ]
     },
@@ -5143,7 +5143,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_071",
-          "text": "Training Result"
+          "text": "Hasil Latihan"
         }
       ]
     },
@@ -5188,7 +5188,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_081",
-          "text": "First Impression"
+          "text": "Kesan Pertama"
         }
       ]
     },
@@ -5203,7 +5203,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-act-2_082",
-          "text": "Trend Leader"
+          "text": "Pemimpin Tren"
         }
       ]
     },
@@ -5263,7 +5263,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-ido-3_197",
-          "text": "Reaching out my hand "
+          "text": "Ulurkan Tanganku "
         }
       ]
     },
@@ -5293,7 +5293,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-1_048",
-          "text": "Tearful Memories"
+          "text": "Kenangan Berurai Air Mata"
         }
       ]
     },
@@ -5308,7 +5308,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-1_049",
-          "text": "Pleasant Surprise "
+          "text": "Kejutan Menyenangkan "
         }
       ]
     },
@@ -5323,7 +5323,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-1_049",
-          "text": "Pleasant Surprise "
+          "text": "Kejutan Menyenangkan "
         }
       ]
     },
@@ -5338,7 +5338,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-1_050",
-          "text": "Catch-up"
+          "text": "Menyusul"
         }
       ]
     },
@@ -5368,7 +5368,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_064",
-          "text": "Potential Ability"
+          "text": "Kemampuan Potensial"
         }
       ]
     },
@@ -5383,7 +5383,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_066",
-          "text": "Pride"
+          "text": "Kebanggaan"
         }
       ]
     },
@@ -5398,7 +5398,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_074",
-          "text": "Toughness"
+          "text": "Ketangguhan"
         }
       ]
     },
@@ -5428,7 +5428,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_076",
-          "text": "Hypeman"
+          "text": "Penyemangat"
         }
       ]
     },
@@ -5443,7 +5443,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_077",
-          "text": "Perseverance"
+          "text": "Kegigihan"
         }
       ]
     },
@@ -5458,7 +5458,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_078",
-          "text": "Sense of Achievement"
+          "text": "Rasa Pencapaian"
         }
       ]
     },
@@ -5473,7 +5473,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "p_card-03-men-2_079",
-          "text": "Friendly Rivalry"
+          "text": "Persaingan Sehat"
         }
       ]
     },
@@ -5518,7 +5518,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In the Deck or Discard Pile "
+          "text": "Di Deck atau Discard Pile "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -5543,7 +5543,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "In the Deck "
+          "text": "In Deck "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -5593,7 +5593,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Exists outside of Exclusion "
+          "text": "Ada di luar Exclusion "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",

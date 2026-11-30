@@ -11,7 +11,7 @@
       "helpCategoryId": "help-achievement",
       "id": "achievement-achievement",
       "order": 1,
-      "name": "Achievements",
+      "name": "Achievement",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/be6f0d53ed8743ac3ab79af37f542459ee7558656c5f32012b8c00611206f521/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -39,7 +39,7 @@
       "helpCategoryId": "help-box-gasha-event",
       "id": "box-gasha-event",
       "order": 1,
-      "name": "Story Events",
+      "name": "Story Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/5718ca277c0e55876721f6565da942a63d9f7c62339a0506ca1d68b7b1ed00bd/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -53,7 +53,7 @@
       "helpCategoryId": "help-box-gasha-event",
       "id": "box-gasha-event-finish",
       "order": 8,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/61a3ad2ed9fce3180615ec76a2c6751bdc8f537b81e84c1dbb59d19f3ae349d3/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -81,14 +81,14 @@
       "helpCategoryId": "help-box-gasha-event",
       "id": "box-gasha-event-mission",
       "order": 6,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/97eb593d69a39aa5e54935a63ffc55b69d387cc7d710333c4742319680915a1c/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-box-gasha-event",
       "id": "box-gasha-event-story",
       "order": 5,
-      "name": "Event Commu",
+      "name": "Commu Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/4d74ef61854d742ff34de31dc842d430a531d4be8719f6bd439e58d52aecee23/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -116,14 +116,14 @@
       "helpCategoryId": "help-character-introduction-event",
       "id": "help-character-introduction-event-finish",
       "order": 7,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/7cda9fe112f555b42a9ad3324badc88e1266e92b5d77b0c6596a2c78ad347bc4/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-character-introduction-event",
       "id": "help-character-introduction-event-mission",
       "order": 2,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/1fd476586bad6133b4a6140a3c343f1000c1a05f24ca08710e27d2aa8102c699/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -151,21 +151,21 @@
       "helpCategoryId": "help-circle-battle-event",
       "id": "circle-battle-event-finish",
       "order": 9,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/fafe494dbb5f236ab4ba38d6eac73e9a332c6d4e995518ae84cf14a8be018230/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-circle-battle-event",
       "id": "circle-battle-event-memory",
       "order": 3,
-      "name": "Formation",
+      "name": "Formasi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/efcb654c5d38acf2851f2d268a2c6434104dd171557f7d3e716e01957213eba3/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-circle-battle-event",
       "id": "circle-battle-event-mission",
       "order": 7,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/0bd4695fe42edf37fc92d37413f131afab505b060a454af65f942a890d0d8cf6/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -186,7 +186,7 @@
       "helpCategoryId": "help-circle-battle-event",
       "id": "circle-battle-event-rule",
       "order": 1,
-      "name": "Regional Tour Events",
+      "name": "Event Regional Tour",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/f5c599d710e4df06a3ebb24ca6fd704bb49ad1e766eca8c9d587685005b2f2ce/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -200,14 +200,14 @@
       "helpCategoryId": "help-circle-battle-event",
       "id": "circle-battle-event-story",
       "order": 6,
-      "name": "Event Commu",
+      "name": "Commu Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/20c208df7b7ff6ec7af42582b19bbdcee4c718ff83f57c5e6ec38a0e9a988311/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-competition",
       "id": "competition-competition",
       "order": 1,
-      "name": "Link Contest",
+      "name": "Link Kontes",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/22cbb530643f407ffdcdee5e6e8f0018cbdba93df3d98e4579e3484f1131e424/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -235,7 +235,7 @@
       "helpCategoryId": "help-competition",
       "id": "competition-rate-pt",
       "order": 9,
-      "name": "My Unit",
+      "name": "Unit Aku",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/56a9533ccac7f4c57193f8b16bb0663e09bf1276d4d5f14fe07c99dbefbab87f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -263,7 +263,7 @@
       "helpCategoryId": "help-competition",
       "id": "competition-squad",
       "order": 3,
-      "name": "Formation",
+      "name": "Formasi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/b44dadbd9ac4036adfd1d8a4f3830aa57faa2feea602f783ad25f945b66405be/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -305,7 +305,7 @@
       "helpCategoryId": "help-contest",
       "id": "contest-myunit",
       "order": 6,
-      "name": "My Unit",
+      "name": "Unit Aku",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/4c576837c4b64a0fa4ca6c494af379aa9ddcc6ecd27467f69286f6446a9f26bf/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -340,7 +340,7 @@
       "helpCategoryId": "help-contest",
       "id": "contest-squad",
       "order": 3,
-      "name": "Formation",
+      "name": "Formasi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/ec68677676e530de45b4f553eb80b81ad58eec0195a4dbf2194140f98aa3c426/index.html?_cb=39174970686372a53afaa2bab2c1512a38c2f3978ecc285ec036d508e415b36c"
     },
     {
@@ -361,28 +361,28 @@
       "helpCategoryId": "help-dearness-doost-campaign",
       "id": "help-dearness-doost-campaign-info",
       "order": 57,
-      "name": "Bond Boost Mission",
+      "name": "Misi Boost Bond",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/d4d4f42f86c8e3dc2a35b27755ab8b4d33de08615a4682c554a95ccc59940482/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-dearness-map",
       "id": "help-dearness-map-info",
       "order": 56,
-      "name": "Bond Map",
+      "name": "Peta Bond",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/a6b7c96963ab0063249f2040abb6f6a25b450aa5363faa5b3f4d4323f4422688/index.html?_cb=93108200b5035a17c9f42b4e053ad6863628f473e3f646b98521368a002dfa57"
     },
     {
       "helpCategoryId": "help-dearness-top",
       "id": "help-dearness-top-info",
       "order": 55,
-      "name": "Bond Menu",
+      "name": "Menu Bond",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/d61bf747cbfdd653807c27da82880e11fc123ad4883bc9039fe10dbfb275d509/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-event_mission",
       "id": "event_mission-event_mission",
       "order": 1,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/807ee7e79b72ab256195db206b2d7b6b80884d261709c6cf19ce91baf2036cb4/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -403,7 +403,7 @@
       "helpCategoryId": "help-gasha",
       "id": "gasha-gasha-pt",
       "order": 2,
-      "name": "Exchange Points and Flowers",
+      "name": "Tukar Poin dan Bunga",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/173642794a3d08beab154fb6db2b3f32f62fc407029b5a4787a8f9d4998bbc1d/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -424,7 +424,7 @@
       "helpCategoryId": "help-guild",
       "id": "guild-Guild",
       "order": 1,
-      "name": "Circles",
+      "name": "Circle",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/fb292097472eb10d0cafee447f7b1e3e89f16cd603633e26d716382c3606aba1/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -438,28 +438,28 @@
       "helpCategoryId": "help-guild",
       "id": "guild-leave",
       "order": 6,
-      "name": "Leaving/Expelling from a Circle",
+      "name": "Keluar/Dikeluarkan dari Circle",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/7faca849c3b50c9039cfd8b484adfe2f11bcb0b9bf92be0ad8de8b68a16c7b76/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-guild",
       "id": "guild-message-board",
       "order": 4,
-      "name": "Message Board",
+      "name": "Papan Pesan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/fba2bc77f81f6ac08a9838eb9fadbbb2667077a3cf08bbff7f3be39b7e4b2445/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-guild",
       "id": "guild-request",
       "order": 5,
-      "name": "Requests",
+      "name": "Permintaan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/1cd0f89b4790d019d2b3b5103703a2e9c74fa190ee02071ecd4975c7d2865102/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-highscore",
       "id": "highscore-highscore",
       "order": 1,
-      "name": "Idol Enhancement Month",
+      "name": "Bulan Peningkatan Idol",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/e38cd1c76b10c41d827e56eb7e13703b02dac556efaf462a8ce69a3f0404e210/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -480,7 +480,7 @@
       "helpCategoryId": "help-highscorerush",
       "id": "highscorerush-event-finish",
       "order": 8,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/8a2afa49a59e6874499845f58adfc59b8c7e9d78d4e818092577489d2d172768/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -494,14 +494,14 @@
       "helpCategoryId": "help-highscorerush",
       "id": "highscorerush-event-item",
       "order": 3,
-      "name": "Starlight",
+      "name": "Cahaya Bintang",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/8c594ad52dd0af89e6c07b3fdfbcb5eb23ead5eb4553fe72f0b7c61c8c6af8dd/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-highscorerush",
       "id": "highscorerush-event-mission",
       "order": 7,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/794f06605f1ea1f6fcf44101bfeeeb220e6d01a9776e6c6afff50df4dfaeb2e0/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -515,7 +515,7 @@
       "helpCategoryId": "help-highscorerush",
       "id": "highscorerush-highscorerush",
       "order": 1,
-      "name": "Kunio Juo's Idol Enhancement Month",
+      "name": "Bulan Penguatan Idol Kunio Juo",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/04b998ed18867919e9a0873ad318f12655374fc58cc145fb8d4408eaad5461a4/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -557,7 +557,7 @@
       "helpCategoryId": "help-home",
       "id": "home-home-character-change",
       "order": 7,
-      "name": "Home Idol Settings",
+      "name": "Pengaturan Idol Home",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/26c5d63ef0827cb61bebb7b69884029fc50b509c293b1297c3038f3eb88aa7cf/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -592,7 +592,7 @@
       "helpCategoryId": "help-home",
       "id": "home-work",
       "order": 6,
-      "name": "Jobs",
+      "name": "Kerjaan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/9ef3baefbbf19689115c56b91b12f87a060d4c296ee406bb5c5e91e20d4dba2d/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -627,7 +627,7 @@
       "helpCategoryId": "help-idol",
       "id": "idol-idol-card-level-limit",
       "order": 50,
-      "name": "Training",
+      "name": "Latihan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/d107a885766a81999453d0a34b67d9a47dcaac56fbd9112654e23308b61de0d1/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -648,7 +648,7 @@
       "helpCategoryId": "help-idol",
       "id": "idol-parameter",
       "order": 4,
-      "name": "Parameters",
+      "name": "Parameter",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/6e9b228b5ed98d0a3705a2e3b3567584238dfb77cc8b5e7c70fc166c0cadfa0a/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -683,14 +683,14 @@
       "helpCategoryId": "help-idol",
       "id": "idol-true-end-bonus",
       "order": 58,
-      "name": "True End Bonus",
+      "name": "Bonus True End",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/39a9d240de0718e998b4ee4c5c8a5430c43cec7aaab05cf8e47d6ecdc38235a6/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-idol",
       "id": "idol-unit",
       "order": 3,
-      "name": "Unit Idol",
+      "name": "Idol Unit",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/cfd559cee9d7995f8159fcc268eb193c593fe7b5da5338d7b51242885caa9915/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -718,7 +718,7 @@
       "helpCategoryId": "help-lesson",
       "id": "lesson-block",
       "order": 4,
-      "name": "Energy",
+      "name": "Energi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/16e904e35cc12e3e143b336d76660e973f5b815ca2d12bf8869854a6b26a9b80/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -732,7 +732,7 @@
       "helpCategoryId": "help-lesson",
       "id": "lesson-gimmick",
       "order": 13,
-      "name": "Support and Troubles",
+      "name": "Support dan Masalah",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/8dc10c87061f57a3a5e1b86508293b656397f10cf84400826d8a97808f763f09/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -760,7 +760,7 @@
       "helpCategoryId": "help-lesson",
       "id": "lesson-p-drink",
       "order": 9,
-      "name": "P-Items",
+      "name": "P-Item",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c05bd5db643cb99d12bb006c3dd7366a5c40f519f79ca7dcb3a08a6da699c6ba/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -781,14 +781,14 @@
       "helpCategoryId": "help-lesson",
       "id": "lesson-produce-card",
       "order": 5,
-      "name": "Skill Cards",
+      "name": "Skill Card",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/5633ff0a9021e5f9f6a228ad507d0ceacb26c4f6f77590b4e9ef37bc0bba64d7/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-lesson",
       "id": "lesson-produce-card-conditions",
       "order": 18,
-      "name": "Usage and effect conditions of skill cards",
+      "name": "Syarat pemakaian dan efek Skill Card",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/197c37f9fbc359c01a4c03bb2323a05c9c77132fccc825142438c87694412d9f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -802,7 +802,7 @@
       "helpCategoryId": "help-lesson",
       "id": "lesson-produce-card-powerup",
       "order": 6,
-      "name": "Skill Card Upgrade",
+      "name": "Upgrade Skill Card",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/2603b24d15603a0b1c6e07941d591b2aa93810fd9749199994d2f340edbb8669/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -851,7 +851,7 @@
       "helpCategoryId": "help-livetour-event",
       "id": "tour-finish",
       "order": 9,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/52df56d15b86ad800428a2f261267a3bbd87836953119c6da2331867327dde4d/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -886,7 +886,7 @@
       "helpCategoryId": "help-livetour-event",
       "id": "tour-story",
       "order": 6,
-      "name": "Event Commu",
+      "name": "Commu Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/f63e5591f0202933c0a7f3187aa05eab52d9fce9e4c79050d47b5612d78c2c16/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -900,14 +900,14 @@
       "helpCategoryId": "help-loginbonus",
       "id": "loginbonus-loginbonus",
       "order": 1,
-      "name": "Login Bonus",
+      "name": "Bonus Login",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/6bcc0a33131be06b4746ac8145d3259bfe27b3b2b8db3aa5bef4227e68b25cc9/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-loginbonus",
       "id": "loginbonus-select-loginbonus",
       "order": 2,
-      "name": "Selectable Login Bonus",
+      "name": "Login Bonus Pilihan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/8fa749b76253e7e47e61c6f599cced5df2cd5a3b62cea537897fc3e90b5a7b52/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -928,7 +928,7 @@
       "helpCategoryId": "help-main-story-event",
       "id": "help-main-story-event-finish",
       "order": 7,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/99290a774cf77e64edf0ff809117ca0f585dae0a6ffb571c7334eb74039fdcaa/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -942,7 +942,7 @@
       "helpCategoryId": "help-main-story-event",
       "id": "help-main-story-event-mission",
       "order": 2,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/0ee6ebdaf7014b85cd1797169cd9aa6633c2620e3c20789599ac0c8cce00c0b9/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -963,14 +963,14 @@
       "helpCategoryId": "help-memory",
       "id": "help-hif-produce-memory-ability",
       "order": 9,
-      "name": "H.I.F only ability",
+      "name": "Ability khusus H.I.F",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c7ad38dec09d4003ecaba0130f659fb2b310fbd4bb1e1d2af362001d857916e7/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-memory",
       "id": "help-selection-memory",
       "order": 8,
-      "name": "Qualifier Memory",
+      "name": "Memory Kualifikasi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/91c45d9078a50354452e6d9e67ceb99a70261d00e4c9295ca58de9020f491b6f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -991,7 +991,7 @@
       "helpCategoryId": "help-memory",
       "id": "memory-memory-convert",
       "order": 5,
-      "name": "Memory Conversion",
+      "name": "Konversi Memory",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c060228c94dd7368ba56aa293c518c1246562c5df2176f7dacac2d7828c58460/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1005,7 +1005,7 @@
       "helpCategoryId": "help-memory",
       "id": "memory-memory-inherit",
       "order": 6,
-      "name": "Memory Synthesis",
+      "name": "Sintesis Memory",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/6434f55e2fa5aea6a5a725dd2417b813648becdd792dadaa124f8fccd0186034/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1019,14 +1019,14 @@
       "helpCategoryId": "help-memory",
       "id": "memory-memory-review",
       "order": 7,
-      "name": "Produce Review",
+      "name": "Review Produce",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/9ddc76a5ddd7466b8cbaefa04120648f992a6eeaecccf996081c64a320eec8b4/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-menu",
       "id": "menu-album-to-live",
       "order": 9,
-      "name": "Photo Album",
+      "name": "Album Foto",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/178ef7246d35d802793c39cdd207e1b51de9be40f927767f42fc653cfc20df86/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1047,7 +1047,7 @@
       "helpCategoryId": "help-menu",
       "id": "menu-friend",
       "order": 2,
-      "name": "Friends",
+      "name": "Teman",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/ed8c41f787d960b10863f834ac7486c2e499627835365bdd7eec22ce53ee0a11/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1061,7 +1061,7 @@
       "helpCategoryId": "help-menu",
       "id": "menu-help",
       "order": 13,
-      "name": "Help",
+      "name": "Bantuan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/3a6245e5297c500107caf1d882025c142d3a29eab83cf1cdddd8607595319312/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1075,7 +1075,7 @@
       "helpCategoryId": "help-menu",
       "id": "menu-live-shooting",
       "order": 8,
-      "name": "Photography",
+      "name": "Fotografi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/2aa2b76b6b77dd85c886ed05fe34d9801916d4cf047d1e206e52b961477c6f4a/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1096,28 +1096,28 @@
       "helpCategoryId": "help-menu",
       "id": "menu-music",
       "order": 10,
-      "name": "Music",
+      "name": "Musik",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/2c05e0ce913adcda43581684318da52f35d5da4c2d79432c61e7995bce527030/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-menu",
       "id": "menu-predownload",
       "order": 16,
-      "name": "Batch Download",
+      "name": "Download Sekaligus",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/62357b8804000d57d44aab5e9d9f3a25d18c13952d26b75b76e9de8b19cbdb8c/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-menu",
       "id": "menu-produce-collection",
       "order": 6,
-      "name": "P-Encyclopedia",
+      "name": "P-Ensiklopedia",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/0665f9a890abc579d8e825e3b214950ac46b8020bbc718e36e5df6bd47d9dc1b/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-menu",
       "id": "menu-profile",
       "order": 1,
-      "name": "Profile",
+      "name": "Profil",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/246c2eaf6690bc463a1e7d5039f60d116d868b7632709dbc583c690aa8cc8814/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1131,14 +1131,14 @@
       "helpCategoryId": "help-menu",
       "id": "menu-setting",
       "order": 14,
-      "name": "Settings",
+      "name": "Pengaturan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/5a842e81b6ca28999a2b72c9fed06820d14f11311fbdd13b4726406cf9c89a3c/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-menu",
       "id": "menu-title",
       "order": 15,
-      "name": "Title",
+      "name": "Judul",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/3c8f57827cb87885aa570e0351fbe226916e3266a207a1b0a55bce3e3e737f70/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1152,7 +1152,7 @@
       "helpCategoryId": "help-mission",
       "id": "mission-event",
       "order": 7,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/46ca8fd39d3001f8ce198cd801fdb8cf7e4f7a9fad2257d0c95d080344cb2702/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1166,7 +1166,7 @@
       "helpCategoryId": "help-mission",
       "id": "mission-mission",
       "order": 1,
-      "name": "Missions",
+      "name": "Mission",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/b83e714b8a4f327e719baa2bab4af0bb1234c3e9b273353f811b227f69df507f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1208,7 +1208,7 @@
       "helpCategoryId": "help-produce",
       "id": "help-hif-bonus",
       "order": 64,
-      "name": "H.I.F Bonus",
+      "name": "Bonus H.I.F",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/cb5615c24a1fdc74452c69dd45e638f196eacdeb4941e5b24afdcd7bd4a476f8/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1236,7 +1236,7 @@
       "helpCategoryId": "help-produce",
       "id": "help-hif-produce-memory-ability",
       "order": 63,
-      "name": "H.I.F only ability",
+      "name": "Ability khusus H.I.F",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/27e00602516af8fce417232f85a3a1392521dbdaa0ac8f0af9c0a472bc6a0c00/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1257,7 +1257,7 @@
       "helpCategoryId": "help-produce",
       "id": "help-hif-produce-selection",
       "order": 58,
-      "name": "Qualifier",
+      "name": "Kualifikasi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/7c4d347ab6b9a8432d1edb5ffaafa234671d9fe5e12f05e40cc34ae9125020a4/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1271,7 +1271,7 @@
       "helpCategoryId": "help-produce",
       "id": "help-selection-memory",
       "order": 59,
-      "name": "Qualifier Memory",
+      "name": "Memory Kualifikasi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/2bab14e7b7e2f34cf831f6ba171377e8e07c1e15e4fbbb6f477083ecbcdfb25b/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1299,7 +1299,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-business",
       "order": 40,
-      "name": "Job",
+      "name": "Kerjaan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/b01c7d6a961f49e80b54fe448bb5fdd209219e0f835ddb52b2735af9f19d13ed/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1320,7 +1320,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-costume-choice",
       "order": 3,
-      "name": "Costume Selection",
+      "name": "Pilih Kostum",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/89b56b018015280e1dfe15462ae8432f176dd7d9ea4c141ca4eb06f7baff4265/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1355,7 +1355,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-event",
       "order": 22,
-      "name": "Idol Commu (Produce)",
+      "name": "Commu Idol (Produce)",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/9c0da5c845b18b7f9207880e219058d86768205317fd240297d7c831d510c2f5/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1376,7 +1376,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-fanvote",
       "order": 39,
-      "name": "Fan Votes",
+      "name": "Fan Vote",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/5291f4bc8c1d8dfcd84a1a21099aa5efe0a563fdb8f35dad4de58cbed73e6e90/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1390,7 +1390,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-growth-info",
       "order": 4,
-      "name": "Training Info",
+      "name": "Info Latihan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/371001e91c9b5c4b31f35bee03269e702df7bcfe345b79203beb2e68330bb908/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1446,7 +1446,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-memory-deck-edit",
       "order": 7,
-      "name": "Memory Formation (Produce)",
+      "name": "Formasi Memory (Produce)",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c51ffcb5ef2228ee8dc48a5a881eeff02c4a95322feb513c9ed912136ae26c31/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1474,7 +1474,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-present",
       "order": 21,
-      "name": "Allowance",
+      "name": "Tunjangan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/1f9824eba32662fcd0d13fd801ba1103054e23bc8eb6f3c4f52b4e96492e7b97/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1509,7 +1509,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-produce-item",
       "order": 17,
-      "name": "P-Items",
+      "name": "P-Item",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/4e85c926d879241b2181a28e1b58e6f357f41426e1d172d31f612c29f5ae52af/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1530,7 +1530,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-refresh",
       "order": 15,
-      "name": "Rest",
+      "name": "Istirahat",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/e3d4f372f1ae3672ca4af2a35ba552d10ba2bb1196f25c2740cd4291d40652ec/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1551,7 +1551,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-schedule-confirm",
       "order": 12,
-      "name": "Schedule",
+      "name": "Jadwal",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/49129ce7a7c5a15ca94b0b607e7301e755cdaac0034a4e6ff7b26635ac84dcbf/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1579,7 +1579,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-seminar",
       "order": 36,
-      "name": "Training",
+      "name": "Latihan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/7cc161280dee4c5a841d297ab0ba4faf0d8b302ea0e9f44ce818c0eb4972d401/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1607,7 +1607,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-support-card-deck-edit",
       "order": 6,
-      "name": "Support Card Formation (Produce)",
+      "name": "Formasi Support Card (Produce)",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/67b2c3941f3f59b4edf0008285eff0bae79966982f2333253fdd6032bd00b3a4/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1642,7 +1642,7 @@
       "helpCategoryId": "help-produce",
       "id": "ProduceCardConvert",
       "order": 51,
-      "name": "Skill Card Switch",
+      "name": "Ganti Skill Card",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/83c812f6ee4404aa579e5ba2243ced3baf30d02eff033916d30a1b088871c053/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1656,14 +1656,14 @@
       "helpCategoryId": "help-produce_card_skin",
       "id": "help-produce_card_skin",
       "order": 1,
-      "name": "Skill Card Skin",
+      "name": "Skin Skill Card",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/43143dcab9202f7df0a73d38380aa34c3de211a49efbc4b6851ba1e0208bad61/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-producer-ranking",
       "id": "producer-ranking",
       "order": 1,
-      "name": "Producer Ranking",
+      "name": "Ranking Producer",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/24339460f5106eb18b80c0e08070d2f910b76f85d246202582b4decc2f62f714/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1719,14 +1719,14 @@
       "helpCategoryId": "help-research-event",
       "id": "research-event-research-event",
       "order": 1,
-      "name": "Asari-Sensei's Produce Seminar",
+      "name": "Seminar Produce Asari-sensei",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/8b329388918a9179f7dd8d3e4a249f76872135055703548cc96f153b789aff16/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-shop",
       "id": "shop-coingasha",
       "order": 5,
-      "name": "Coin Gacha",
+      "name": "Gacha Coin",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/7284b1b9c3487104ec03df3bd6e01bc458cd68ce8f6a1458204cf1c23d0b0fb8/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1740,14 +1740,14 @@
       "helpCategoryId": "help-shop",
       "id": "shop-exchange",
       "order": 7,
-      "name": "Item Exchange",
+      "name": "Tuker Item",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/240089810cd581169cac11edd9050cb850156fdf57f5bbc47655981578f1c7e0/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-shop",
       "id": "shop-exchange-daily",
       "order": 6,
-      "name": "Daily Exchange",
+      "name": "Tuker Harian",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c8963d9e3cc422e9b420544f6b65282a8531b7ab7579a041d11a3ef1b383c276/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1761,7 +1761,7 @@
       "helpCategoryId": "help-shop",
       "id": "shop-itemshop",
       "order": 3,
-      "name": "Packs",
+      "name": "Paket",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/ddd84f7386d5042fd2e3167533357d11532ffb6ac065dac98bde07dffd7c2b73/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1782,7 +1782,7 @@
       "helpCategoryId": "help-shop",
       "id": "shop-shop-all",
       "order": 1,
-      "name": "Shop",
+      "name": "Toko",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/c2534b34b4a52629c80ae458297c23c9f7e1a849f6abbbfd69389ecf9d86c723/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1796,28 +1796,28 @@
       "helpCategoryId": "help-story",
       "id": "story-story-event-story",
       "order": 5,
-      "name": "Event Commu",
+      "name": "Commu Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/b83d73d654f16d498b7a2f5cebef214abcbeabecf5e895faf8903428fb3efe26/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-story",
       "id": "story-story-idol",
       "order": 3,
-      "name": "Idol Commu",
+      "name": "Commu Idol",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/fc0bd41e05c82b7e5d8a0cf0a7f3aca95b6d0c299b1d7e3d117030d4b0308180/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-story",
       "id": "story-story-main",
       "order": 2,
-      "name": "Hatsuboshi Commu",
+      "name": "Commu Hatsuboshi",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/7255ebcb3ba84c0f4ba4084c1b8dfeb2f31a2283b36107561cf22dbc4cdc2313/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-story",
       "id": "story-story-support-card",
       "order": 4,
-      "name": "Support Commu",
+      "name": "Commu Support",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/6c7842fa9d871444d97989c82f637d861e035c84b0b236dd5b1f32638ff7cb32/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1831,14 +1831,14 @@
       "helpCategoryId": "help-story-event",
       "id": "story-event-event-finish",
       "order": 7,
-      "name": "After the Event",
+      "name": "Setelah Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/beddcb43c8c14d4c804981013b310d4d7ee39c803829d2e99d14d5ab7a870fb8/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-story-event",
       "id": "story-event-event-mission",
       "order": 5,
-      "name": "Event Missions",
+      "name": "Mission Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/acae3544777787c490e9bd1ae6cda0010a3d0d58c3ceeebcbc279c04bebf896f/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1852,7 +1852,7 @@
       "helpCategoryId": "help-story-event",
       "id": "story-event-event-story",
       "order": 1,
-      "name": "Story Events",
+      "name": "Story Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/38ff07b3fa6b2636953560c595129892572fc043730c2835aef199ed8441e484/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1866,14 +1866,14 @@
       "helpCategoryId": "help-story-event",
       "id": "story-event-event-story-story-unlock",
       "order": 4,
-      "name": "Event Commu",
+      "name": "Commu Event",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/3cb663d2655076e8acaa5c0b6e69cb5d8ad8dee76dd0593f3d7e6a515f0ad04a/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-story-event-guild-mission",
       "id": "guild-mission",
       "order": 1,
-      "name": "Linked Missions",
+      "name": "Misi Terkait",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/016a1e23f1525519c8ecb35d46b9e2e851d75de269a649fdbcdc098f45d697a3/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1894,7 +1894,7 @@
       "helpCategoryId": "help-support",
       "id": "support-support-ability",
       "order": 4,
-      "name": "Support Abilities",
+      "name": "Ability Support",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/6a0030c8b63c1109f80744fe7b3530caf933dda661369d802974548fd6bbf7b7/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1908,7 +1908,7 @@
       "helpCategoryId": "help-support",
       "id": "support-support-card",
       "order": 1,
-      "name": "Support Cards",
+      "name": "Support Card",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/04d3385d8bc107805f7e661b5675c050bfbbf3434817f486ba1ee6a5df7e9218/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1922,7 +1922,7 @@
       "helpCategoryId": "help-support",
       "id": "support-support-card-exchange",
       "order": 8,
-      "name": "Support Conversion",
+      "name": "Konversi Support",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/a02e1832b70efb8ba0e1837c384ee04a194b40438f5d6ee340ca53b2b0a7cf98/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1950,7 +1950,7 @@
       "helpCategoryId": "help-tower",
       "id": "memory-memory-tower",
       "order": 4,
-      "name": "Memory Formation for Idol Road",
+      "name": "Pembentukan Memory buat The Idol Road",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/fb33b03f0b4fb366a7f80c9c476238516c4e8027ae51fa6095ceb1c63a0e2384/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
@@ -1978,14 +1978,14 @@
       "helpCategoryId": "help-tower",
       "id": "tower-rule",
       "order": 2,
-      "name": "Rules for Idol Road",
+      "name": "Aturan The Idol Road",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/b5e4178d9a7ddabb5b0c82258acf4830459e35d0928499d25b65e43193b1dc69/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     },
     {
       "helpCategoryId": "help-trail",
       "id": "trail",
       "order": 1,
-      "name": "Memorable Outfit",
+      "name": "Outfit Kenangan",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/0d5915c13562bd46b260d3ff4653ad458006d89e490d8f441ce895d54b3ced92/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
     }
   ]

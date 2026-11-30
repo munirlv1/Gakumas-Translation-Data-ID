@@ -66,7 +66,7 @@
     {
       "id": "Convert_ConditionThreshold_NotClear",
       "produceDescriptions": [],
-      "name": "Lesson NOT CLEAR "
+      "name": "Lesson GAK CLEAR "
     },
     {
       "id": "Convert_ConditionThreshold_Value_100",
@@ -91,22 +91,22 @@
     {
       "id": "Convert_StepLessonType_DanceLesson",
       "produceDescriptions": [],
-      "name": "【Dance Lesson/Dance Turn Only】"
+      "name": "【Khusus Lesson Dance/Turn Dance】"
     },
     {
       "id": "Convert_StepLessonType_SpLesson",
       "produceDescriptions": [],
-      "name": "【SP Lesson Only】"
+      "name": "【Khusus SP Lesson】"
     },
     {
       "id": "Convert_StepLessonType_VisualLesson",
       "produceDescriptions": [],
-      "name": "【Visual Lesson/Visual Turn Only】"
+      "name": "【Khusus Lesson Visual/Turn Visual】"
     },
     {
       "id": "Convert_StepLessonType_VocalLesson",
       "produceDescriptions": [],
-      "name": "【Vocal Lesson/Vocal Turn Only】"
+      "name": "【Khusus Lesson Vocal/Turn Vocal】"
     },
     {
       "id": "Description_ProduceCardIsInitial",
@@ -129,7 +129,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "start: This card is placed in your hand "
+          "text": "awal: Kartu ini ditempatkan di tanganmu "
         }
       ],
       "name": ""
@@ -158,7 +158,7 @@
           "text": "gain-focused skill cards "
         }
       ],
-      "name": "Active skill card "
+      "name": "Skill Card aktif "
     },
     {
       "id": "Label_AggressiveAdd",
@@ -174,7 +174,7 @@
           "text": "Increases Motivation gain "
         }
       ],
-      "name": "Motivation Value Increase "
+      "name": "Kenaikan Nilai Motivation "
     },
     {
       "id": "Label_AggressiveReduce",
@@ -190,12 +190,12 @@
           "text": "Decreases Motivation gain "
         }
       ],
-      "name": "Motivation Value Decrease "
+      "name": "Pengurangan Nilai Motivation "
     },
     {
       "id": "Label_Audition",
       "produceDescriptions": [],
-      "name": "in Exams & Auditions, "
+      "name": "di Ujian & Audition, "
     },
     {
       "id": "Label_AuditionNpcEnhance",
@@ -208,7 +208,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "From this point onward "
+          "text": "Mulai dari sini "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -218,7 +218,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_Audition",
-          "text": "in Exams & Auditions, "
+          "text": "di Exam & Audition, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -228,10 +228,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Rival's score is increased "
+          "text": "Score rival nambah "
         }
       ],
-      "name": "Rival's score "
+      "name": "Score Rival "
     },
     {
       "id": "Label_AuditionNpcWeaken",
@@ -244,7 +244,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "From this point onward "
+          "text": "Mulai dari sini "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -254,7 +254,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_Audition",
-          "text": "in Exams & Auditions, "
+          "text": "di Exam & Audition, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -267,7 +267,7 @@
           "text": "Rival's score decreased "
         }
       ],
-      "name": "Rival's score "
+      "name": "Score Rival "
     },
     {
       "id": "Label_BlockAdd",
@@ -290,7 +290,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased\n"
+          "text": "kenaikannya nambah\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -310,7 +310,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -320,7 +320,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -330,7 +330,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -340,7 +340,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -350,10 +350,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Energy Gain Increase "
+      "name": "Kenaikan Perolehan Energi "
     },
     {
       "id": "Label_BlockReduce",
@@ -376,7 +376,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased\n"
+          "text": "kenaikannya berkurang\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -396,7 +396,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\nGain value will not drop to 0\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\nNilai perolehan gak bakal turun sampai 0\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -406,7 +406,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -416,7 +416,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -426,7 +426,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -436,10 +436,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Energy Gain Decrease "
+      "name": "Pengurangan Perolehan Energi "
     },
     {
       "id": "Label_BusinessProduceCard",
@@ -452,10 +452,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Jobs where you can obtain upgraded Skill Cards "
+          "text": "Job yang bisa dapet Skill Card hasil upgrade "
         }
       ],
-      "name": "Commercial Facility "
+      "name": "Fasilitas Komersial "
     },
     {
       "id": "Label_BusinessProduceDrink",
@@ -468,10 +468,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Jobs where you can obtain P-Drinks "
+          "text": "Job yang bisa dapet P-Drink "
         }
       ],
-      "name": "Corporate Event Venue "
+      "name": "Tempat Event Korporat "
     },
     {
       "id": "Label_BusinessProducePoint",
@@ -484,10 +484,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Jobs where you can obtain P-Points "
+          "text": "Job yang bisa dapet P-Poin "
         }
       ],
-      "name": "Municipal Event Venue "
+      "name": "Tempat Event Kota "
     },
     {
       "id": "Label_BusinessStamina",
@@ -500,10 +500,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Jobs that recover Stamina "
+          "text": "Job yang bisa memulihkan Stamina "
         }
       ],
-      "name": "Resort Facility "
+      "name": "Fasilitas Resort "
     },
     {
       "id": "Label_CardDrawAdd",
@@ -516,10 +516,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Draw count is increased "
+          "text": "Jumlah draw nambah "
         }
       ],
-      "name": "Draw Count Increase "
+      "name": "Kenaikan Jumlah Tarik "
     },
     {
       "id": "Label_CardDrawReduce",
@@ -532,10 +532,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Draw count is decreased "
+          "text": "Jumlah draw berkurang "
         }
       ],
-      "name": "Draw Count Decrease "
+      "name": "Pengurangan Jumlah Tarik "
     },
     {
       "id": "Label_CardStatusEnchantChange",
@@ -551,7 +551,7 @@
           "text": "Change Growth "
         }
       ],
-      "name": "Change Growth "
+      "name": "Perubahan Pertumbuhan "
     },
     {
       "id": "Label_CostAdd",
@@ -564,7 +564,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina required to use skill cards is increased\nEnhancement and "
+          "text": "Stamina yang dibutuhin buat pakai Skill Card naik\nEnhancement dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -574,7 +574,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Stamina Cost "
+          "text": "Biaya Stamina Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -584,10 +584,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "costs are not affected "
+          "text": "biayanya gak kena efek "
         }
       ],
-      "name": "Cost up "
+      "name": "Biaya naik "
     },
     {
       "id": "Label_CostAggressiveAdd",
@@ -600,7 +600,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -620,10 +620,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased\nDoes not affect costs from different enhanced states "
+          "text": "naik\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Motivation Cost Increase "
+      "name": "Kenaikan Biaya Motivation "
     },
     {
       "id": "Label_CostAggressiveReduce",
@@ -636,7 +636,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -656,10 +656,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased\nDoes not affect costs from different enhanced states "
+          "text": "turun\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Motivation Cost Decrease "
+      "name": "Pengurangan Biaya Motivation "
     },
     {
       "id": "Label_CostBuffAdd",
@@ -672,10 +672,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enhancement costs required to use skill cards are increased\nDoes not affect costs for other enhancements "
+          "text": "Biaya Enhancement buat pakai Skill Card naik\nGak mempengaruhi biaya buat enhancement lain "
         }
       ],
-      "name": "Upgraded State Cost Increase "
+      "name": "Kenaikan Biaya Kondisi Upgraded "
     },
     {
       "id": "Label_CostBuffReduce",
@@ -688,10 +688,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enhancement cost required to use skill cards are decreased\nDoes not affect costs from different enhanced states "
+          "text": "Biaya Enhancement buat pakai Skill Card turun\nGak mempengaruhi biaya dari enhanced state yang beda "
         }
       ],
-      "name": "Upgraded State Cost Decrease "
+      "name": "Pengurangan Biaya Kondisi Upgraded "
     },
     {
       "id": "Label_CostFullPowerPointAdd",
@@ -704,7 +704,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -714,7 +714,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -724,10 +724,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased\nDoes not affect costs from different enhanced states "
+          "text": "naik\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Full Power Point Cost Increase "
+      "name": "Kenaikan Biaya Full Power Point "
     },
     {
       "id": "Label_CostFullPowerPointReduce",
@@ -740,7 +740,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -750,7 +750,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -760,10 +760,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased\nDoes not affect costs from different enhanced states "
+          "text": "turun\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Full Power Point Cost Decrease "
+      "name": "Pengurangan Biaya Full Power Point "
     },
     {
       "id": "Label_CostLessonBuffAdd",
@@ -776,7 +776,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -796,10 +796,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased\nDoes not affect costs from different enhanced states "
+          "text": "naik\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Focus Cost Increase "
+      "name": "Kenaikan Biaya Focus "
     },
     {
       "id": "Label_CostLessonBuffReduce",
@@ -812,7 +812,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -832,10 +832,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased\nDoes not affect costs from different enhanced states "
+          "text": "turun\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Focus Cost Decrease "
+      "name": "Pengurangan Biaya Focus "
     },
     {
       "id": "Label_CostParameterBuffAdd",
@@ -848,7 +848,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -868,10 +868,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased\nDoes not affect costs from different enhanced states "
+          "text": "naik\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Good Shape Cost Increase "
+      "name": "Kenaikan Biaya Good Shape "
     },
     {
       "id": "Label_CostParameterBuffMultiplePerTurnAdd",
@@ -884,7 +884,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -904,10 +904,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased\nDoes not affect costs from different enhanced states "
+          "text": "naik\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Excellent Shape Cost Increase "
+      "name": "Kenaikan Biaya Excellent Shape "
     },
     {
       "id": "Label_CostParameterBuffMultiplePerTurnReduce",
@@ -920,7 +920,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -940,10 +940,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased\nDoes not affect costs from different enhanced states "
+          "text": "turun\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Excellent Shape Cost Decrease "
+      "name": "Pengurangan Biaya Excellent Shape "
     },
     {
       "id": "Label_CostParameterBuffReduce",
@@ -956,7 +956,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -976,10 +976,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased\nDoes not affect costs from different enhanced states "
+          "text": "turun\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Good Shape Cost Decrease "
+      "name": "Pengurangan Biaya Good Shape "
     },
     {
       "id": "Label_CostPenetrateAdd",
@@ -992,7 +992,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1002,7 +1002,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Stamina Cost "
+          "text": "Biaya Stamina Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1012,10 +1012,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased "
+          "text": "nambah "
         }
       ],
-      "name": "Stamina usage cost increase "
+      "name": "Kenaikan Biaya Konsumsi Stamina "
     },
     {
       "id": "Label_CostPenetrateReduce",
@@ -1028,7 +1028,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1038,7 +1038,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Stamina Cost "
+          "text": "Biaya Stamina Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1048,10 +1048,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased "
+          "text": "berkurang "
         }
       ],
-      "name": "Stamina usage cost decrease "
+      "name": "Pengurangan Biaya Konsumsi Stamina "
     },
     {
       "id": "Label_CostReduce",
@@ -1064,7 +1064,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina required to use skill cards is decreased\nEnhancement and "
+          "text": "Stamina yang dibutuhin buat pakai Skill Card turun\nEnhancement dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1074,7 +1074,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Stamina Cost "
+          "text": "Biaya Stamina Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -1084,10 +1084,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "costs are not affected "
+          "text": "biayanya gak kena efek "
         }
       ],
-      "name": "Cost down "
+      "name": "Biaya turun "
     },
     {
       "id": "Label_CostReviewAdd",
@@ -1100,7 +1100,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1120,10 +1120,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased\nDoes not affect costs from different enhanced states "
+          "text": "naik\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Good Impression Cost "
+      "name": "Biaya Good Impression "
     },
     {
       "id": "Label_CostReviewReduce",
@@ -1136,7 +1136,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card cost of type "
+          "text": "Biaya skill card tipe "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1156,10 +1156,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased\nDoes not affect costs from different enhanced states "
+          "text": "turun\nGak mempengaruhi biaya dari state enhanced yang berbeda "
         }
       ],
-      "name": "Good Impression Cost Decrease "
+      "name": "Pengurangan Biaya Good Impression "
     },
     {
       "id": "Label_EffectAdd",
@@ -1175,7 +1175,7 @@
           "text": "Effect Addition "
         }
       ],
-      "name": "Effect Addition "
+      "name": "Penambahan Efek "
     },
     {
       "id": "Label_EffectChange",
@@ -1191,7 +1191,7 @@
           "text": "Effect Replacement "
         }
       ],
-      "name": "Effect Replacement "
+      "name": "Penggantian Efek "
     },
     {
       "id": "Label_EffectDelete",
@@ -1207,7 +1207,7 @@
           "text": "Effect Deletion "
         }
       ],
-      "name": "Effect Deletion "
+      "name": "Penghapusan Efek "
     },
     {
       "id": "Label_EffectTimes",
@@ -1220,10 +1220,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Without taking into account enhancements or debuffs, increases the target effect "
+          "text": "Tanpa ngitung enhancement atau debuff, naikin efek target "
         }
       ],
-      "name": "Multiply "
+      "name": "Kalikan "
     },
     {
       "id": "Label_ExamAddGrowEffect",
@@ -1236,7 +1236,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For each condition met, "
+          "text": "Tiap syarat yang terpenuhi, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -1256,10 +1256,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Until the end, the performance of this skill card itself will change "
+          "text": "Sampai akhir, performa Skill Card ini sendiri bakal berubah "
         }
       ],
-      "name": "Growth "
+      "name": "Pertumbuhan "
     },
     {
       "id": "Label_ExamAggressiveAdditive",
@@ -1282,7 +1282,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1302,7 +1302,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1315,7 +1315,7 @@
           "text": ""
         }
       ],
-      "name": "Motivation Gain Increase "
+      "name": "Kenaikan Perolehan Motivation "
     },
     {
       "id": "Label_ExamAggressiveAdditiveFix",
@@ -1338,7 +1338,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1358,7 +1358,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Additional "
+          "text": "Tambahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1371,7 +1371,7 @@
           "text": ""
         }
       ],
-      "name": "Additional Motivation Increase "
+      "name": "Kenaikan Motivation Tambahan "
     },
     {
       "id": "Label_ExamAggressiveReduce",
@@ -1394,10 +1394,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Consume "
+          "text": "Pakai "
         }
       ],
-      "name": "Motivation Cost "
+      "name": "Biaya Motivation "
     },
     {
       "id": "Label_ExamAntiDebuff",
@@ -1410,7 +1410,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Will not be debuffed "
+          "text": "Gak bakal kena debuff "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1423,7 +1423,7 @@
           "text": ""
         }
       ],
-      "name": "Debuff Immunity "
+      "name": "Imun Debuff "
     },
     {
       "id": "Label_ExamBlock",
@@ -1436,10 +1436,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When skill cards or Trouble would decrease Stamina, this is decreased instead "
+          "text": "Kalo Skill Card atau Trouble bakal ngurangin Stamina, ini yang berkurang duluan "
         }
       ],
-      "name": "Energy "
+      "name": "Energi "
     },
     {
       "id": "Label_ExamBlockAddDown",
@@ -1462,7 +1462,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased by 33% "
+          "text": "perolehan berkurang 33% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1475,7 +1475,7 @@
           "text": ""
         }
       ],
-      "name": "Anxiety "
+      "name": "Kecemasan "
     },
     {
       "id": "Label_ExamBlockAddDownRestriction",
@@ -1488,7 +1488,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Will not enter Anxiety state "
+          "text": "Gak bakal masuk state Anxiety "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1501,7 +1501,7 @@
           "text": ""
         }
       ],
-      "name": "Anxiety Immunity "
+      "name": "Imun Cemas "
     },
     {
       "id": "Label_ExamBlockFix",
@@ -1514,7 +1514,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Without taking into account enhancements or debuffs, "
+          "text": "Tanpa ngitung enhancement atau debuff, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1534,10 +1534,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased by this "
+          "text": "meningkat sebesar ini "
         }
       ],
-      "name": "Fixed Energy "
+      "name": "Energi Tetap "
     },
     {
       "id": "Label_ExamBlockRestriction",
@@ -1560,7 +1560,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "will not increase "
+          "text": "gak bakal nambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1573,7 +1573,7 @@
           "text": ""
         }
       ],
-      "name": "Energy Increase Disabled "
+      "name": "Kenaikan Energi Dinonaktifin "
     },
     {
       "id": "Label_ExamBuffConsumptionAdd_Exam",
@@ -1586,7 +1586,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enhanced State consumption as Skill Card cost is increased by 100% "
+          "text": "Konsumsi Enhanced State sebagai biaya Skill Card naik 100% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1599,7 +1599,7 @@
           "text": ""
         }
       ],
-      "name": "Increased Enhanced State Cost "
+      "name": "Kenaikan Biaya Kondisi Enhanced "
     },
     {
       "id": "Label_ExamBuffConsumptionAdd_Produce",
@@ -1612,10 +1612,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enhanced State consumption as Skill Card cost is increased by 100% "
+          "text": "Konsumsi Enhanced State sebagai biaya Skill Card naik 100% "
         }
       ],
-      "name": "Increased Enhanced State Cost "
+      "name": "Kenaikan Biaya Kondisi Enhanced "
     },
     {
       "id": "Label_ExamCardCreateId",
@@ -1628,7 +1628,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Obtain a skill card. Skill cards obtained in this "
+          "text": "Bisa satu Skill Card. Skill Card yang didapat di "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -1648,10 +1648,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are removed at the end "
+          "text": "dihapus di akhir "
         }
       ],
-      "name": "Generation "
+      "name": "Generasi "
     },
     {
       "id": "Label_ExamCardDraw",
@@ -1664,10 +1664,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Draw a skill card "
+          "text": "Ambil skill card "
         }
       ],
-      "name": "Draw a skill card "
+      "name": "Tarik Skill Card "
     },
     {
       "id": "Label_ExamCardDuplicate",
@@ -1680,7 +1680,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Obtains a duplicate of a skill card. Skill cards obtained in this "
+          "text": "Bisa duplikat satu Skill Card. Skill Card yang didapat di "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -1700,10 +1700,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are removed at the end "
+          "text": "dihapus di akhir "
         }
       ],
-      "name": "Duplicate "
+      "name": "Dobel "
     },
     {
       "id": "Label_ExamCardPlayAggressive_Exam",
@@ -1726,7 +1726,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1746,7 +1746,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         }
       ],
       "name": "Motivation "
@@ -1762,7 +1762,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For every +1 motivation, "
+          "text": "Tiap +1 Motivation, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1782,7 +1782,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased by 1"
+          "text": "perolehan naik 1"
         }
       ],
       "name": "Motivation "
@@ -1808,7 +1808,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "'s effect is activated "
+          "text": " efeknya aktif "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1861,7 +1861,7 @@
           "text": ""
         }
       ],
-      "name": "Additional skill card activation "
+      "name": "Aktivasi Skill Card tambahan "
     },
     {
       "id": "Label_ExamCardSearchEffectPlayCountBuff_Produce",
@@ -1874,10 +1874,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Activates the effect of the next skill card multiple times "
+          "text": "Mengaktifkan efek Skill Card berikutnya beberapa kali "
         }
       ],
-      "name": "Additional skill card activation "
+      "name": "Aktivasi Skill Card tambahan "
     },
     {
       "id": "Label_ExamCardStaminaConsumptionChange",
@@ -1890,10 +1890,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "exam_template利用"
+          "text": "exam_template penggunaan"
         }
       ],
-      "name": "Stamina cost change "
+      "name": "Perubahan Biaya Stamina "
     },
     {
       "id": "Label_ExamCardStaminaConsumptionDownSpecify",
@@ -1906,10 +1906,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "exam_template利用"
+          "text": "exam_template penggunaan"
         }
       ],
-      "name": "Stamina cost decrease "
+      "name": "Pengurangan Biaya Stamina "
     },
     {
       "id": "Label_ExamCardUpgrade",
@@ -1932,10 +1932,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "has not yet ended: Skill card is upgraded "
+          "text": "belum berakhir: Skill Card di-Upgrade "
         }
       ],
-      "name": "Upgraded During Lesson "
+      "name": "Di-upgrade Selama Lesson "
     },
     {
       "id": "Label_ExamConcentrationLessonMultipleAdditive",
@@ -1958,7 +1958,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-related "
+          "text": " terkait "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1978,7 +1978,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1998,10 +1998,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         }
       ],
-      "name": "Confidence Upgrade "
+      "name": "Upgrade Pede "
     },
     {
       "id": "Label_ExamConcentration_Exam",
@@ -2034,7 +2034,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are increased by 100%\n\n▼Stage 2\n"
+          "text": "perolehan dan biaya Stamina naik 100%\n\n▼Stage 2\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2054,7 +2054,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased by 150% and Stamina cost is increased by 100%\nFor every skill card used, "
+          "text": "perolehan naik 150% dan biaya Stamina naik 100%\nTiap Skill Card yang dipakai, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2064,7 +2064,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Stamina Cost "
+          "text": "Biaya Stamina Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2077,7 +2077,7 @@
           "text": "1 "
         }
       ],
-      "name": "Confidence "
+      "name": "Pede "
     },
     {
       "id": "Label_ExamConcentration_Produce",
@@ -2110,7 +2110,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change to\nIf already "
+          "text": "Ubah ke\nIf already "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2130,7 +2130,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": changes to Stage 2\n\n▼Stage 1\n"
+          "text": ": berubah ke Stage 2\n\n▼Stage 1\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2150,7 +2150,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are increased by 100%\n\n▼Stage 2\n"
+          "text": "perolehan dan biaya Stamina naik 100%\n\n▼Stage 2\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2170,7 +2170,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased by 150% and Stamina cost is increased by 100%\nFor every skill card used, "
+          "text": "perolehan naik 150% dan biaya Stamina naik 100%\nTiap Skill Card yang dipakai, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2180,7 +2180,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Stamina Cost "
+          "text": "Biaya Stamina Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2193,7 +2193,7 @@
           "text": "1 "
         }
       ],
-      "name": "Confidence "
+      "name": "Pede "
     },
     {
       "id": "Label_ExamDebuffRecover",
@@ -2206,10 +2206,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Recover from debuff  "
+          "text": "Pulih dari debuff  "
         }
       ],
-      "name": "Debuff Recovery "
+      "name": "Pemulihan Debuff "
     },
     {
       "id": "Label_ExamEffectTimer",
@@ -2245,7 +2245,7 @@
           "text": ""
         }
       ],
-      "name": "Delayed Activation "
+      "name": "Aktivasi Tertunda "
     },
     {
       "id": "Label_ExamEffectTimerEndTurn",
@@ -2281,7 +2281,7 @@
           "text": ""
         }
       ],
-      "name": "Delayed Activation "
+      "name": "Aktivasi Tertunda "
     },
     {
       "id": "Label_ExamEnthusiasticAdditive",
@@ -2294,7 +2294,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2304,7 +2304,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2324,7 +2324,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2337,7 +2337,7 @@
           "text": ""
         }
       ],
-      "name": "Enthusiasm Addition "
+      "name": "Penambahan Antusiasme "
     },
     {
       "id": "Label_ExamEnthusiasticMultiple",
@@ -2350,7 +2350,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2360,7 +2360,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2380,7 +2380,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2393,7 +2393,7 @@
           "text": ""
         }
       ],
-      "name": "Enthusiasm Increase "
+      "name": "Kenaikan Antusiasme "
     },
     {
       "id": "Label_ExamEnthusiasticTurnAdd",
@@ -2406,7 +2406,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the effect is activated, "
+          "text": "Saat efeknya aktif, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2416,7 +2416,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2426,10 +2426,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Increases the remaining number of turns "
+          "text": "Menambah jumlah Turn tersisa "
         }
       ],
-      "name": "Enthusiasm Extend "
+      "name": "Perpanjang Antusiasme "
     },
     {
       "id": "Label_ExamExtraTurn",
@@ -2452,10 +2452,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "number of remaining turns is increased"
+          "text": "jumlah Turn tersisa bertambah"
         }
       ],
-      "name": "Extra Turn "
+      "name": "Turn Tambahan "
     },
     {
       "id": "Label_ExamFullPower",
@@ -2488,7 +2488,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2508,7 +2508,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "Label_ProduceCardPositionType_Hold",
-          "text": "Reserve "
+          "text": "Simpan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2518,7 +2518,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "skill cards are moved to the hand\n"
+          "text": "Skill Card dipindah ke tangan\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2558,7 +2558,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Increase gains by 200%\nat the start of the next turn\n"
+          "text": "Naikkan perolehan 200%\ndi awal Turn berikutnya\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2578,7 +2578,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "state is removed\n"
+          "text": "state hilang\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2598,7 +2598,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "state has not yet been removed: "
+          "text": "state belum hilang: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -2618,7 +2618,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "cannot be changed "
+          "text": "gak bisa diubah "
         }
       ],
       "name": "Full Power "
@@ -2644,7 +2644,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-related "
+          "text": " terkait "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2664,7 +2664,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2684,10 +2684,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         }
       ],
-      "name": "Full Power Upgrade "
+      "name": "Upgrade Full Power "
     },
     {
       "id": "Label_ExamFullPowerPoint",
@@ -2700,7 +2700,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: "
+          "text": "Saat turn berakhir: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2710,7 +2710,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2720,7 +2720,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is 10 or more: when the next turn starts, 10 "
+          "text": "10 atau lebih: saat Turn berikutnya dimulai, 10 "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2730,7 +2730,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2740,7 +2740,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are consumed, and Stance "
+          "text": "dikonsumsi, dan Stance "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2760,10 +2760,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change "
+          "text": "Ubah "
         }
       ],
-      "name": "Full Power points "
+      "name": "Full Power Point "
     },
     {
       "id": "Label_ExamFullPowerPointAdditive",
@@ -2776,7 +2776,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2786,7 +2786,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2806,7 +2806,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2819,7 +2819,7 @@
           "text": ""
         }
       ],
-      "name": "Full Power Point Gain Increase "
+      "name": "Kenaikan Perolehan Full Power Point "
     },
     {
       "id": "Label_ExamFullPowerPointAdditiveFix",
@@ -2832,7 +2832,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2842,7 +2842,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2862,7 +2862,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Additional "
+          "text": "Tambahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -2875,7 +2875,7 @@
           "text": ""
         }
       ],
-      "name": "Additional Full Power Point Increase "
+      "name": "Kenaikan Full Power Point Tambahan "
     },
     {
       "id": "Label_ExamFullPowerPointReduce",
@@ -2888,7 +2888,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2898,10 +2898,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is decreased by this "
+          "text": "berkurang sebesar ini "
         }
       ],
-      "name": "Full Power Point Decrease "
+      "name": "Pengurangan Full Power Point "
     },
     {
       "id": "Label_ExamFullPowerPointReduceCancellable",
@@ -2914,7 +2914,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2924,10 +2924,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Consume "
+          "text": "Pakai "
         }
       ],
-      "name": "Full Power Decrease "
+      "name": "Pengurangan Full Power "
     },
     {
       "id": "Label_ExamGetCardUpgrade",
@@ -2950,7 +2950,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": if a skill card is "
+          "text": ": kalo ada Skill Card "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2960,7 +2960,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Generation "
+          "text": "Penghasilan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -2990,7 +2990,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "state card is "
+          "text": "kartu state itu "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3000,7 +3000,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Generation "
+          "text": "Penghasilan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3013,7 +3013,7 @@
           "text": ""
         }
       ],
-      "name": "Upgraded Generation "
+      "name": "Generasi yang Di-upgrade "
     },
     {
       "id": "Label_ExamGimmickEnthusiastic_Exam",
@@ -3036,7 +3036,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3076,7 +3076,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "At the end of the next turn, "
+          "text": "Di akhir turn berikutnya, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3086,7 +3086,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3096,10 +3096,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is reset to 0 "
+          "text": "direset ke 0 "
         }
       ],
-      "name": "Enthusiasm "
+      "name": "Antusiasme "
     },
     {
       "id": "Label_ExamGimmickEnthusiastic_Produce",
@@ -3112,7 +3112,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For every 1 Enthusiasm, "
+          "text": "Tiap 1 Enthusiasm, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3132,7 +3132,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased by 1\nWhen the turn ends: "
+          "text": "gain is increased by 1\nSaat turn berakhir: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3142,7 +3142,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3152,10 +3152,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is reset to 0 "
+          "text": "direset ke 0 "
         }
       ],
-      "name": "Enthusiasm "
+      "name": "Antusiasme "
     },
     {
       "id": "Label_ExamGimmickLessonDebuff_Exam",
@@ -3178,7 +3178,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3198,7 +3198,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "decreased "
+          "text": "berkurang "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3211,7 +3211,7 @@
           "text": ""
         }
       ],
-      "name": "Stress "
+      "name": "Stres "
     },
     {
       "id": "Label_ExamGimmickLessonDebuff_Produce",
@@ -3224,7 +3224,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For every 1 Stress, "
+          "text": "Tiap 1 Stress, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3244,10 +3244,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased by 1 "
+          "text": "perolehan turun 1 "
         }
       ],
-      "name": "Stress "
+      "name": "Stres "
     },
     {
       "id": "Label_ExamGimmickParameterDebuff",
@@ -3270,7 +3270,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased by 33% "
+          "text": "perolehan berkurang 33% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3306,7 +3306,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " cannot be used "
+          "text": " gak bisa dipakai "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3319,7 +3319,7 @@
           "text": ""
         }
       ],
-      "name": "Unavailable "
+      "name": "Gak Bisa Dipake "
     },
     {
       "id": "Label_ExamGimmickPlayCardLimit_Exam",
@@ -3342,7 +3342,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " cannot be used "
+          "text": " gak bisa dipakai "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3355,7 +3355,7 @@
           "text": ""
         }
       ],
-      "name": "Skill Cards Unusable "
+      "name": "Skill Card Gak Bisa Dipake "
     },
     {
       "id": "Label_ExamGimmickPlayCardLimit_Produce",
@@ -3368,7 +3368,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Cannot use Skill Cards "
+          "text": "Gak bisa pakai Skill Card "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3381,7 +3381,7 @@
           "text": ""
         }
       ],
-      "name": "Skill Cards Unusable "
+      "name": "Skill Card Gak Bisa Dipake "
     },
     {
       "id": "Label_ExamGimmickSleepy_Exam",
@@ -3404,7 +3404,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3424,10 +3424,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "decreased "
+          "text": "berkurang "
         }
       ],
-      "name": "Timid "
+      "name": "Pemalu "
     },
     {
       "id": "Label_ExamGimmickSleepy_Produce",
@@ -3440,7 +3440,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For every +1 Timid, "
+          "text": "Tiap +1 Timid, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3460,10 +3460,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased by 1"
+          "text": "perolehan turun 1"
         }
       ],
-      "name": "Timid "
+      "name": "Pemalu "
     },
     {
       "id": "Label_ExamGimmickSlump",
@@ -3486,7 +3486,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "will not increase "
+          "text": "gak bakal nambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3512,7 +3512,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "The skill card you draw at the start of your turn is "
+          "text": "Skill Card yang kamu ambil di awal Turnmu "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3545,7 +3545,7 @@
           "text": ""
         }
       ],
-      "name": "Hand Decrease "
+      "name": "Pengurangan Tangan "
     },
     {
       "id": "Label_ExamGimmickStartTurnCardDrawDown_Produce",
@@ -3558,10 +3558,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For each Hand Decrease, draw 1 less skill card at the start of your turn "
+          "text": "Tiap Hand Decrease, ambil 1 Skill Card lebih sedikit di awal Turnmu "
         }
       ],
-      "name": "Hand Decrease "
+      "name": "Pengurangan Tangan "
     },
     {
       "id": "Label_ExamGimmickTiredFix_Exam",
@@ -3574,7 +3574,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn starts: your stamina is "
+          "text": "Saat Turn dimulai: Stamina kamu "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3594,7 +3594,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "decreased "
+          "text": "berkurang "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3607,7 +3607,7 @@
           "text": ""
         }
       ],
-      "name": "Fatigue "
+      "name": "Kelelahan "
     },
     {
       "id": "Label_ExamGimmickTiredFix_Produce",
@@ -3620,10 +3620,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For every 1 Muscle Pain, your stamina is reduced by 1 at the start of your turn "
+          "text": "Tiap 1 Muscle Pain, Stamina kamu berkurang 1 di awal Turnmu "
         }
       ],
-      "name": "Fatigue "
+      "name": "Kelelahan "
     },
     {
       "id": "Label_ExamGrowEffectLessonAddAdditive",
@@ -3646,7 +3646,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3666,7 +3666,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3679,7 +3679,7 @@
           "text": ""
         }
       ],
-      "name": "Param Gain Increase Boost"
+      "name": "Penambahan Kenaikan Perolehan Param"
     },
     {
       "id": "Label_ExamHandGraveCountCardDraw",
@@ -3695,7 +3695,7 @@
           "text": "Replace Hand "
         }
       ],
-      "name": "Replace Hand "
+      "name": "Ganti Tangan "
     },
     {
       "id": "Label_ExamHandHold",
@@ -3708,10 +3708,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: cards are not discarded "
+          "text": "Saat Turn berakhir: kartu gak dibuang "
         }
       ],
-      "name": "Carry Over Hand "
+      "name": "Bawa Tangan "
     },
     {
       "id": "Label_ExamLesson",
@@ -3739,7 +3739,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3759,7 +3759,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3772,7 +3772,7 @@
           "text": ""
         }
       ],
-      "name": "Focus Gain Increase "
+      "name": "Kenaikan Perolehan Focus "
     },
     {
       "id": "Label_ExamLessonBuffAdditiveFix",
@@ -3795,7 +3795,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3815,7 +3815,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Additional "
+          "text": "Tambahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3828,7 +3828,7 @@
           "text": ""
         }
       ],
-      "name": "Additional Focus Increase "
+      "name": "Kenaikan Focus Tambahan "
     },
     {
       "id": "Label_ExamLessonBuffMultiple",
@@ -3851,7 +3851,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-related "
+          "text": " terkait "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3871,7 +3871,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3891,7 +3891,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3904,7 +3904,7 @@
           "text": ""
         }
       ],
-      "name": "Focus Enhance "
+      "name": "Penguatan Focus "
     },
     {
       "id": "Label_ExamLessonBuffReduce",
@@ -3927,10 +3927,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Consume "
+          "text": "Pakai "
         }
       ],
-      "name": "Focus Cost "
+      "name": "Biaya Focus "
     },
     {
       "id": "Label_ExamLessonBuff_Exam",
@@ -3953,7 +3953,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3973,7 +3973,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         }
       ],
       "name": "Focus "
@@ -3989,7 +3989,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For every 1 Focus, "
+          "text": "Tiap 1 Focus, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4009,7 +4009,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased by 1 "
+          "text": "perolehan naik 1 "
         }
       ],
       "name": "Focus "
@@ -4045,7 +4045,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increase is less than "
+          "text": "kenaikannya kurang dari "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4065,7 +4065,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": it becomes "
+          "text": ": jadi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4098,7 +4098,7 @@
           "text": ""
         }
       ],
-      "name": "Param Increase Value Change "
+      "name": "Perubahan Nilai Kenaikan Param "
     },
     {
       "id": "Label_ExamLessonChangeSpecifyMoreThan",
@@ -4131,7 +4131,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increase is less than "
+          "text": "kenaikannya kurang dari "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4151,7 +4151,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": it becomes "
+          "text": ": jadi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4171,7 +4171,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change to"
+          "text": "Ubah ke"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4184,7 +4184,7 @@
           "text": ""
         }
       ],
-      "name": "Distracted "
+      "name": "Gak Fokus "
     },
     {
       "id": "Label_ExamLessonFix",
@@ -4197,7 +4197,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Param "
+          "text": "Param Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4217,10 +4217,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased by this "
+          "text": "meningkat sebesar ini "
         }
       ],
-      "name": "Fixed Param "
+      "name": "Parameter Tetap "
     },
     {
       "id": "Label_ExamLessonValueMultiple",
@@ -4243,7 +4243,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4263,7 +4263,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased (including gain due to "
+          "text": "nambah (termasuk kenaikan dari "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4286,7 +4286,7 @@
           "text": ") "
         }
       ],
-      "name": "Param Increase Amount "
+      "name": "Besaran Kenaikan Param "
     },
     {
       "id": "Label_ExamLessonValueMultipleDependReviewOrAggressive",
@@ -4309,7 +4309,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "or "
+          "text": "atau "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4329,7 +4329,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "For each 1 of the minimum value, "
+          "text": "Tiap 1 dari nilai minimum, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4362,7 +4362,7 @@
           "text": ""
         }
       ],
-      "name": "Pride "
+      "name": "Kebanggaan "
     },
     {
       "id": "Label_ExamLessonValueMultipleDown",
@@ -4385,7 +4385,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4428,7 +4428,7 @@
           "text": ") "
         }
       ],
-      "name": "Param Increase Amount "
+      "name": "Besaran Kenaikan Param "
     },
     {
       "id": "Label_ExamMetamorphoseAfter_Exam",
@@ -4451,7 +4451,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Increase the amount gained by 25% and/ "
+          "text": "Naikin jumlah perolehan sebesar 25% dan/ "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4471,7 +4471,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4491,7 +4491,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4511,10 +4511,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased by 1"
+          "text": "perolehan turun 1"
         }
       ],
-      "name": "Metamorphose (Performance) "
+      "name": "Metamorphose (Pertunjukan) "
     },
     {
       "id": "Label_ExamMetamorphoseAfter_Produce",
@@ -4537,7 +4537,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Increase the amount gained by 25% and/ "
+          "text": "Naikin jumlah perolehan sebesar 25% dan/ "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4557,7 +4557,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4577,7 +4577,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4597,10 +4597,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased by 1"
+          "text": "perolehan turun 1"
         }
       ],
-      "name": "Metamorphose (Performance) "
+      "name": "Metamorphose (Pertunjukan) "
     },
     {
       "id": "Label_ExamMetamorphose_Exam",
@@ -4643,7 +4643,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4663,7 +4663,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4683,7 +4683,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Add 1 to the amount gained and/ "
+          "text": "Tambah 1 ke jumlah perolehan dan/ "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4713,7 +4713,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Metamorphose (Prep) "
+          "text": "Metamorfosis (Prep) "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4723,7 +4723,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "After it ends, "
+          "text": "Setelah selesai, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4746,7 +4746,7 @@
           "text": "becomes "
         }
       ],
-      "name": "Metamorphose (Prep) "
+      "name": "Metamorphose (Persiapan) "
     },
     {
       "id": "Label_ExamMetamorphose_Produce",
@@ -4759,7 +4759,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "During the first half of the turns, "
+          "text": "Selama paruh pertama Turn, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4779,7 +4779,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4799,7 +4799,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4819,7 +4819,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Add 1 to the amount gained and/ "
+          "text": "Tambah 1 ke jumlah perolehan dan/ "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4849,7 +4849,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Metamorphose (Prep) "
+          "text": "Metamorfosis (Prep) "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4859,7 +4859,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "After it ends, "
+          "text": "Setelah selesai, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4882,7 +4882,7 @@
           "text": "becomes "
         }
       ],
-      "name": "Metamorphose (Prep) "
+      "name": "Metamorphose (Persiapan) "
     },
     {
       "id": "Label_ExamOverPreservation_Exam",
@@ -4905,7 +4905,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are reduced by 100%\nWhen removed: "
+          "text": "perolehan dan biaya Stamina turun 100%\nSaat dihapus: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4915,7 +4915,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Energy "
+          "text": "Energy Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4935,7 +4935,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4965,7 +4965,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change, or state removal: "
+          "text": "Perubahan, atau penghapusan state: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4975,7 +4975,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5015,7 +5015,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Param Value "
+          "text": "Nilai Param "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5035,7 +5035,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5065,7 +5065,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stage 3, so you cannot change from "
+          "text": "Stage 3, jadi kamu gak bisa ngubah dari "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5075,7 +5075,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5085,7 +5085,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "to "
+          "text": "ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5105,7 +5105,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Cannot change to "
+          "text": "Gak bisa berubah jadi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5125,7 +5125,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "to "
+          "text": "ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5135,7 +5135,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5165,10 +5165,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "removal effects do not activate "
+          "text": "efek penghapusan gak aktif "
         }
       ],
-      "name": "Relaxed "
+      "name": "Santai "
     },
     {
       "id": "Label_ExamOverPreservation_Produce",
@@ -5191,7 +5191,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5201,7 +5201,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change \n "
+          "text": "Ubah \n "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5221,7 +5221,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are reduced by 100%\nWhen removed: "
+          "text": "perolehan dan biaya Stamina turun 100%\nSaat dihapus: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5231,7 +5231,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Energy "
+          "text": "Energy Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5251,7 +5251,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5281,7 +5281,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change, or state removal: "
+          "text": "Perubahan, atau penghapusan state: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5291,7 +5291,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5331,7 +5331,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Param Value "
+          "text": "Nilai Param "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5351,7 +5351,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5381,7 +5381,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stage 3, so you cannot change from "
+          "text": "Stage 3, jadi kamu gak bisa ngubah dari "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5391,7 +5391,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5401,7 +5401,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "to "
+          "text": "ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5421,7 +5421,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Cannot change to "
+          "text": "Gak bisa berubah jadi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5441,7 +5441,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "to "
+          "text": "ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5451,7 +5451,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Relaxed "
+          "text": "Rileks "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5481,10 +5481,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "removal effects do not activate "
+          "text": "efek penghapusan gak aktif "
         }
       ],
-      "name": "Relaxed "
+      "name": "Santai "
     },
     {
       "id": "Label_ExamPanic",
@@ -5497,7 +5497,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "The Stamina cost of cards in hand is randomly changed "
+          "text": "Biaya Stamina kartu di tangan diubah secara acak "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5510,7 +5510,7 @@
           "text": ""
         }
       ],
-      "name": "Whimsy "
+      "name": "Iseng "
     },
     {
       "id": "Label_ExamParameterBuff",
@@ -5533,7 +5533,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased by 50% "
+          "text": "perolehan naik 50% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5569,7 +5569,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5589,7 +5589,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5602,7 +5602,7 @@
           "text": ""
         }
       ],
-      "name": "Good Shape Gain Increase "
+      "name": "Kenaikan Perolehan Good Shape "
     },
     {
       "id": "Label_ExamParameterBuffAdditiveFix",
@@ -5625,7 +5625,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5645,7 +5645,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Additional "
+          "text": "Tambahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5658,7 +5658,7 @@
           "text": ""
         }
       ],
-      "name": "Additional Good Shape Increase "
+      "name": "Kenaikan Good Shape Tambahan "
     },
     {
       "id": "Label_ExamParameterBuffMultiplePerTurn",
@@ -5701,7 +5701,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5721,7 +5721,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ", it is increased by 10% for each turn "
+          "text": ", naik 10% tiap Turn "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5757,10 +5757,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Consume "
+          "text": "Pakai "
         }
       ],
-      "name": "Excellent Shape Cost "
+      "name": "Biaya Excellent Shape "
     },
     {
       "id": "Label_ExamParameterBuffReduce",
@@ -5783,10 +5783,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Consume "
+          "text": "Pakai "
         }
       ],
-      "name": "Good Shape Cost "
+      "name": "Biaya Good Shape "
     },
     {
       "id": "Label_ExamPlayableValueAdd_Exam",
@@ -5799,7 +5799,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Can use an additional skill card"
+          "text": "Bisa pakai 1 Skill Card tambahan"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5812,7 +5812,7 @@
           "text": ""
         }
       ],
-      "name": "Skill card uses increase "
+      "name": "Pemakaian Skill Card Naik "
     },
     {
       "id": "Label_ExamPlayableValueAdd_Produce",
@@ -5825,10 +5825,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Can use an additional skill card this turn "
+          "text": "Bisa pakai 1 Skill Card tambahan di turn ini "
         }
       ],
-      "name": "Skill card uses increase "
+      "name": "Pemakaian Skill Card Naik "
     },
     {
       "id": "Label_ExamPlayableValueHold",
@@ -5841,7 +5841,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: unused skill card uses are carried over to the next turn"
+          "text": "Saat Turn berakhir: sisa pemakaian Skill Card dibawa ke Turn berikutnya"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5854,7 +5854,7 @@
           "text": ""
         }
       ],
-      "name": "Use Count Carryover "
+      "name": "Jumlah Pemakaian Kebawa "
     },
     {
       "id": "Label_ExamPreservation_Exam",
@@ -5887,7 +5887,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are decreased by 50%\nWhen removed, "
+          "text": "perolehan dan biaya Stamina turun 50%\nSaat dihapus, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5897,7 +5897,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5917,7 +5917,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5947,7 +5947,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are decreased by 75%\nWhen removed, "
+          "text": "perolehan dan biaya Stamina turun 75%\nSaat dihapus, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5957,7 +5957,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5977,7 +5977,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Energy "
+          "text": "Energy Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5997,7 +5997,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6043,7 +6043,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change to\nIf already "
+          "text": "Ubah ke\nIf already "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6063,7 +6063,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ": changes to Stage 2\n\n▼Stage 1\n"
+          "text": ": berubah ke Stage 2\n\n▼Stage 1\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6083,7 +6083,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are decreased by 50%\nWhen removed, "
+          "text": "perolehan dan biaya Stamina turun 50%\nSaat dihapus, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6093,7 +6093,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6113,7 +6113,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6143,7 +6143,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain and Stamina cost are decreased by 75%\nWhen removed, "
+          "text": "perolehan dan biaya Stamina turun 75%\nSaat dihapus, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6153,7 +6153,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enthusiasm "
+          "text": "Antusiasme "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6173,7 +6173,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Fixed Energy "
+          "text": "Energy Tetap "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6193,7 +6193,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card uses increase "
+          "text": "Pemakaian skill card bertambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6229,7 +6229,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6249,7 +6249,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6262,7 +6262,7 @@
           "text": ""
         }
       ],
-      "name": "Good Impression Gain Increase "
+      "name": "Kenaikan Perolehan Good Impression "
     },
     {
       "id": "Label_ExamReviewAdditiveFix",
@@ -6285,7 +6285,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6305,7 +6305,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Additional "
+          "text": "Tambahan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6318,7 +6318,7 @@
           "text": ""
         }
       ],
-      "name": "Additional Good Impression Increase "
+      "name": "Kenaikan Good Impression Tambahan "
     },
     {
       "id": "Label_ExamReviewCountAdd_Exam",
@@ -6331,7 +6331,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Triggers at end of turn "
+          "text": "Aktif di akhir turn "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6351,7 +6351,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-related "
+          "text": " terkait "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6391,7 +6391,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Increased number of times "
+          "text": "Jumlah pemakaiannya nambah "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6404,7 +6404,7 @@
           "text": ""
         }
       ],
-      "name": "Additional Good Impression activation "
+      "name": "Aktivasi Good Impression tambahan "
     },
     {
       "id": "Label_ExamReviewCountAdd_Produce",
@@ -6417,7 +6417,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Triggers at end of turn "
+          "text": "Aktif di akhir turn "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6437,7 +6437,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-related "
+          "text": " terkait "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6457,10 +6457,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain count is increased\n"
+          "text": "jumlah kenaikannya nambah\n"
         }
       ],
-      "name": "Additional Good Impression activation "
+      "name": "Aktivasi Good Impression tambahan "
     },
     {
       "id": "Label_ExamReviewMultiple",
@@ -6483,7 +6483,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "-related "
+          "text": " terkait "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6503,7 +6503,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is by "
+          "text": "perolehan sebesar "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6523,7 +6523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6536,7 +6536,7 @@
           "text": ""
         }
       ],
-      "name": "Good Impression Enhancement "
+      "name": "Penguatan Good Impression "
     },
     {
       "id": "Label_ExamReviewReduce",
@@ -6559,10 +6559,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Consume "
+          "text": "Pakai "
         }
       ],
-      "name": "Good Impressions Cost "
+      "name": "Biaya Good Impression "
     },
     {
       "id": "Label_ExamReview_Exam",
@@ -6575,7 +6575,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: "
+          "text": "Saat turn berakhir: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6615,7 +6615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " is increased. When the turn starts: Good Impression is decreased by 1 "
+          "text": " bertambah. Saat Turn dimulai: Good Impression berkurang 1 "
         }
       ],
       "name": "Good Impression "
@@ -6631,7 +6631,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: increases by 1 for each good impression "
+          "text": "Saat Turn berakhir: bertambah 1 tiap Good Impression "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6651,7 +6651,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased by 1. When the turn starts: Good Impression is decreased by 1 "
+          "text": "bertambah 1. Saat Turn dimulai: Good Impression berkurang 1 "
         }
       ],
       "name": "Good Impression "
@@ -6667,10 +6667,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "exam_template利用"
+          "text": "exam_template penggunaan"
         }
       ],
-      "name": "Stamina cost change "
+      "name": "Perubahan Biaya Stamina "
     },
     {
       "id": "Label_ExamSearchPlayCardValueBuff",
@@ -6683,10 +6683,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "exam_template利用"
+          "text": "exam_template penggunaan"
         }
       ],
-      "name": "Card Effect Increase "
+      "name": "Kenaikan Efek Card "
     },
     {
       "id": "Label_ExamStaminaConsumptionAdd",
@@ -6699,7 +6699,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina cost is increased by 100% "
+          "text": "Biaya Stamina naik 100% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6712,7 +6712,7 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost increase "
+      "name": "Kenaikan Biaya Stamina "
     },
     {
       "id": "Label_ExamStaminaConsumptionAddDown",
@@ -6725,7 +6725,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Changes the effect of Stamina cost increase to 50% "
+          "text": "Mengubah efek kenaikan biaya Stamina jadi 50% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6738,7 +6738,7 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost increase effect decrease "
+      "name": "Pengurangan Efek Kenaikan Biaya Stamina "
     },
     {
       "id": "Label_ExamStaminaConsumptionAddFix",
@@ -6751,7 +6751,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card Stamina cost is "
+          "text": "Biaya Stamina Skill Card "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6771,7 +6771,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6784,7 +6784,7 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost addition "
+      "name": "Penambahan Biaya Stamina "
     },
     {
       "id": "Label_ExamStaminaConsumptionDown",
@@ -6797,7 +6797,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina cost is decreased by 50% "
+          "text": "Biaya Stamina turun 50% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6810,7 +6810,7 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost decrease "
+      "name": "Pengurangan Biaya Stamina "
     },
     {
       "id": "Label_ExamStaminaConsumptionDownAdd",
@@ -6823,7 +6823,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Changes the effect of Stamina cost decrease to 60% "
+          "text": "Mengubah efek penurunan biaya Stamina jadi 60% "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6836,7 +6836,7 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost decrease effect increase "
+      "name": "Kenaikan Efek Pengurangan Biaya Stamina "
     },
     {
       "id": "Label_ExamStaminaConsumptionDownFix",
@@ -6849,7 +6849,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill card Stamina cost is by "
+          "text": "Biaya Stamina Skill Card "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6869,7 +6869,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "decreased "
+          "text": "berkurang "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6882,12 +6882,12 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost reduction "
+      "name": "Pengurangan Biaya Stamina "
     },
     {
       "id": "Label_ExamStaminaDamage",
       "produceDescriptions": [],
-      "name": "Stamina Decrease "
+      "name": "Stamina Berkurang "
     },
     {
       "id": "Label_ExamStaminaRecoverAdd",
@@ -6900,7 +6900,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina Recovery effect is by "
+          "text": "Efek Recovery Stamina "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6920,15 +6920,15 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased "
+          "text": "naik "
         }
       ],
-      "name": "Increased Stamina Recovery Effect "
+      "name": "Kenaikan Efek Pemulihan Stamina "
     },
     {
       "id": "Label_ExamStaminaRecoverFix",
       "produceDescriptions": [],
-      "name": "Stamina Recovery "
+      "name": "Pemulihan Stamina "
     },
     {
       "id": "Label_ExamStaminaRecoverRestriction",
@@ -6941,10 +6941,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina will not be recovered "
+          "text": "Stamina gak bakal dipulihin "
         }
       ],
-      "name": "Stamina Recovery Disabled "
+      "name": "Pemulihan Stamina Nonaktif "
     },
     {
       "id": "Label_ExamStaminaReduceChange",
@@ -6967,7 +6967,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": " or below Stamina cost is set to 1 "
+          "text": " atau kurang biaya Stamina diset jadi 1 "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6980,7 +6980,7 @@
           "text": ""
         }
       ],
-      "name": "Reduced Stamina usage "
+      "name": "Konsumsi Stamina Berkurang "
     },
     {
       "id": "Label_ExamStaminaReduceFix",
@@ -6993,7 +6993,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Without taking into account enhancements or debuffs, "
+          "text": "Tanpa ngitung enhancement atau debuff, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7013,10 +7013,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is ignored, consumes Stamina directly "
+          "text": "diabaikan, langsung makan Stamina "
         }
       ],
-      "name": "Fixed Stamina Cost "
+      "name": "Biaya Stamina Tetap "
     },
     {
       "id": "Label_ExamStaminaReduceFixAffected",
@@ -7039,10 +7039,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is ignored, consumes Stamina directly "
+          "text": "diabaikan, langsung makan Stamina "
         }
       ],
-      "name": "Stamina usage "
+      "name": "Konsumsi Stamina "
     },
     {
       "id": "Label_ExamStaminaThresholdAddRestriction",
@@ -7055,7 +7055,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Will not enter the Stamina cost increase state "
+          "text": "Gak bakal masuk state kenaikan biaya Stamina "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7068,7 +7068,7 @@
           "text": ""
         }
       ],
-      "name": "Stamina cost increase immunity"
+      "name": "Imun Kenaikan Biaya Stamina"
     },
     {
       "id": "Label_ExamStanceReset",
@@ -7101,7 +7101,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] and ["
+          "text": "] dan ["
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7121,10 +7121,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] are reset "
+          "text": "] di-reset "
         }
       ],
-      "name": "Stance Removal "
+      "name": "Lepas Posisi "
     },
     {
       "id": "Label_ExamStatusEnchant",
@@ -7137,10 +7137,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "exam_template利用"
+          "text": "exam_template penggunaan"
         }
       ],
-      "name": "Ongoing Effect "
+      "name": "Efek Berjalan "
     },
     {
       "id": "Label_ExamStatusEnchantEncore",
@@ -7183,7 +7183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "While active, only activates the first time this card itself is used\nthereafter, "
+          "text": "While active, only activates the first time this card itself is used\nsetelah itu, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7203,7 +7203,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "While active, when the specified condition is met, reuse this card once per turn (does not consume Skill Card cost) "
+          "text": "Selama aktif, kalo syarat yang ditentukan terpenuhi, pakai ulang kartu ini sekali per Turn (gak mengonsumsi biaya Skill Card) "
         }
       ],
       "name": "Replay "
@@ -7219,7 +7219,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: "
+          "text": "Saat turn berakhir: "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7259,10 +7259,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "increased. When stamina is decreased: Excitement is decreased by 1 "
+          "text": "bertambah. Saat Stamina berkurang: Excitement berkurang 1 "
         }
       ],
-      "name": "Excitement "
+      "name": "Heboh "
     },
     {
       "id": "Label_ExamUplifting_Produce",
@@ -7275,7 +7275,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "When the turn ends: increases by 1 for each excitement "
+          "text": "Saat Turn berakhir: bertambah 1 tiap Excitement "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7295,10 +7295,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is increased by 1. When Stamina is decreased: Excitement is decreased by 1 "
+          "text": "bertambah 1. Saat Stamina berkurang: Excitement berkurang 1 "
         }
       ],
-      "name": "Excitement "
+      "name": "Heboh "
     },
     {
       "id": "Label_FullPowerPointAdd",
@@ -7311,7 +7311,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7321,7 +7321,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased\n"
+          "text": "kenaikannya nambah\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7331,7 +7331,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7341,7 +7341,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7351,7 +7351,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7361,7 +7361,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7371,7 +7371,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7381,10 +7381,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Full Power Point Increase "
+      "name": "Kenaikan Full Power Point "
     },
     {
       "id": "Label_FullPowerPointReduce",
@@ -7397,7 +7397,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7407,7 +7407,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased\n"
+          "text": "kenaikannya berkurang\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7417,7 +7417,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7427,7 +7427,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\nGain value will not drop to 0\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\nNilai perolehan gak bakal turun sampai 0\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7437,7 +7437,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7447,7 +7447,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7457,7 +7457,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7467,10 +7467,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Full Power Point Decrease "
+      "name": "Pengurangan Full Power Point "
     },
     {
       "id": "Label_HighScoreRushGold",
@@ -7483,10 +7483,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "An item obtainable in Kunio Juo's Idol enhancement Month〜Twinkling of the Stars〜 Can be used in the event gacha."
+          "text": "Item yang bisa didapat di Bulan Peningkatan Idol Kunio Juo〜Twinkling of the Stars〜 Bisa dipakai di gacha event."
         }
       ],
-      "name": "Starlight "
+      "name": "Cahaya Bintang "
     },
     {
       "id": "Label_InitialAdd",
@@ -7502,7 +7502,7 @@
           "text": "Start Hand Effect Get "
         }
       ],
-      "name": "Start Hand Effect Get "
+      "name": "Dapet Efek Tangan Awal "
     },
     {
       "id": "Label_LessonAdd",
@@ -7515,7 +7515,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Param Value "
+          "text": "Nilai Param "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7525,7 +7525,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased\n"
+          "text": "kenaikannya nambah\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7545,7 +7545,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7555,7 +7555,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7565,7 +7565,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7575,7 +7575,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7585,10 +7585,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Param Value "
+      "name": "Nilai Param "
     },
     {
       "id": "Label_LessonBonus",
@@ -7601,10 +7601,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Increase parameter gains from Lessons, Self-Lessons, Public Lessons, Exams, and Auditions "
+          "text": "Naikkan perolehan Param dari Lesson, Self-Lesson, Public Lesson, Exam, dan Audition "
         }
       ],
-      "name": "Param Bonus "
+      "name": "Bonus Param "
     },
     {
       "id": "Label_LessonBuffAdd",
@@ -7617,10 +7617,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Focus gain is increased "
+          "text": "Kenaikan Focus nambah "
         }
       ],
-      "name": "Focus Value Increase "
+      "name": "Kenaikan Nilai Focus "
     },
     {
       "id": "Label_LessonBuffReduce",
@@ -7633,10 +7633,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Focus gain is decreased "
+          "text": "Kenaikan Focus berkurang "
         }
       ],
-      "name": "Focus Value Decrease "
+      "name": "Pengurangan Nilai Focus "
     },
     {
       "id": "Label_LessonCountAdd",
@@ -7659,7 +7659,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain count is increased\n"
+          "text": "jumlah kenaikannya nambah\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7679,7 +7679,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7689,7 +7689,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7699,7 +7699,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7709,7 +7709,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7719,10 +7719,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Param Increase Count "
+      "name": "Jumlah Kenaikan Param "
     },
     {
       "id": "Label_LessonCountReduce",
@@ -7745,7 +7745,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain count is decreased\n"
+          "text": "jumlah kenaikannya berkurang\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7765,7 +7765,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\nGain count will not drop to 0\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\nGain count will not drop to 0\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7775,7 +7775,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7785,7 +7785,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7795,7 +7795,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7805,10 +7805,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Param Increase Count "
+      "name": "Jumlah Kenaikan Param "
     },
     {
       "id": "Label_LessonDependBlockAdd",
@@ -7824,7 +7824,7 @@
           "text": "Energy-based Param Multiplier Increase "
         }
       ],
-      "name": "Energy-based Param Multiplier Increase "
+      "name": "Kenaikan Pengali Param Berbasis Energi "
     },
     {
       "id": "Label_LessonDependExamCardPlayAggressiveAdd",
@@ -7840,7 +7840,7 @@
           "text": "Motivation-based Param Multiplier Increase "
         }
       ],
-      "name": "Motivation-based Param Multiplier Increase "
+      "name": "Kenaikan Pengali Param Berbasis Motivation "
     },
     {
       "id": "Label_LessonDependExamReviewAdd",
@@ -7856,7 +7856,7 @@
           "text": "Good Impression-based Param Multiplier Increase "
         }
       ],
-      "name": "Good Impression-based Param Multiplier Increase "
+      "name": "Kenaikan Pengali Param Berbasis Good Impression "
     },
     {
       "id": "Label_LessonReduce",
@@ -7869,7 +7869,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Param Value "
+          "text": "Nilai Param "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7879,7 +7879,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased\n"
+          "text": "kenaikannya berkurang\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7899,7 +7899,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\nGain value will not drop to 0\n "
+          "text": "skill card tanpa efek gak kena kenaikannya\nNilai perolehan gak bakal turun sampai 0\n "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7909,7 +7909,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7919,7 +7919,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7929,7 +7929,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7939,10 +7939,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Param Value "
+      "name": "Nilai Param "
     },
     {
       "id": "Label_LessonSupport",
@@ -7955,15 +7955,15 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Upgraded until the end of the turn "
+          "text": "Di-Upgrade sampai akhir Turn "
         }
       ],
-      "name": "Temporary Upgrade "
+      "name": "Upgrade Sementara "
     },
     {
       "id": "Label_MemoryAbilityIsUniqueActivation",
       "produceDescriptions": [],
-      "name": "Can't Activate Multiple Times "
+      "name": "Gak Bisa Aktif Berkali-kali "
     },
     {
       "id": "Label_MentalSkillCard",
@@ -7986,10 +7986,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards that primarily provide support effects "
+          "text": "Skill Card yang utamanya ngasih efek support "
         }
       ],
-      "name": "Mental Skill Card "
+      "name": "Skill Card Mental "
     },
     {
       "id": "Label_MoveEffectTrigger",
@@ -8002,10 +8002,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Activates when this Skill Card is moved to the specified location\n(activates up to once per turn) "
+          "text": "Aktif saat Skill Card ini dipindah ke lokasi yang ditentukan\n(aktif maksimal sekali per Turn) "
         }
       ],
-      "name": "On Move Effect "
+      "name": "Efek Pas Pindah "
     },
     {
       "id": "Label_NoDeckDuplication",
@@ -8018,10 +8018,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Cannot have more than one, and cannot be additionally obtained or copied "
+          "text": "Gak bisa punya lebih dari satu, dan gak bisa ditambah atau dicopy "
         }
       ],
-      "name": "No dupe "
+      "name": "Gak bisa dobel "
     },
     {
       "id": "Label_OnHitEffect",
@@ -8034,7 +8034,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "An effect that activates when using Skill Cards and P Drinks ("
+          "text": "Efek yang aktif saat memakai Skill Card dan P-Drink ("
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8044,7 +8044,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8057,7 +8057,7 @@
           "text": "excluding) "
         }
       ],
-      "name": "Direct Effect "
+      "name": "Efek Langsung "
     },
     {
       "id": "Label_ParameterBuffMultiplePerTurnAdd",
@@ -8070,10 +8070,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Excellent Shape gain is increased "
+          "text": "Kenaikan Excellent Shape nambah "
         }
       ],
-      "name": "Excellent Shape Value Increase "
+      "name": "Kenaikan Nilai Excellent Shape "
     },
     {
       "id": "Label_ParameterBuffMultiplePerTurnReduce",
@@ -8086,10 +8086,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Excellent Shape gain is decreased "
+          "text": "Kenaikan Excellent Shape berkurang "
         }
       ],
-      "name": "Excellent Shape Value Decrease "
+      "name": "Pengurangan Nilai Excellent Shape "
     },
     {
       "id": "Label_ParameterBuffTurnAdd",
@@ -8102,10 +8102,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Good Shape gain is increased"
+          "text": "Kenaikan Good Shape nambah"
         }
       ],
-      "name": "Good Shape Value Increase "
+      "name": "Kenaikan Nilai Good Shape "
     },
     {
       "id": "Label_ParameterBuffTurnReduce",
@@ -8118,10 +8118,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Good Shape gain is decreased"
+          "text": "Kenaikan Good Shape berkurang"
         }
       ],
-      "name": "Good Shape Value Decrease "
+      "name": "Pengurangan Nilai Good Shape "
     },
     {
       "id": "Label_PlayEffectTriggerChange",
@@ -8137,7 +8137,7 @@
           "text": "Effect Activation Condition Replacement "
         }
       ],
-      "name": "Effect Activation Condition Replacement "
+      "name": "Penggantian Syarat Aktif Efek "
     },
     {
       "id": "Label_PlayMovePositionTypeChange",
@@ -8153,7 +8153,7 @@
           "text": "Post-use Destination Change "
         }
       ],
-      "name": "Post-use Destination Change "
+      "name": "Perubahan Tujuan Setelah Dipake "
     },
     {
       "id": "Label_PlayTriggerChange",
@@ -8169,7 +8169,7 @@
           "text": "Use Condition Replacement "
         }
       ],
-      "name": "Use Condition Replacement "
+      "name": "Perubahan Syarat Pakai "
     },
     {
       "id": "Label_ProduceCardChange",
@@ -8182,10 +8182,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Transforms a skill card into a different skill card and adds it to the deck until the end of the production (Upgrade level is inherited) "
+          "text": "Mengubah satu Skill Card jadi Skill Card lain dan menambahkannya ke deck sampai akhir Produce (level Upgrade diwariskan) "
         }
       ],
-      "name": "Change "
+      "name": "Ganti "
     },
     {
       "id": "Label_ProduceCardChangeSelect",
@@ -8198,10 +8198,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change a selected Skill Card into a different Skill Card and add it to the deck until the end of produce (inherits enhancement stage) "
+          "text": "Mengubah Skill Card yang dipilih jadi Skill Card lain dan menambahkannya ke deck sampai akhir Produce (mewarisi stage enhancement) "
         }
       ],
-      "name": "Select Change "
+      "name": "Perubahan Pilihan "
     },
     {
       "id": "Label_ProduceCardDelete",
@@ -8214,10 +8214,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Removes a skill card from the deck until the end of the production "
+          "text": "Menghapus satu Skill Card dari deck sampai akhir Produce "
         }
       ],
-      "name": "Delete "
+      "name": "Hapus "
     },
     {
       "id": "Label_ProduceCardDuplicate",
@@ -8230,10 +8230,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Copies a skill card and adds it to the deck until the end of the production "
+          "text": "Menyalin satu Skill Card dan menambahkannya ke deck sampai akhir Produce "
         }
       ],
-      "name": "Copy "
+      "name": "Salin "
     },
     {
       "id": "Label_ProduceCardExclude",
@@ -8246,10 +8246,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Banned skill cards will not appear again for the rest of the production "
+          "text": "Skill Card yang dilarang gak bakal muncul lagi sampai Produce selesai "
         }
       ],
-      "name": "Skill Card Ban "
+      "name": "Skill Card Dilarang "
     },
     {
       "id": "Label_ProduceCardGrowEffect",
@@ -8272,10 +8272,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "has not yet ended: Skill card ability is changed\nDoes not affect skill cards without the target effect "
+          "text": "belum berakhir: kemampuan Skill Card diubah\nGak mempengaruhi Skill Card tanpa efek target "
         }
       ],
-      "name": "[Growth Support] "
+      "name": "[Dukungan Pertumbuhan] "
     },
     {
       "id": "Label_ProduceCardMovePositionType_Lost",
@@ -8318,35 +8318,35 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Move to Exclude until finished "
+          "text": "Pindah ke Exclude sampe selesai "
         }
       ],
-      "name": "Once During Lesson "
+      "name": "Sekali Selama Lesson "
     },
     {
       "id": "Label_ProduceCardPositionType_DeckFirst",
       "produceDescriptions": [],
-      "name": "Top of the deck "
+      "name": "Atas Deck "
     },
     {
       "id": "Label_ProduceCardPositionType_DeckLast",
       "produceDescriptions": [],
-      "name": "Bottom of the deck "
+      "name": "Bawah Deck "
     },
     {
       "id": "Label_ProduceCardPositionType_DeckRandom",
       "produceDescriptions": [],
-      "name": "Random Position in Deck "
+      "name": "Posisi Acak di Deck "
     },
     {
       "id": "Label_ProduceCardPositionType_Grave",
       "produceDescriptions": [],
-      "name": "Discard "
+      "name": "Buang "
     },
     {
       "id": "Label_ProduceCardPositionType_Hand",
       "produceDescriptions": [],
-      "name": "Hand "
+      "name": "Tangan "
     },
     {
       "id": "Label_ProduceCardPositionType_Hold",
@@ -8369,7 +8369,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Change: Moves to the hand\n"
+          "text": "Berubah: Pindah ke tangan\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8379,15 +8379,15 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Can store up to 2 skill cards. If there are more than 2 skill cards, the oldest cards are sent to the discard pile "
+          "text": "Bisa menyimpan sampai 2 Skill Card. Kalo ada lebih dari 2 Skill Card, kartu paling lama dikirim ke discard pile "
         }
       ],
-      "name": "Reserve "
+      "name": "Ditahan "
     },
     {
       "id": "Label_ProduceCardPositionType_Lost",
       "produceDescriptions": [],
-      "name": "Banished "
+      "name": "Dibuang "
     },
     {
       "id": "Label_ProduceCardUpgrade",
@@ -8400,7 +8400,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Enhances a skill card until the end of the production "
+          "text": "Meng-Enhance satu Skill Card sampai akhir Produce "
         }
       ],
       "name": "Upgrade "
@@ -8416,10 +8416,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Common to all plans "
+          "text": "Umum buat semua Plan "
         }
       ],
-      "name": "Common "
+      "name": "Umum "
     },
     {
       "id": "Label_ProducePlanType1",
@@ -8452,7 +8452,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] and ["
+          "text": "] dan ["
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8472,7 +8472,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] are used to develop in this plan "
+          "text": "] dipakai buat berkembang di plan ini "
         }
       ],
       "name": "Sense "
@@ -8508,7 +8508,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] and ["
+          "text": "] dan ["
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8528,7 +8528,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] are used to develop in this plan "
+          "text": "] dipakai buat berkembang di plan ini "
         }
       ],
       "name": "Logic "
@@ -8614,7 +8614,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] are used to develop in this plan "
+          "text": "] dipakai buat berkembang di plan ini "
         }
       ],
       "name": "Anomaly "
@@ -8630,7 +8630,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Plan is "
+          "text": "Plan-nya "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -8650,10 +8650,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Activated only when producing an idol"
+          "text": "Cuma aktif saat mem-produce idol"
         }
       ],
-      "name": "【Sense Only】"
+      "name": "【Khusus Sense】"
     },
     {
       "id": "Label_ProduceSkillPlanType2",
@@ -8666,7 +8666,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Plan is "
+          "text": "Plan-nya "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -8686,10 +8686,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Activated only when producing an idol"
+          "text": "Cuma aktif saat mem-produce idol"
         }
       ],
-      "name": "【Logic Only】"
+      "name": "【Khusus Logic】"
     },
     {
       "id": "Label_ProduceSkillPlanType3",
@@ -8702,7 +8702,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Plan is "
+          "text": "Plan-nya "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -8722,10 +8722,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Activated only when producing an idol"
+          "text": "Cuma aktif saat mem-produce idol"
         }
       ],
-      "name": "【Anomaly Only】"
+      "name": "【Khusus Anomaly】"
     },
     {
       "id": "Label_ProduceStepType_EventSchool",
@@ -8738,10 +8738,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "School activities include the following schedules:\nClasses, Jobs "
+          "text": "Kegiatan sekolah termasuk jadwal ini:\nKelas, Job "
         }
       ],
-      "name": "School Activities "
+      "name": "Aktivitas Sekolah "
     },
     {
       "id": "Label_ProduceStepType_Present",
@@ -8754,35 +8754,35 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Presents could be gained from:\nAllowance, Gift "
+          "text": "Hadiah bisa didapet dari:\nTunjangan, Hadiah "
         }
       ],
-      "name": "Present "
+      "name": "Hadiah "
     },
     {
       "id": "Label_ProduceType_FirstStar",
       "produceDescriptions": [],
-      "name": "Hajime Only "
+      "name": "Khusus Hajime "
     },
     {
       "id": "Label_ProduceType_HatsuboshiIdolFestival",
       "produceDescriptions": [],
-      "name": "H.I.F Only "
+      "name": "Khusus H.I.F "
     },
     {
       "id": "Label_ProduceType_HatsuboshiIdolFestival_Final",
       "produceDescriptions": [],
-      "name": "H.I.F Finals Only "
+      "name": "Khusus Final H.I.F "
     },
     {
       "id": "Label_ProduceType_HatsuboshiIdolFestival_Selection",
       "produceDescriptions": [],
-      "name": "H.I.F Qualifier Only "
+      "name": "Khusus Kualifikasi H.I.F "
     },
     {
       "id": "Label_ProduceType_NextIdolAudition",
       "produceDescriptions": [],
-      "name": "N.I.A Only "
+      "name": "Khusus N.I.A "
     },
     {
       "id": "Label_ReviewAdd",
@@ -8805,7 +8805,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is increased\n"
+          "text": "kenaikannya nambah\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8825,7 +8825,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8835,7 +8835,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8845,7 +8845,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8855,7 +8855,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8865,10 +8865,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Good Impression Value Increase "
+      "name": "Kenaikan Nilai Good Impression "
     },
     {
       "id": "Label_ReviewReduce",
@@ -8891,7 +8891,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain is decreased\n"
+          "text": "kenaikannya berkurang\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8911,7 +8911,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "gain effect-less skill cards are not affected\nGain value will not drop to 0\n"
+          "text": "skill card tanpa efek gak kena kenaikannya\nNilai perolehan gak bakal turun sampai 0\n"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8921,7 +8921,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Delayed Activation "
+          "text": "Aktivasi Tertunda "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8931,7 +8931,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and "
+          "text": "dan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -8941,7 +8941,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Ongoing Effect "
+          "text": "Efek Berkelanjutan "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8951,10 +8951,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "are not affected "
+          "text": "gak terpengaruh "
         }
       ],
-      "name": "Good Impression Value Decrease "
+      "name": "Pengurangan Nilai Good Impression "
     },
     {
       "id": "Label_ShopProduceCardPriceDiscountMultiple",
@@ -8987,10 +8987,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is discounted "
+          "text": "jadi diskon "
         }
       ],
-      "name": "Consultation Skill Card Discount "
+      "name": "Diskon Skill Card Konsultasi "
     },
     {
       "id": "Label_StaminaConsumptionAddTurnAdd",
@@ -9003,10 +9003,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina cost increase gain is decreased "
+          "text": "Kenaikan biaya Stamina berkurang "
         }
       ],
-      "name": "Stamina cost gain decrease "
+      "name": "Pengurangan Perolehan Biaya Stamina "
     },
     {
       "id": "Label_StaminaConsumptionAddTurnReduce",
@@ -9019,10 +9019,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina cost increase gain is increased "
+          "text": "Kenaikan biaya Stamina nambah "
         }
       ],
-      "name": "Stamina cost gain increase "
+      "name": "Kenaikan Perolehan Biaya Stamina "
     },
     {
       "id": "Label_StaminaConsumptionDownTurnAdd",
@@ -9035,10 +9035,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina cost decrease gain is increased "
+          "text": "Penurunan biaya Stamina nambah "
         }
       ],
-      "name": "Stamina cost reduction increase "
+      "name": "Kenaikan Efek Pengurangan Biaya Stamina "
     },
     {
       "id": "Label_StaminaConsumptionDownTurnReduce",
@@ -9051,10 +9051,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Stamina cost decrease gain is decreased "
+          "text": "Penurunan biaya Stamina berkurang "
         }
       ],
-      "name": "Stamina cost reduction decrease "
+      "name": "Pengurangan Efek Pengurangan Biaya Stamina "
     },
     {
       "id": "Label_Stance",
@@ -9127,10 +9127,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "] are stances, each has its own effects  "
+          "text": "] adalah Stance, masing-masing punya efeknya sendiri  "
         }
       ],
-      "name": "Stance "
+      "name": "Posisi "
     },
     {
       "id": "Label_StanceLock",
@@ -9153,7 +9153,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "and Stance Phase cannot be changed\nEven if "
+          "text": "dan Fase Stance gak bisa diubah\nMeskipun "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9163,7 +9163,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Full Power points "
+          "text": "poin Full Power "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9173,7 +9173,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "is 10 or more: while this effect is active, "
+          "text": "10 atau lebih: selama efek ini aktif, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9193,7 +9193,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "state If in "
+          "text": "state Kalo di "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9213,7 +9213,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "If in the state, at the end of the turn "
+          "text": "Kalo di state itu, di akhir Turn "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -9233,7 +9233,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "state is removed when the turn ends "
+          "text": "state dihapus saat Turn berakhir "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9246,7 +9246,7 @@
           "text": ""
         }
       ],
-      "name": "Fixed Stance "
+      "name": "Posisi Tetap "
     },
     {
       "id": "Label_StyleDot",
@@ -9264,7 +9264,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Skill cards that hinder the "
+          "text": "Skill Card yang menghalangi "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",

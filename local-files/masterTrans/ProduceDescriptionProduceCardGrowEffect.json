@@ -21,32 +21,32 @@
     {
       "type": "ProduceCardGrowEffectType_LessonCountAdd",
       "produceDescriptionLabelId": "Label_LessonCountAdd",
-      "name": "Param Increase Count +",
-      "produceCardCustomizeDescription": "Param Increase Count +"
+      "name": "Jumlah Kenaikan Param +",
+      "produceCardCustomizeDescription": "Jumlah Kenaikan Param +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonCountReduce",
       "produceDescriptionLabelId": "Label_LessonCountReduce",
-      "name": "Param Increase Count -",
-      "produceCardCustomizeDescription": "Param Increase Count –"
+      "name": "Jumlah Kenaikan Param -",
+      "produceCardCustomizeDescription": "Jumlah Kenaikan Param –"
     },
     {
       "type": "ProduceCardGrowEffectType_BlockAdd",
       "produceDescriptionLabelId": "Label_BlockAdd",
-      "name": "Energy +",
-      "produceCardCustomizeDescription": "Energy +"
+      "name": "Energi +",
+      "produceCardCustomizeDescription": "Energi +"
     },
     {
       "type": "ProduceCardGrowEffectType_BlockReduce",
       "produceDescriptionLabelId": "Label_BlockReduce",
-      "name": "Energy -",
-      "produceCardCustomizeDescription": "Energy –"
+      "name": "Energi -",
+      "produceCardCustomizeDescription": "Energi –"
     },
     {
       "type": "ProduceCardGrowEffectType_FullPowerPointAdd",
       "produceDescriptionLabelId": "Label_FullPowerPointAdd",
       "name": "Full Power +",
-      "produceCardCustomizeDescription": "Full Power Point +"
+      "produceCardCustomizeDescription": "Poin Full Power +"
     },
     {
       "type": "ProduceCardGrowEffectType_FullPowerPointReduce",
@@ -57,44 +57,44 @@
     {
       "type": "ProduceCardGrowEffectType_CostBuffReduce",
       "produceDescriptionLabelId": "Label_CostBuffReduce",
-      "name": "Upgraded State Cost -",
-      "produceCardCustomizeDescription": "Enhancement State Cost –"
+      "name": "Biaya Kondisi Upgraded -",
+      "produceCardCustomizeDescription": "Biaya Kondisi Enhanced –"
     },
     {
       "type": "ProduceCardGrowEffectType_CostBuffAdd",
       "produceDescriptionLabelId": "Label_CostBuffAdd",
-      "name": "Upgraded State Cost +",
-      "produceCardCustomizeDescription": "Enhancement State Cost +"
+      "name": "Biaya Kondisi Upgraded +",
+      "produceCardCustomizeDescription": "Biaya Kondisi Enhanced +"
     },
     {
       "type": "ProduceCardGrowEffectType_CostReduce",
       "produceDescriptionLabelId": "Label_CostReduce",
-      "name": "Cost Decrease ",
-      "produceCardCustomizeDescription": "Cost –"
+      "name": "Pengurangan Biaya ",
+      "produceCardCustomizeDescription": "Biaya –"
     },
     {
       "type": "ProduceCardGrowEffectType_CostAdd",
       "produceDescriptionLabelId": "Label_CostAdd",
-      "name": "Cost Increase ",
-      "produceCardCustomizeDescription": "Cost +"
+      "name": "Kenaikan Biaya ",
+      "produceCardCustomizeDescription": "Biaya +"
     },
     {
       "type": "ProduceCardGrowEffectType_CostPenetrateReduce",
       "produceDescriptionLabelId": "Label_CostPenetrateReduce",
-      "name": "Stamina Usage Cost -",
-      "produceCardCustomizeDescription": "Stamina Usage Cost –"
+      "name": "Biaya Konsumsi Stamina -",
+      "produceCardCustomizeDescription": "Biaya Konsumsi Stamina –"
     },
     {
       "type": "ProduceCardGrowEffectType_CostPenetrateAdd",
       "produceDescriptionLabelId": "Label_CostPenetrateAdd",
-      "name": "Stamina Usage Cost +",
-      "produceCardCustomizeDescription": "Stamina Usage Cost +"
+      "name": "Biaya Konsumsi Stamina +",
+      "produceCardCustomizeDescription": "Biaya Konsumsi Stamina +"
     },
     {
       "type": "ProduceCardGrowEffectType_ParameterBuffTurnAdd",
       "produceDescriptionLabelId": "Label_ParameterBuffTurnAdd",
-      "name": "Good Shape +",
-      "produceCardCustomizeDescription": "Good Shape +"
+      "name": "Bentuk Bagus +",
+      "produceCardCustomizeDescription": "Bentuk Bagus +"
     },
     {
       "type": "ProduceCardGrowEffectType_ParameterBuffTurnReduce",
@@ -105,8 +105,8 @@
     {
       "type": "ProduceCardGrowEffectType_LessonBuffAdd",
       "produceDescriptionLabelId": "Label_LessonBuffAdd",
-      "name": "Focus +",
-      "produceCardCustomizeDescription": "Focus +"
+      "name": "Fokus +",
+      "produceCardCustomizeDescription": "Fokus +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonBuffReduce",
@@ -141,20 +141,20 @@
     {
       "type": "ProduceCardGrowEffectType_CardDrawAdd",
       "produceDescriptionLabelId": "Label_CardDrawAdd",
-      "name": "Draw Count +",
-      "produceCardCustomizeDescription": "Draw Cards +"
+      "name": "Jumlah Tarik +",
+      "produceCardCustomizeDescription": "Tarik Card +"
     },
     {
       "type": "ProduceCardGrowEffectType_CardDrawReduce",
       "produceDescriptionLabelId": "Label_CardDrawReduce",
-      "name": "Draw Count -",
-      "produceCardCustomizeDescription": "Draw Cards –"
+      "name": "Jumlah Tarik -",
+      "produceCardCustomizeDescription": "Tarik Card –"
     },
     {
       "type": "ProduceCardGrowEffectType_ParameterBuffMultiplePerTurnAdd",
       "produceDescriptionLabelId": "Label_ParameterBuffMultiplePerTurnAdd",
-      "name": "Excellent Shape +",
-      "produceCardCustomizeDescription": "Excellent Shape +"
+      "name": "Bentuk Sempurna +",
+      "produceCardCustomizeDescription": "Bentuk Sempurna +"
     },
     {
       "type": "ProduceCardGrowEffectType_ParameterBuffMultiplePerTurnReduce",
@@ -166,73 +166,73 @@
       "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnAdd",
       "produceDescriptionLabelId": "Label_StaminaConsumptionDownTurnAdd",
       "name": "Reduced Stamina Usage +",
-      "produceCardCustomizeDescription": "Stamina Usage Decrease +"
+      "produceCardCustomizeDescription": "Pengurangan Konsumsi Stamina +"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnReduce",
       "produceDescriptionLabelId": "Label_StaminaConsumptionDownTurnReduce",
       "name": "Reduced Stamina Usage -",
-      "produceCardCustomizeDescription": "Stamina Usage Decrease –"
+      "produceCardCustomizeDescription": "Pengurangan Konsumsi Stamina –"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnAdd",
       "produceDescriptionLabelId": "Label_StaminaConsumptionAddTurnAdd",
       "name": "Increased Stamina Usage -",
-      "produceCardCustomizeDescription": "Stamina Usage Increase +"
+      "produceCardCustomizeDescription": "Kenaikan Konsumsi Stamina +"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnReduce",
       "produceDescriptionLabelId": "Label_StaminaConsumptionAddTurnReduce",
       "name": "Increased Stamina Usage +",
-      "produceCardCustomizeDescription": "Stamina Usage Increase –"
+      "produceCardCustomizeDescription": "Kenaikan Konsumsi Stamina –"
     },
     {
       "type": "ProduceCardGrowEffectType_EffectAdd",
       "produceDescriptionLabelId": "Label_EffectAdd",
-      "name": "Effect Addition ",
-      "produceCardCustomizeDescription": "Effect Addition "
+      "name": "Penambahan Efek ",
+      "produceCardCustomizeDescription": "Penambahan Efek "
     },
     {
       "type": "ProduceCardGrowEffectType_EffectDelete",
       "produceDescriptionLabelId": "Label_EffectDelete",
-      "name": "Effect Deletion ",
-      "produceCardCustomizeDescription": "Effect Deletion "
+      "name": "Penghapusan Efek ",
+      "produceCardCustomizeDescription": "Penghapusan Efek "
     },
     {
       "type": "ProduceCardGrowEffectType_EffectChange",
       "produceDescriptionLabelId": "Label_EffectChange",
-      "name": "Effect Replacement ",
-      "produceCardCustomizeDescription": "Effect Change"
+      "name": "Penggantian Efek ",
+      "produceCardCustomizeDescription": "Perubahan Efek"
     },
     {
       "type": "ProduceCardGrowEffectType_CardStatusEnchantChange",
       "produceDescriptionLabelId": "Label_CardStatusEnchantChange",
-      "name": "Growth Change ",
-      "produceCardCustomizeDescription": "Growth Change "
+      "name": "Perubahan Pertumbuhan ",
+      "produceCardCustomizeDescription": "Perubahan Pertumbuhan "
     },
     {
       "type": "ProduceCardGrowEffectType_PlayTriggerChange",
       "produceDescriptionLabelId": "Label_PlayTriggerChange",
-      "name": "Use Condition Replacement ",
-      "produceCardCustomizeDescription": "Condition Change"
+      "name": "Perubahan Syarat Pakai ",
+      "produceCardCustomizeDescription": "Perubahan Kondisi"
     },
     {
       "type": "ProduceCardGrowEffectType_PlayEffectTriggerChange",
       "produceDescriptionLabelId": "Label_PlayEffectTriggerChange",
-      "name": "Effect Activation Condition",
-      "produceCardCustomizeDescription": "Condition Change"
+      "name": "Syarat Aktif Efek",
+      "produceCardCustomizeDescription": "Perubahan Kondisi"
     },
     {
       "type": "ProduceCardGrowEffectType_PlayMovePositionTypeChange",
       "produceDescriptionLabelId": "Label_PlayMovePositionTypeChange",
-      "name": "Move Destination Change ",
-      "produceCardCustomizeDescription": "Move Destination Change"
+      "name": "Perubahan Tujuan Pindah ",
+      "produceCardCustomizeDescription": "Perubahan Tujuan Pindah"
     },
     {
       "type": "ProduceCardGrowEffectType_InitialAdd",
       "produceDescriptionLabelId": "Label_InitialAdd",
-      "name": "Start Hand Effect Grant ",
-      "produceCardCustomizeDescription": "Added to Hand at Start"
+      "name": "Kasih Efek Tangan Awal ",
+      "produceCardCustomizeDescription": "Ditambahin ke Tangan Pas Awal"
     },
     {
       "type": "ProduceCardGrowEffectType_CostLessonBuffReduce",
@@ -286,19 +286,19 @@
       "type": "ProduceCardGrowEffectType_CostFullPowerPointReduce",
       "produceDescriptionLabelId": "Label_CostFullPowerPointReduce",
       "name": "Full Power Cost -",
-      "produceCardCustomizeDescription": "Full Power Point Cost –"
+      "produceCardCustomizeDescription": "Biaya Full Power Point –"
     },
     {
       "type": "ProduceCardGrowEffectType_CostFullPowerPointAdd",
       "produceDescriptionLabelId": "Label_CostFullPowerPointAdd",
       "name": "Full Power Cost +",
-      "produceCardCustomizeDescription": "Full Power Point Cost +"
+      "produceCardCustomizeDescription": "Biaya Full Power Point +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonDependBlockAdd",
       "produceDescriptionLabelId": "Label_LessonDependBlockAdd",
-      "name": "Energy Param Multiplier +",
-      "produceCardCustomizeDescription": "Energy-Based Param +"
+      "name": "Pengali Param Energi +",
+      "produceCardCustomizeDescription": "Param Berbasis Energi +"
     },
     {
       "type": "ProduceCardGrowEffectType_LessonDependExamCardPlayAggressiveAdd",
@@ -309,8 +309,8 @@
     {
       "type": "ProduceCardGrowEffectType_LessonDependExamReviewAdd",
       "produceDescriptionLabelId": "Label_LessonDependExamReviewAdd",
-      "name": "Good Imp Param Multiplier +",
-      "produceCardCustomizeDescription": "Good Imp-Based Param +"
+      "name": "Pengali Param Good Imp +",
+      "produceCardCustomizeDescription": "Param Berbasis Good Imp +"
     },
     {
       "type": "ProduceCardGrowEffectType_CostParameterBuffMultiplePerTurnAdd",

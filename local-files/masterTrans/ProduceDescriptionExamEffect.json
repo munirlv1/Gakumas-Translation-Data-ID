@@ -15,23 +15,23 @@
     },
     {
       "type": "ProduceExamEffectType_ExamBlock",
-      "name": "Energy "
+      "name": "Energi "
     },
     {
       "type": "ProduceExamEffectType_ExamCardDraw",
-      "name": "Draw a Skill Card "
+      "name": "Tarik Skill Card "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionDown",
-      "name": "Reduced Stamina usage "
+      "name": "Konsumsi Stamina Berkurang "
     },
     {
       "type": "ProduceExamEffectType_ExamCardCreateId",
-      "name": "Generation "
+      "name": "Generasi "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaReduceFix",
-      "name": "Fixed Stamina Cost "
+      "name": "Biaya Stamina Tetap "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonBuff",
@@ -39,47 +39,47 @@
     },
     {
       "type": "ProduceExamEffectType_ExamCardUpgrade",
-      "name": "Upgraded During Lesson "
+      "name": "Di-upgrade Selama Lesson "
     },
     {
       "type": "ProduceExamEffectType_ExamPlayableValueAdd",
-      "name": "Skill Card Usage "
+      "name": "Pemakaian Skill Card "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonBuffMultiple",
-      "name": "Focus Enhance "
+      "name": "Penguatan Focus "
     },
     {
       "type": "ProduceExamEffectType_ExamCardStaminaConsumptionChange",
-      "name": "Stamina Usage Change "
+      "name": "Perubahan Konsumsi Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamBlockRestriction",
-      "name": "Energy Increase Disabled "
+      "name": "Kenaikan Energi Dinonaktifin "
     },
     {
       "type": "ProduceExamEffectType_ExamStatusEnchant",
-      "name": "Ongoing Effect "
+      "name": "Efek Berjalan "
     },
     {
       "type": "ProduceExamEffectType_ExamCardStaminaConsumptionDownSpecify",
-      "name": "Reduced Stamina usage "
+      "name": "Konsumsi Stamina Berkurang "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaDamage",
-      "name": "Stamina Decrease "
+      "name": "Stamina Berkurang "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaRecoverFix",
-      "name": "Stamina Recovery "
+      "name": "Pemulihan Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonFix",
-      "name": "Fixed Param "
+      "name": "Parameter Tetap "
     },
     {
       "type": "ProduceExamEffectType_ExamCardDuplicate",
-      "name": "Dupe "
+      "name": "Dobel "
     },
     {
       "type": "ProduceExamEffectType_ExamReview",
@@ -87,11 +87,11 @@
     },
     {
       "type": "ProduceExamEffectType_ExamCardSearchEffectPlayCountBuff",
-      "name": "Additional Skill Card Activation "
+      "name": "Aktivasi Skill Card Tambahan "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonValueMultiple",
-      "name": "Param Increase Amount Boost "
+      "name": "Penambahan Besaran Kenaikan Param "
     },
     {
       "type": "ProduceExamEffectType_ExamCardPlayAggressive",
@@ -99,7 +99,7 @@
     },
     {
       "type": "ProduceExamEffectType_ExamConcentration",
-      "name": "Confidence "
+      "name": "Pede "
     },
     {
       "type": "ProduceExamEffectType_ExamPreservation",
@@ -111,7 +111,7 @@
     },
     {
       "type": "ProduceExamEffectType_ExamStanceReset",
-      "name": "Guideline Removal "
+      "name": "Lepas Pedoman "
     },
     {
       "type": "ProduceExamEffectType_ExamFullPowerPoint",
@@ -119,91 +119,91 @@
     },
     {
       "type": "ProduceExamEffectType_ExamFullPowerPointReduce",
-      "name": "Full Power Point Decrease "
+      "name": "Pengurangan Full Power Point "
     },
     {
       "type": "ProduceExamEffectType_ExamSearchPlayCardStaminaConsumptionChange",
-      "name": "Stamina Usage Change "
+      "name": "Perubahan Konsumsi Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamUplifting",
-      "name": "Excitement "
+      "name": "Heboh "
     },
     {
       "type": "ProduceExamEffectType_ExamExtraTurn",
-      "name": "Extra Turn "
+      "name": "Turn Tambahan "
     },
     {
       "type": "ProduceExamEffectType_ExamAntiDebuff",
-      "name": "Debuff Immunity "
+      "name": "Imun Debuff "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionAdd",
-      "name": "Increased Stamina Usage "
+      "name": "Konsumsi Stamina Naik "
     },
     {
       "type": "ProduceExamEffectType_ExamBlockAddDown",
-      "name": "Anxiety "
+      "name": "Kecemasan "
     },
     {
       "type": "ProduceExamEffectType_ExamBlockAddDownRestriction",
-      "name": "Anxiety Immunity "
+      "name": "Imun Cemas "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaRecoverAdd",
-      "name": "Increased Stamina Recovery Effect "
+      "name": "Kenaikan Efek Pemulihan Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaReduceChange",
-      "name": "Reduced Stamina Usage"
+      "name": "Konsumsi Stamina Berkurang"
     },
     {
       "type": "ProduceExamEffectType_ExamPanic",
-      "name": "Whimsy "
+      "name": "Iseng "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonChangeSpecifyLessThan",
-      "name": "Param Increase Value Change "
+      "name": "Perubahan Nilai Kenaikan Param "
     },
     {
       "type": "ProduceExamEffectType_ExamHandHold",
-      "name": "Carry Over Hand "
+      "name": "Bawa Tangan "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionAddFix",
-      "name": "Additional Stamina Usage "
+      "name": "Konsumsi Stamina Tambahan "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionAddDown",
-      "name": "Reduced Effect of Increased Stamina Usage "
+      "name": "Efek Berkurang dari Kenaikan Pemakaian Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaRecoverRestriction",
-      "name": "Stamina Recovery Disabled "
+      "name": "Pemulihan Stamina Nonaktif "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionDownAdd",
-      "name": "Increased Effect of Reduced Stamina Usage "
+      "name": "Kenaikan Efek Pengurangan Konsumsi Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamGetCardUpgrade",
-      "name": "Upgraded Generation "
+      "name": "Generasi yang Di-upgrade "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionDownFix",
-      "name": "Reduce Stamina Usage "
+      "name": "Kurangi Konsumsi Stamina "
     },
     {
       "type": "ProduceExamEffectType_ExamHandGraveCountCardDraw",
-      "name": "Replace Hand "
+      "name": "Ganti Tangan "
     },
     {
       "type": "ProduceExamEffectType_ExamEffectTimer",
-      "name": "Activation Reservation "
+      "name": "Penahanan Aktivasi "
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickLessonDebuff",
-      "name": "Tension "
+      "name": "Ketegangan "
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickParameterDebuff",
@@ -211,15 +211,15 @@
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickSleepy",
-      "name": "Timid "
+      "name": "Pemalu "
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickEnthusiastic",
-      "name": "Enthusiasm "
+      "name": "Antusiasme "
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickPlayCardLimit",
-      "name": "Skill cards cannot be used "
+      "name": "Skill Card gak bisa dipake "
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickSlump",
@@ -227,15 +227,15 @@
     },
     {
       "type": "ProduceExamEffectType_ExamGimmickStartTurnCardDrawDown",
-      "name": "Hand Decrease "
+      "name": "Pengurangan Tangan "
     },
     {
       "type": "ProduceExamEffectType_ExamBlockFix",
-      "name": "Fixed Energy "
+      "name": "Energi Tetap "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonChangeSpecifyMoreThan",
-      "name": "Distracted "
+      "name": "Gak Fokus "
     },
     {
       "type": "ProduceExamEffectType_ExamParameterBuffMultiplePerTurn",
@@ -243,131 +243,131 @@
     },
     {
       "type": "ProduceExamEffectType_StanceLock",
-      "name": "Fixed Guideline "
+      "name": "Pedoman Tetap "
     },
     {
       "type": "ProduceExamEffectType_ExamDebuffRecover",
-      "name": "Debuff Recovery "
+      "name": "Pemulihan Debuff "
     },
     {
       "type": "ProduceExamEffectType_ExamReviewReduce",
-      "name": "Good Impressions Cost "
+      "name": "Biaya Good Impression "
     },
     {
       "type": "ProduceExamEffectType_ExamAggressiveReduce",
-      "name": "Motivation Cost "
+      "name": "Biaya Motivation "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonBuffReduce",
-      "name": "Focus Cost "
+      "name": "Biaya Focus "
     },
     {
       "type": "ProduceExamEffectType_ExamParameterBuffReduce",
-      "name": "Good Shape Cost "
+      "name": "Biaya Good Shape "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonValueMultipleDown",
-      "name": "Param Increase Amount Reduction "
+      "name": "Pengurangan Besaran Kenaikan Param "
     },
     {
       "type": "ProduceExamEffectType_ExamAddGrowEffect",
-      "name": "Growth "
+      "name": "Pertumbuhan "
     },
     {
       "type": "ProduceExamEffectType_ExamOverPreservation",
-      "name": "Relaxed "
+      "name": "Santai "
     },
     {
       "type": "ProduceExamEffectType_ExamEnthusiasticAdditive",
-      "name": "Additional Enthusiasm "
+      "name": "Antusiasme Tambahan "
     },
     {
       "type": "ProduceExamEffectType_ExamEnthusiasticMultiple",
-      "name": "Enthusiasm Increase "
+      "name": "Kenaikan Antusiasme "
     },
     {
       "type": "ProduceExamEffectType_ExamFullPowerLessonMultipleAdditive",
-      "name": "Full Power Enhancement "
+      "name": "Penguatan Full Power "
     },
     {
       "type": "ProduceExamEffectType_ExamConcentrationLessonMultipleAdditive",
-      "name": "Confidence Enhancement "
+      "name": "Penguatan Pede "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonBuffAdditive",
-      "name": "Increased Focus Gain "
+      "name": "Kenaikan Perolehan Focus "
     },
     {
       "type": "ProduceExamEffectType_ExamParameterBuffAdditive",
-      "name": "Increased Good shape Gain "
+      "name": "Kenaikan Perolehan Good Shape "
     },
     {
       "type": "ProduceExamEffectType_ExamAggressiveAdditive",
-      "name": "Increased Motivation Gain "
+      "name": "Kenaikan Perolehan Motivation "
     },
     {
       "type": "ProduceExamEffectType_ExamReviewAdditive",
-      "name": "Increased Good Impression Gain "
+      "name": "Kenaikan Perolehan Good Impression "
     },
     {
       "type": "ProduceExamEffectType_ExamFullPowerPointAdditive",
-      "name": "Increased Full Power Point Gain "
+      "name": "Kenaikan Perolehan Full Power Point "
     },
     {
       "type": "ProduceExamEffectType_ExamGrowEffectLessonAddAdditive",
-      "name": "Increased Param Gain Increase "
+      "name": "Kenaikan Penambahan Param "
     },
     {
       "type": "ProduceExamEffectType_ExamParameterBuffMultiplePerTurnReduce",
-      "name": "Excellent Shape Cost "
+      "name": "Biaya Excellent Shape "
     },
     {
       "type": "ProduceExamEffectType_ExamLessonValueMultipleDependReviewOrAggressive",
-      "name": "Pride "
+      "name": "Kebanggaan "
     },
     {
       "type": "ProduceExamEffectType_ExamReviewMultiple",
-      "name": "Good Impression Enhancement "
+      "name": "Penguatan Good Impression "
     },
     {
       "type": "ProduceExamEffectType_ExamEnthusiasticTurnAdd",
-      "name": "Enthusiasm Extend "
+      "name": "Perpanjang Antusiasme "
     },
     {
       "type": "ProduceExamEffectType_ExamEffectTimerEndTurn",
-      "name": "Activation Reservation "
+      "name": "Penahanan Aktivasi "
     },
     {
       "type": "ProduceExamEffectType_ExamReviewCountAdd",
-      "name": "Good impression added "
+      "name": "Good Impression ditambahin "
     },
     {
       "type": "ProduceExamEffectType_ExamBuffConsumptionAdd",
-      "name": "Increased Enhanced State Cost "
+      "name": "Kenaikan Biaya Kondisi Enhanced "
     },
     {
       "type": "ProduceExamEffectType_ExamFullPowerPointReduceCancellable",
-      "name": "Full Power Decrease "
+      "name": "Pengurangan Full Power "
     },
     {
       "type": "ProduceExamEffectType_ExamParameterBuffAdditiveFix",
-      "name": "Additional Good Shape Increase"
+      "name": "Kenaikan Good Shape Tambahan"
     },
     {
       "type": "ProduceExamEffectType_ExamLessonBuffAdditiveFix",
-      "name": "Additional Focus Increase"
+      "name": "Kenaikan Focus Tambahan"
     },
     {
       "type": "ProduceExamEffectType_ExamAggressiveAdditiveFix",
-      "name": "Additional Motivation Increase"
+      "name": "Kenaikan Motivation Tambahan"
     },
     {
       "type": "ProduceExamEffectType_ExamReviewAdditiveFix",
-      "name": "Additional Good Impression Increase"
+      "name": "Kenaikan Good Impression Tambahan"
     },
     {
       "type": "ProduceExamEffectType_ExamFullPowerPointAdditiveFix",
-      "name": "Additional Full Power Point Increase"
+      "name": "Kenaikan Full Power Point Tambahan"
     },
     {
       "type": "ProduceExamEffectType_ExamStatusEnchantEncore",
@@ -375,15 +375,15 @@
     },
     {
       "type": "ProduceExamEffectType_ExamMetamorphose",
-      "name": "Metamorphose (Prep) "
+      "name": "Metamorphose (Persiapan) "
     },
     {
       "type": "ProduceExamEffectType_ExamMetamorphoseAfter",
-      "name": "Metamorphose (Performance) "
+      "name": "Metamorphose (Pertunjukan) "
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaReduceFixAffected",
-      "name": "Stamina Usage "
+      "name": "Konsumsi Stamina "
     }
   ]
 }

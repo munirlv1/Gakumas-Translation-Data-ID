@@ -7,11 +7,11 @@
   "data": [
     {
       "id": "mission-group-comeback_daily_release_mission_001_daily",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_daily",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-daily_mission_NIA_clear_daily",
@@ -19,115 +19,115 @@
     },
     {
       "id": "mission-group-highscore-event-003_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscore-event-004_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-001_daily",
-      "name": "Kunio Juo's Idol Enhancement Month - Revised"
+      "name": "Bulan Penguatan Idol Kunio Juo - Revisi"
     },
     {
       "id": "mission-group-highscorerush-event-002_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-003_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-004_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-005_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-006_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-007_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-008_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-009_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-010_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-011_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-012_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-013_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-014_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-015_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-highscorerush-event-016_daily",
-      "name": "Event Mission"
+      "name": "Misi Event"
     },
     {
       "id": "mission-group-main-story-event-001_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-002_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-003_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-004_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-005_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-006_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-007_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-008_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-009_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-010_daily",
-      "name": "Hatsuboshi Commu Event"
+      "name": "Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-story-character-introduction-001_daily",
@@ -135,7 +135,7 @@
     },
     {
       "id": "mission-release_memorial_group",
-      "name": "Enrollment Commemoration Mission"
+      "name": "Misi Peringatan Masuk"
     }
   ]
 }

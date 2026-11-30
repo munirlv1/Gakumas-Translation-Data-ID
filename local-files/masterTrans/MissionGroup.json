@@ -7,207 +7,207 @@
   "data": [
     {
       "id": "dearness_normal-mission_amao_01",
-      "name": "Idol Mission: Mao"
+      "name": "Mission Idol: Mao"
     },
     {
       "id": "dearness_normal-mission_atbm_01",
-      "name": "Idol Mission: Tsubame"
+      "name": "Mission Idol: Tsubame"
     },
     {
       "id": "dearness_normal-mission_fktn_01",
-      "name": "Idol Mission: Kotone"
+      "name": "Mission Idol: Kotone"
     },
     {
       "id": "dearness_normal-mission_hmsz_01",
-      "name": "Idol Mission: Misuzu"
+      "name": "Mission Idol: Misuzu"
     },
     {
       "id": "dearness_normal-mission_hrnm_01",
-      "name": "Idol Mission: Rinami"
+      "name": "Mission Idol: Rinami"
     },
     {
       "id": "dearness_normal-mission_hski_01",
-      "name": "Idol Mission: Saki"
+      "name": "Mission Idol: Saki"
     },
     {
       "id": "dearness_normal-mission_hume_01",
-      "name": "Idol Mission: Ume"
+      "name": "Mission Idol: Ume"
     },
     {
       "id": "dearness_normal-mission_jsna_01",
-      "name": "Idol Mission: Sena"
+      "name": "Mission Idol: Sena"
     },
     {
       "id": "dearness_normal-mission_kcna_01",
-      "name": "Idol Mission: China"
+      "name": "Mission Idol: China"
     },
     {
       "id": "dearness_normal-mission_kllj_01",
-      "name": "Idol Mission: Lilja"
+      "name": "Mission Idol: Lilja"
     },
     {
       "id": "dearness_normal-mission_shro_01",
-      "name": "Idol Mission: Hiro"
+      "name": "Mission Idol: Hiro"
     },
     {
       "id": "dearness_normal-mission_ssmk_01",
-      "name": "Idol Mission: Sumika"
+      "name": "Mission Idol: Sumika"
     },
     {
       "id": "dearness_normal-mission_ttmr_01",
-      "name": "Idol Mission: Temari"
+      "name": "Mission Idol: Temari"
     },
     {
       "id": "dearness_panel-mission_amao_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_atbm_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_fktn_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_hmsz_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_hrnm_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_hski_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_hume_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_jsna_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_kcna_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_kllj_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_amao_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_atbm_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_fktn_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_hmsz_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_hrnm_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_hski_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_hume_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_jsna_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_kcna_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_kllj_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_shro_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_ssmk_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_permanent_ttmr_01",
-      "name": "Bond Boost Mission"
+      "name": "Misi Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_amao_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_fktn_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_hmsz_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_hrnm_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_hski_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_hume_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_jsna_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_kcna_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_kllj_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_shro_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_ssmk_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_relaunch_ttmr_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_shro_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_ssmk_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "dearness_panel-mission_ttmr_01",
-      "name": "Bond Boost Campaign"
+      "name": "Campaign Boost Bond"
     },
     {
       "id": "grade_mission-001-group_1",
@@ -215,11 +215,11 @@
     },
     {
       "id": "limited-time-mission-001-group_1",
-      "name": "H.I.F Launch Celebration! Limited-Time Mission (〜2026/6/15 10:59)"
+      "name": "Mission Waktu Terbatas Spesial Peluncuran H.I.F! (〜2026/6/15 10:59)"
     },
     {
       "id": "mission_group-daily-001",
-      "name": "Daily Mission"
+      "name": "Mission Harian"
     },
     {
       "id": "mission_group-release_memorial_1",
@@ -275,19 +275,19 @@
     },
     {
       "id": "mission-group-box-gasha-event-004",
-      "name": "A Friendmas Around Cake"
+      "name": "Friendmas Bareng Kue"
     },
     {
       "id": "mission-group-box-gasha-event-005",
-      "name": "Valentine Concerto"
+      "name": "Konserto Valentine"
     },
     {
       "id": "mission-group-box-gasha-event-006",
-      "name": "Changelings Hinamatsuri"
+      "name": "Hinamatsuri Tukar Rupa"
     },
     {
       "id": "mission-group-box-gasha-event-007",
-      "name": "Fluttering Sakura on the Starting Line"
+      "name": "Sakura yang Berkibar di Garis Start"
     },
     {
       "id": "mission-group-box-gasha-event-015",
@@ -295,11 +295,11 @@
     },
     {
       "id": "mission-group-box-gasha-event-019",
-      "name": "Live Tour Event - Nagoya"
+      "name": "Event Live Tour - Nagoya"
     },
     {
       "id": "mission-group-box-gasha-event-020",
-      "name": "Live Tour Event SP - GO MY WAY!!"
+      "name": "Event Live Tour SP - GO MY WAY!!"
     },
     {
       "id": "mission-group-box-gasha-event-021",
@@ -307,7 +307,7 @@
     },
     {
       "id": "mission-group-box-gasha-event-022",
-      "name": "I'm a little devil♡"
+      "name": "Aku Setan Kecil♡"
     },
     {
       "id": "mission-group-circle-battle-event-001",
@@ -315,59 +315,59 @@
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_1",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_2",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_3",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_4",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_5",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_6",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_001_7",
-      "name": "Comeback Mission"
+      "name": "Misi Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_1",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_2",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_3",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_4",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_5",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_6",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-comeback_daily_release_mission_003_7",
-      "name": "Comeback Daily Missions"
+      "name": "Misi Harian Comeback"
     },
     {
       "id": "mission-group-daily_mission_NIA_clear_1",
@@ -399,19 +399,19 @@
     },
     {
       "id": "mission-group-highscore-event-001",
-      "name": "Kunio Juo's Idol Enhancement Month"
+      "name": "Bulan Penguatan Idol Kunio Juo"
     },
     {
       "id": "mission-group-highscore-event-001_1",
-      "name": "Kunio Juo's Idol Enhancement Month"
+      "name": "Bulan Penguatan Idol Kunio Juo"
     },
     {
       "id": "mission-group-highscore-event-002",
-      "name": "Kunio Juo's Idol Enhancement Month"
+      "name": "Bulan Penguatan Idol Kunio Juo"
     },
     {
       "id": "mission-group-highscore-event-002_1",
-      "name": "Kunio Juo's Idol Enhancement Month"
+      "name": "Bulan Penguatan Idol Kunio Juo"
     },
     {
       "id": "mission-group-highscore-event-003_1",
@@ -455,83 +455,83 @@
     },
     {
       "id": "mission-group-highscorerush-event-001_1",
-      "name": "Kunio Juo's Idol Enhancement Month - Revised"
+      "name": "Bulan Penguatan Idol Kunio Juo - Revisi"
     },
     {
       "id": "mission-group-highscorerush-event-001_2",
-      "name": "Kunio Juo's Idol Enhancement Month - Revised"
+      "name": "Bulan Penguatan Idol Kunio Juo - Revisi"
     },
     {
       "id": "mission-group-highscorerush-event-001_3",
-      "name": "Kunio Juo's Idol Enhancement Month - Revised"
+      "name": "Bulan Penguatan Idol Kunio Juo - Revisi"
     },
     {
       "id": "mission-group-highscorerush-event-001_4",
-      "name": "Kunio Juo's Idol Enhancement Month - Revised"
+      "name": "Bulan Penguatan Idol Kunio Juo - Revisi"
     },
     {
       "id": "mission-group-highscorerush-event-001_5",
-      "name": "Kunio Juo's Idol Enhancement Month - Revised"
+      "name": "Bulan Penguatan Idol Kunio Juo - Revisi"
     },
     {
       "id": "mission-group-highscorerush-event-002_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-002_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-002_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-002_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-002_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-003_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-003_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-003_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-003_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-003_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-004_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-004_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-004_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-004_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-004_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-005_1",
@@ -575,23 +575,23 @@
     },
     {
       "id": "mission-group-highscorerush-event-007_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-007_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-007_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-007_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-007_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-008_1",
@@ -615,363 +615,363 @@
     },
     {
       "id": "mission-group-highscorerush-event-009_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-009_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-009_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-009_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-009_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-010_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-010_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-010_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-010_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-010_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-011_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-011_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-011_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-011_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-011_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-012_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-012_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-012_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-012_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-012_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-013_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-013_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-013_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-013_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-013_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-014_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
     },
     {
       "id": "mission-group-highscorerush-event-014_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
     },
     {
       "id": "mission-group-highscorerush-event-014_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
     },
     {
       "id": "mission-group-highscorerush-event-014_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
     },
     {
       "id": "mission-group-highscorerush-event-014_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜 (Misuzu/Hiro)"
     },
     {
       "id": "mission-group-highscorerush-event-015_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-015_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-015_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-015_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-015_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-016_1",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-016_2",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-016_3",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-016_4",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-highscorerush-event-016_5",
-      "name": "Kunio Juo's Idol Enhancement Month 〜Twinkling of the Stars〜"
+      "name": "Bulan Peningkatan Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "id": "mission-group-main-story-event-001_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-001_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-001_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-001_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-001_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-002_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-002_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-002_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-002_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-002_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-003_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-003_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-003_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-003_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-003_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-004_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-004_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-004_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-004_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-004_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-005_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-005_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-005_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-005_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-005_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-006_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-006_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-006_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-006_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-006_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-007_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-007_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-007_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-007_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-007_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-008_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-008_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-008_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-008_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-008_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-009_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-009_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-009_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-009_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-009_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-010_1",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-010_2",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-010_3",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-010_4",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-main-story-event-010_5",
-      "name": "Hatsuboshi Commu Event Mission"
+      "name": "Mission Event Commu Hatsuboshi"
     },
     {
       "id": "mission-group-mission_HIF_clear_1",
@@ -1047,7 +1047,7 @@
     },
     {
       "id": "mission-group-story-event-001",
-      "name": "The Idols of Class 1-1"
+      "name": "Para Idol Kelas 1-1"
     },
     {
       "id": "mission-group-story-event-002",
@@ -1183,7 +1183,7 @@
     },
     {
       "id": "panel_mission-event-niv-group_1",
-      "name": "Kunio Juo's Challenge Mission Path to A+"
+      "name": "Mission Tantangan Kunio Juo: Jalan ke A+"
     }
   ]
 }

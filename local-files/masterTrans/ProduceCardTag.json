@@ -7,15 +7,15 @@
   "data": [
     {
       "id": "idol-unique",
-      "name": "Idol-Specific Skill Cards"
+      "name": "Skill Card Khusus Idol"
     },
     {
       "id": "starter",
-      "name": "Starter Skill Card"
+      "name": "Skill Card Awal"
     },
     {
       "id": "strike",
-      "name": "Lesson Menu"
+      "name": "Menu Lesson"
     }
   ]
 }

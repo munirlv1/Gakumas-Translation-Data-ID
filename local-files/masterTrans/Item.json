@@ -7,2355 +7,2355 @@
   "data": [
     {
       "id": "item_gacha-coin-continuous-001",
-      "name": "TVCM Broadcast Unlimited Gacha Coin",
-      "description": "A coin used for the TVCM Broadcast Commemoration Unlimited Pull Gacha",
-      "acquisitionRouteDescription": "TVCM Broadcast Login Bonus, TVCM Broadcast Missions"
+      "name": "Koin Gacha Tanpa Batas Siaran TVCM",
+      "description": "Koin buat Gacha Tarikan Tanpa Batas Spesial Siaran TVCM",
+      "acquisitionRouteDescription": "Login Bonus Siaran TVCM, Mission Siaran TVCM"
     },
     {
       "id": "item_gacha-coin-continuous-002",
-      "name": "H.I.F Launch Celebration Unlimited Gacha Coin",
-      "description": "A coin used in the H.I.F Launch Celebration Unlimited Gacha",
+      "name": "Koin Gacha Tanpa Batas Spesial Peluncuran H.I.F",
+      "description": "Koin yang dipakai di Gacha Tanpa Batas Spesial Peluncuran H.I.F",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-coin-box-gasha-event-001",
       "name": "Azasshi",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-002",
-      "name": "Evening Glow Sparkling Bracelet",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Gelang Berkilau Cahaya Senja",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-003",
-      "name": "Lots of Mischief",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Banyak Kenakalan",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-004",
-      "name": "Cheerful Santa",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Santa Ceria",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-005",
       "name": "Choco gone loco",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-006",
-      "name": "Spring peach ornament",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Hiasan persik musim semi",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-007",
-      "name": "Flower Ornaments",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Hiasan Bunga",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-015",
-      "name": "Hiroshima Tour Medal",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Medali Tour Hiroshima",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-019",
-      "name": "Nagoya Tour Medal",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Medali Tour Nagoya",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-020",
-      "name": "Dream Patch",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Patch Mimpi",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-021",
-      "name": "Vibrant Hatsuboshi",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Hatsuboshi Berseri",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-box-gasha-event-022",
-      "name": "Sparkling Hatsuboshi ",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Hatsuboshi Berkilau ",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-coin-highscorerush-event-001",
-      "name": "Starlight",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-002",
-      "name": "Starlight",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-003",
-      "name": "Starlight",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-004",
-      "name": "Starlight",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-005",
-      "name": "Starlight",
-      "description": "Item used for Event Gacha",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item buat Event Gacha",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-006",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (China Kuramoto / Sumika Shiun)”",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (China Kuramoto / Sumika Shiun)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-007",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Mao Arimura/Ume Hanami)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Mao Arimura/Ume Hanami)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-008",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Lilja/Sena)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Lilja/Sena)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-009",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Temari/Saki)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Temari/Saki)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-010",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Sena Juo / Tsubame Amaya) Event Gacha by Kunio Juo",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Sena Juo / Tsubame Amaya) Event Gacha oleh Kunio Juo",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-011",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Saki Hanami / Lilja Katsuragi) Event Gacha by Kunio Juo",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Saki Hanami / Lilja Katsuragi) Event Gacha oleh Kunio Juo",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-012",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Ume Hanami/Rinami Himesaki)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Ume Hanami/Rinami Himesaki)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-013",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Misuzu Hataya / Hiro Shinosawa) Event Gacha by Kunio Juo",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Misuzu Hataya / Hiro Shinosawa) Event Gacha oleh Kunio Juo",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-014",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Mao Arimura/Rinami Himesaki)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Mao Arimura/Rinami Himesaki)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-015",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Tsubame Amaya / Sena Juo)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Tsubame Amaya / Sena Juo)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-coin-highscorerush-event-016",
-      "name": "Starlight",
-      "description": "An item used in the Idol Enhancement Month 〜The Sparkle of the Stars〜 (Sena Juo/Temari Tsukimura)",
-      "acquisitionRouteDescription": "Producing event mode, etc."
+      "name": "Cahaya Bintang",
+      "description": "Item yang dipakai di Idol Enhancement Month 〜The Sparkle of the Stars〜 (Sena Juo/Temari Tsukimura)",
+      "acquisitionRouteDescription": "Produksi mode event, dll."
     },
     {
       "id": "item-common-idol_card-piece-r",
-      "name": "R Idol's Piece",
-      "description": "Item used for awakening R Produce Idols",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Potongan R Idol",
+      "description": "Item buat awakening Produce Idol R",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-common-idol_card-piece-sr",
-      "name": "SR Idol's Piece",
-      "description": "Item used for awakening SR Produce Idols",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Potongan SR Idol",
+      "description": "Item buat awakening Produce Idol SR",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-common-idol_card-piece-ssr",
-      "name": "SSR Idol's Piece",
-      "description": "Item used for awakening SSR Produce Idols",
-      "acquisitionRouteDescription": "The Idol Road, etc."
+      "name": "Potongan SSR Idol",
+      "description": "Item buat awakening Produce Idol SSR",
+      "acquisitionRouteDescription": "The Idol Road, dll."
     },
     {
       "id": "item-common-support_card-limit-r",
-      "name": "Bronze Unlock Ticket",
-      "description": "Item used for uncapping R Support Cards",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Tiket Buka Bronze",
+      "description": "Item buat naikin batas Support Card R",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-common-support_card-limit-sr",
-      "name": "Gold Unlock Ticket",
-      "description": "Item used for uncapping SR Support Cards",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Tiket Buka Gold",
+      "description": "Item buat naikin batas Support Card SR",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-common-support_card-limit-ssr",
-      "name": "Rainbow Unlock Ticket",
-      "description": "Item used for uncapping SSR Support Cards",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Tiket Buka Pelangi",
+      "description": "Item buat naikin batas Support Card SSR",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-commu-key-001",
-      "name": "Record Key",
-      "description": "Item used to unlock Commus",
-      "acquisitionRouteDescription": "Money Exchange Shop, etc."
+      "name": "Kunci Catatan",
+      "description": "Item buat membuka Commu",
+      "acquisitionRouteDescription": "Money Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-amao",
-      "name": "Mao's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Mao Arimura",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Mao",
+      "description": "Item buat membuka commu Bond STEP3 Mao Arimura",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-atbm",
-      "name": "Tsubame's Record Key",
-      "description": "An item used to unlock Tsubame Amaya's STEP 3 Bond story",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Tsubame",
+      "description": "Item buat membuka commu Bond STEP3 Tsubame Amaya",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-fktn",
-      "name": "Kotone's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Kotone Fujita",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Kotone",
+      "description": "Item buat membuka commu Bond STEP3 Kotone Fujita",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-hmsz",
-      "name": "Misuzu's Record Key",
-      "description": "An item used to unlock Misuzu Hataya's STEP3 Bond Commu",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Misuzu",
+      "description": "Item buat membuka commu Bond STEP3 Misuzu Hataya",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-hrnm",
-      "name": "Rinami's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Rinami Himesaki",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Rinami",
+      "description": "Item buat membuka commu Bond STEP3 Rinami Himesaki",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-hski",
-      "name": "Saki's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Saki Hanami",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Saki",
+      "description": "Item buat membuka commu Bond STEP3 Saki Hanami",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-hume",
-      "name": "Key to Records with Ume",
-      "description": "Item to unlock the STEP3 bond commus of Ume Hanami",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman bareng Ume",
+      "description": "Item buat membuka commu Bond STEP3 Ume Hanami",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-jsna",
-      "name": "Sena's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Sena Juo",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Sena",
+      "description": "Item buat membuka commu Bond STEP3 Sena Juo",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-kcna",
-      "name": "China's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of China Kuramoto",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman China",
+      "description": "Item buat membuka commu Bond STEP3 China Kuramoto",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-kllj",
-      "name": "Lilja's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Lilja Katsuragi",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Lilja",
+      "description": "Item buat membuka commu Bond STEP3 Lilja Katsuragi",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-shro",
-      "name": "Hiro’s Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Hiro Shinosawa",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Hiro",
+      "description": "Item buat membuka commu Bond STEP3 Hiro Shinosawa",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-ssmk",
-      "name": "Sumika's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Sumika Shiun",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Sumika",
+      "description": "Item buat membuka commu Bond STEP3 Sumika Shiun",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-dearness-unlock-ttmr",
-      "name": "Temari's Record Key",
-      "description": "Item to unlock the STEP3 bond commus of Temari Tsukimura",
-      "acquisitionRouteDescription": "Exchange Shop, etc."
+      "name": "Kunci Rekaman Temari",
+      "description": "Item buat membuka commu Bond STEP3 Temari Tsukimura",
+      "acquisitionRouteDescription": "Exchange Shop, dll."
     },
     {
       "id": "item-exchange-campaign-medal-2026kne-001",
-      "name": "Kanae Hiwatari Debut & 2.5th Anniversary Campaign Exchange Ticket",
-      "description": "Item exchangeable for various rewards at the event shop",
+      "name": "Tiket Tukar Kampanye Debut Kanae Hiwatari & Anniversary ke-2,5",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
       "acquisitionRouteDescription": "Produce"
     },
     {
       "id": "item-friend_coin",
-      "name": "Friend Coin",
-      "description": "Coin used for Friend Gacha",
-      "acquisitionRouteDescription": "Rental, Circle Donations, etc."
+      "name": "Koin Friend",
+      "description": "Koin buat Gacha Friend",
+      "acquisitionRouteDescription": "Sewa, Donasi Circle, dll."
     },
     {
       "id": "item-gacha-coin-18m-aniv-001",
-      "name": "1.5th Hatsumi-chan Coin",
-      "description": "A coin used in the 1.5th Anniversary Coin Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Koin Hatsumi-chan ke-1,5",
+      "description": "Koin yang dipakai di Gacha Koin Anniversary ke-1,5",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-gacha-coin-2026-summer",
-      "name": "Produce Coin",
-      "description": "A coin used in the Summer Vacation Coin Gacha",
+      "name": "Koin Produce",
+      "description": "Koin yang dipakai di Gacha Koin Libur Musim Panas",
       "acquisitionRouteDescription": "Produce"
     },
     {
       "id": "item-gacha-coin-2026-summer2",
-      "name": "Produce Support Coin",
-      "description": "A coin used for the Produce Support Coin Gacha, commemorating 15 million H.I.F challenges!",
+      "name": "Koin Support Produce",
+      "description": "Koin buat Gacha Koin Support Produce, memperingati 15 juta tantangan H.I.F!",
       "acquisitionRouteDescription": "Produce"
     },
     {
       "id": "item-gacha-coin-anniversary-001",
-      "name": "Hatsumi-chan Coin",
-      "description": "Coins for use in the 1st Anniversary Coin Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Koin Hatsumi-chan",
+      "description": "Koin buat Gacha Koin Anniversary ke-1",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-gacha-coin-hif-001",
-      "name": "Pre-H.I.F Campaign Event Coin",
-      "description": "A coin used in the Pre-H.I.F Campaign Event Coin Gacha",
+      "name": "Koin Event Kampanye Pra-H.I.F",
+      "description": "Koin yang dipakai di Gacha Koin Event Kampanye Pra-H.I.F",
       "acquisitionRouteDescription": "Produce"
     },
     {
       "id": "item-gacha-coin-newyear-001",
-      "name": "Hatsuboshi Lottery Ticket 2025",
-      "description": "Item used in New Year Lottery Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tiket Lotre Hatsuboshi 2025",
+      "description": "Item yang dipakai di Gacha Lotre Tahun Baru",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-gacha-coin-newyear-002",
-      "name": "Hatsuboshi Lottery Ticket 2026",
-      "description": "Item used in New Year Lottery Gacha",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tiket Lotre Hatsuboshi 2026",
+      "description": "Item yang dipakai di Gacha Lotre Tahun Baru",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-gacha-selection-ticket-007-stepup-skin",
-      "name": "A voucher that can be exchanged for a Skill Card Skin SSR Producer Idol Guaranteed Gacha Ticket",
-      "description": "A voucher that can be exchanged at the Ticket Exchange for a Guaranteed Gacha Ticket for a Producer Idol with a Skill Card Skin",
-      "acquisitionRouteDescription": "A bonus from STEP 3 of the Step-Up Gacha"
+      "name": "Voucher yang bisa ditukar dengan Tiket Gacha Garansi SSR Producer Idol berskin Skill Card",
+      "description": "Voucher yang bisa ditukar di Tukar Tiket dengan Tiket Gacha Garansi Producer Idol berskin Skill Card",
+      "acquisitionRouteDescription": "Bonus dari STEP 3 Step-Up Gacha"
     },
     {
       "id": "item-gacha-ticket-2.5th-anniv-ssr-idolcard",
-      "name": "Guaranteed SSR Produce Idol Gacha Ticket, Including 2.5th Anniversary Season-Limited Idols",
-      "description": "Ticket for the Guaranteed SSR Produce Idol Gacha Including 2.5th Anniversary Season-Limited Idols",
+      "name": "Tiket Gacha Garansi SSR Produce Idol, termasuk Idol Terbatas Season Anniversary ke-2,5",
+      "description": "Tiket buat Gacha Garansi SSR Produce Idol termasuk Idol Terbatas Season Anniversary ke-2,5",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gacha-ticket-2.5th-anniv-ssr-supportcard",
-      "name": "Guaranteed SSR Support Card Gacha Ticket, Including 2.5th Anniversary Season-Limited Cards",
-      "description": "Ticket for the Guaranteed SSR Support Card Gacha Including 2.5th Anniversary Season-Limited Cards",
-      "acquisitionRouteDescription": "Event Exchange"
+      "name": "Tiket Gacha Garansi Support Card SSR, termasuk Kartu Terbatas Season Anniversary ke-2,5",
+      "description": "Tiket buat Gacha Garansi Support Card SSR termasuk Kartu Terbatas Season Anniversary ke-2,5",
+      "acquisitionRouteDescription": "Tuker Event"
     },
     {
       "id": "item-gachaticket-2.5th-anniv-10-001",
-      "name": "2.5th Anniversary 10-Pull Gacha Ticket",
-      "description": "Ticket for the 2.5th Anniversary 10-Pull Gacha",
+      "name": "Tiket Gacha 2.5th Anniversary 10-Pull",
+      "description": "Tiket buat Gacha 10x Anniversary ke-2,5",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gachaticket-2nd-anniv-10-001",
-      "name": "2nd Anniversary 10-Pull Gacha Ticket",
-      "description": "A ticket used in the 2nd Anniversary 10-Pull Ticket Gacha",
+      "name": "Tiket Gacha 10x Anniversary ke-2",
+      "description": "Tiket yang dipakai di Gacha Tiket 10x Anniversary ke-2",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gachaticket-ssr-8",
-      "name": "2nd Anniversary Live Tour Limited SSR P-Idol Guaranteed 10-Pull Gacha Ticket",
-      "description": "A ticket used in the 2nd Anniversary Live Tour Limited SSR P-Idol Guaranteed 10-Pull Ticket Gacha",
+      "name": "Tiket Gacha 2nd Anniversary Live Tour Limited SSR P-Idol Guaranteed 10-Pull",
+      "description": "Tiket yang dipakai di Gacha Tiket 10x Garansi SSR P-Idol Terbatas Live Tour Anniversary ke-2",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gasha_200limit-exchange",
-      "name": "Story of Re;IRIS Broadcast Commemoration Exchange Ticket",
-      "description": "Collect 20 to exchange for Produce Idols or Support Cards at the Item Exchange Shop",
-      "acquisitionRouteDescription": "Story of Re;IRIS Broadcast Commemoration SSR 1.5x Select Pickup Gacha"
+      "name": "Tiket Tukar Spesial Siaran Story of Re;IRIS",
+      "description": "Kumpulin 20 buat ditukar Produce Idol atau Support Card di Item Exchange Shop",
+      "acquisitionRouteDescription": "Gacha Select Pickup 1.5x SSR Spesial Siaran Story of Re;IRIS"
     },
     {
       "id": "item-gasha-ticket-ssr-fix-seasons-2511-001",
-      "name": "1.5th Anniversary Season-Limited Guaranteed SSR Gacha Ticket",
-      "description": "A ticket used for the 1.5th Anniversary Season-Limited Guaranteed SSR Ticket",
+      "name": "Tiket Gacha 1.5th Anniversary Season-Limited Guaranteed SSR",
+      "description": "Tiket buat Tiket Garansi SSR Terbatas Season Anniversary ke-1,5",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaitem-10_01",
-      "name": "Hatsumi Brand★Free 10-Pull Gacha Ticket",
-      "description": "Up to 100 Free Pulls! TVCM Broadcast Commemoration 10-Free Pull Gacha Item",
-      "acquisitionRouteDescription": "TVCM Broadcast Commemoration Login Bonus"
+      "name": "Tiket Gacha 10x Gratis Hatsumi Brand★",
+      "description": "Sampai 100 Tarikan Gratis! Item Gacha 10x Gratis Spesial Siaran TVCM",
+      "acquisitionRouteDescription": "Login Bonus Spesial Siaran TVCM"
     },
     {
       "id": "item-gashaticket-1",
-      "name": "Platinum Gacha Ticket",
-      "description": "Ticket for Platinum Gacha",
+      "name": "Tiket Platinum Gacha",
+      "description": "Tiket buat Gacha Platinum",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-10",
-      "name": "Platinum 10-Pull Gacha Ticket",
-      "description": "10-Pull Ticket for Platinum Gacha",
+      "name": "Tiket Gacha 10x Platinum",
+      "description": "Tiket 10x buat Gacha Platinum",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-200limit-10-2026-01",
-      "name": "2nd Anniversary Exchange Ticket",
-      "description": "Collect 20 to exchange for a Support Card at the Item Exchange",
-      "acquisitionRouteDescription": "200-Pull Limited Support Card Select Pickup Gacha"
+      "name": "Tiket Tukar Anniversary ke-2",
+      "description": "Kumpulin 20 buat ditukar Support Card di Item Exchange",
+      "acquisitionRouteDescription": "Gacha Select Pickup Support Card Terbatas 200x"
     },
     {
       "id": "item-gashaticket-aniv-001",
-      "name": "10-ticket 1st anniversary gacha",
-      "description": "Tickets to use in the 10 Free Ticket Gasha to celebrate the 1st anniversary",
+      "name": "Gacha anniversary ke-1 tiket 10x",
+      "description": "Tiket buat Gacha 10 Tiket Gratis merayakan Anniversary ke-1",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-christmas-001",
-      "name": "Christmas Gacha 10-Piece Ticket",
-      "description": "Ticket used in the Christmas Login Bonus Ticket Gacha",
+      "name": "Tiket Gacha 10x Natal",
+      "description": "Tiket yang dipakai di Gacha Tiket Login Bonus Natal",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-gasha-00970-ticket-001",
-      "name": "【Kimi to Semi Blue】 Sumika Shiun Guaranteed Gacha Ticket",
-      "description": "A ticket used for the Kimi to Semi Blue Sumika Guaranteed Gacha featuring Producer Idols with Skill Card Skins",
-      "acquisitionRouteDescription": "Ticket Exchange"
+      "name": "Tiket Gacha Garansi 【Kimi to Semi Blue】 Sumika Shiun",
+      "description": "Tiket buat Gacha Garansi Kimi to Semi Blue Sumika yang menampilkan Producer Idol dengan Skin Skill Card",
+      "acquisitionRouteDescription": "Tukar Tiket"
     },
     {
       "id": "item-gashaticket-gasha-00970-ticket-002",
-      "name": "【Kimi to Semi Blue】 Rinami Himesaki Guaranteed Gacha Ticket",
-      "description": "A ticket used for theKimi to Semi Blue Rinami Guaranteed Gacha featuring Producer Idols with Skill Card Skins",
-      "acquisitionRouteDescription": "Ticket Exchange"
+      "name": "Tiket Gacha Garansi 【Kimi to Semi Blue】 Rinami Himesaki",
+      "description": "Tiket buat Gacha Garansi Kimi to Semi Blue Rinami yang menampilkan Producer Idol dengan Skin Skill Card",
+      "acquisitionRouteDescription": "Tukar Tiket"
     },
     {
       "id": "item-gashaticket-gasha-00970-ticket-003",
-      "name": "【Kamurogiku】 Lilja Katsuragi Guaranteed Gacha Ticket",
-      "description": "A ticket used for the Kamurogiku Lilja Guaranteed Gacha featuring Producer Idols with Skill Card Skins",
-      "acquisitionRouteDescription": "Ticket Exchange"
+      "name": "Tiket Gacha Garansi 【Kamurogiku】 Lilja Katsuragi",
+      "description": "Tiket buat Gacha Garansi Kamurogiku Lilja yang menampilkan Producer Idol dengan Skin Skill Card",
+      "acquisitionRouteDescription": "Tukar Tiket"
     },
     {
       "id": "item-gashaticket-gasha-00970-ticket-004",
-      "name": "【Kamurogiku】 Kotone Fujita Guaranteed Gacha Ticket",
-      "description": "A ticket used for the Kamurogiku Kotone Guaranteed Gacha featuring Producer Idols with Skill Card Skins",
-      "acquisitionRouteDescription": "Ticket Exchange"
+      "name": "Tiket Gacha Garansi 【Kamurogiku】 Kotone Fujita",
+      "description": "Tiket buat Gacha Garansi Kamurogiku Kotone yang menampilkan Producer Idol dengan Skin Skill Card",
+      "acquisitionRouteDescription": "Tukar Tiket"
     },
     {
       "id": "item-gashaticket-new-wednesday-26-0603-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-new-wednesday-26-0617-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-new-wednesday-26-0701-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-new-wednesday-26-0729-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-new-wednesday-26-0731-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-new-wednesday-26-0909-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-new-wednesday-26-1118-1",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-fix_1",
-      "name": "Fixed SSR Gacha Ticket",
-      "description": "Ticket used in SSR Guaranteed Ticket Gacha",
+      "name": "Tiket Gacha SSR Pasti",
+      "description": "Tiket yang dipakai di Gacha Tiket Garansi SSR",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-fix_1_1st-anniversary-001",
-      "name": "1st Anniversary SSR Fixed Ticket",
-      "description": "Ticket used for 1st Anniversary SSR Fixed Ticket Gacha",
+      "name": "Tiket Pasti SSR Anniversary ke-1",
+      "description": "Tiket buat Gacha Tiket Pasti SSR Anniversary ke-1",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-fix_10-hoten",
-      "name": "SSR 10-Pull Gacha Ticket",
-      "description": "Ticket used in the \"First-Year Anniversary SSR Guaranteed 10-Pull Gacha\" within 48 hours",
+      "name": "Tiket Gacha 10x SSR",
+      "description": "Tiket yang dipakai di \"Gacha 10x Garansi SSR Anniversary Tahun Pertama\" dalam 48 jam",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-fix_5",
-      "name": "1.5th Anniversary Guaranteed SSR Gacha Ticket",
-      "description": "A ticket used in the 1.5th Anniversary Guaranteed SSR Ticket Gacha",
+      "name": "Tiket Gacha 1.5th Anniversary Guaranteed SSR",
+      "description": "Tiket yang dipakai di Gacha Tiket Garansi SSR Anniversary ke-1,5",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-fix_7",
-      "name": "New Student Support! SSR P Idol Guaranteed 10-Pull Gacha Ticket",
-      "description": "A ticket used in the New Student Support! SSR P Idol Guaranteed 10-Pull Ticket Gacha",
+      "name": "Tiket Gacha 10x Garansi SSR P Idol Dukungan Murid Baru!",
+      "description": "Tiket yang dipakai di Gacha Tiket 10x Garansi SSR P Idol Dukungan Murid Baru!",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-fix_1",
-      "name": "Fixed SSR P-Idol Ticket",
-      "description": "Ticket for SSR P-Idol Guaranteed Gacha",
+      "name": "Tiket P-Idol SSR Pasti",
+      "description": "Tiket buat Gacha Garansi SSR P-Idol",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-fix_2",
-      "name": "The 1st Period Performance Commemorative SSR P-Idol Guaranteed Ticket",
-      "description": "The 1st Period Performance Commemorative SSR P-Idol Guaranteed Ticket Ticket to be used in Gacha",
+      "name": "Tiket Garansi SSR P-Idol Spesial Penampilan Periode 1",
+      "description": "Tiket Garansi SSR P-Idol Spesial Penampilan Periode 1, dipakai di Gacha",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-fix_3",
-      "name": "MOIW2025 Commemorative SSR P Idol Guaranteed Gacha Ticket",
-      "description": "Ticket used in the MOIW2025 Commemorative SSR P Idol Guaranteed Gacha",
+      "name": "Tiket Gacha Dijamin SSR P-Idol Peringatan MOIW2025",
+      "description": "Tiket yang dipakai di Gacha Garansi SSR P Idol Spesial MOIW2025",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-fix_4",
-      "name": "2nd Anniversary SSR P-Idol Guaranteed Gacha Ticket",
-      "description": "A ticket used in the 2nd Anniversary SSR P-Idol Guaranteed Ticket Gacha",
+      "name": "Tiket Gacha Garansi 2nd Anniversary SSR P-Idol",
+      "description": "Tiket yang dipakai di Gacha Tiket Garansi SSR P-Idol Anniversary ke-2",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-fix_5",
-      "name": "The 2nd Period Season Limited SSR P Idol Guaranteed 10-Pull Gacha Ticket",
-      "description": "A ticket used in the The 2nd Period Season Limited SSR P-Idol Guaranteed 10-Pull Ticket Gacha",
+      "name": "Tiket Gacha 10x Garansi SSR P Idol Terbatas Season Periode 2",
+      "description": "Tiket yang dipakai di Gacha Tiket 10x Garansi SSR P-Idol Terbatas Season Periode 2",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-fix_6",
-      "name": "STEP 3 All Idols Debut Commemoration SSR Producer Idol Guaranteed Gacha Ticket",
-      "description": "A ticket used for the STEP 3 All Idols Debut Commemoration SSR Producer Idol Guaranteed Ticket Gacha",
+      "name": "Tiket Gacha Garansi SSR Producer Idol Spesial Debut Semua Idol STEP 3",
+      "description": "Tiket buat Gacha Tiket Garansi SSR Producer Idol Spesial Debut Semua Idol STEP 3",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-idol-season-fix_4",
-      "name": "Season-Limited SSR P-Idol Guaranteed Gacha Ticket",
-      "description": "A ticket used in the Season-Limited SSR P-Idol Guaranteed Ticket Gacha",
+      "name": "Tiket Gacha Garansi SSR P-Idol Terbatas Season",
+      "description": "Tiket yang dipakai di Gacha Tiket Garansi SSR P-Idol Terbatas Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-support-fix_1",
-      "name": "Fixed SSR S-Idol Ticket",
-      "description": "Ticket for SSR S Card Guaranteed Gacha",
+      "name": "Tiket S-Idol SSR Pasti",
+      "description": "Tiket buat Gacha Garansi SSR S Card",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-support-fix-nia-1",
-      "name": "N.I.A Challenge SSR Support Card Guaranteed Gacha Ticket",
-      "description": "A ticket used for the N.I.A Challenge SSR Support Card Guaranteed Ticket Gacha",
+      "name": "Tiket Gacha Garansi Support Card SSR Tantangan N.I.A",
+      "description": "Tiket buat Gacha Tiket Garansi Support Card SSR Tantangan N.I.A",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-ssr-support-season-fix_1",
-      "name": "Season-Limited SSR Support Card Guaranteed Gacha Ticket",
-      "description": "A ticket used in the Season-Limited SSR Support Card Guaranteed Ticket Gacha",
+      "name": "Tiket Gacha Garansi Support Card SSR Terbatas Season",
+      "description": "Tiket yang dipakai di Gacha Tiket Garansi Support Card SSR Terbatas Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-valentine-001",
-      "name": "Valentine 10-Pull Gacha Ticket",
-      "description": "A ticket used in the Valentine Login Bonus Ticket Gacha",
+      "name": "Tiket Gacha 10x Valentine",
+      "description": "Tiket yang dipakai di Gacha Tiket Login Bonus Valentine",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-260520",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-260715",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-260812",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-260826",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-260923",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-261007",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-261021",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-261104",
-      "name": "Gakumas Wednesday Gacha Ticket",
-      "description": "A ticket used in the Gakumas Wednesday Gacha",
+      "name": "Tiket Gacha Gakumas Rabu",
+      "description": "Tiket yang dipakai di Gacha Gakumas Wednesday",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-001-1",
-      "name": "Saki's special ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Saki",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-001-10",
-      "name": "Saki's special ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Saki",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-002-1",
-      "name": "Temari’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Temari",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-002-10",
-      "name": "Temari’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Temari",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-003-1",
-      "name": "Kotone’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Kotone",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-003-10",
-      "name": "Kotone’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Kotone",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-004-1",
-      "name": "Tsubame’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Tsubame",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-005-1",
-      "name": "Mao’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Mao",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-006-1",
-      "name": "Lilja’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Lilja",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-007-1",
-      "name": "China’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial China",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-008-1",
-      "name": "Sumika’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Sumika",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-009-1",
-      "name": "Hiro’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Hiro",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-010-1",
-      "name": "Sena’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Sena",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-010-10",
-      "name": "Sena’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Sena",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-011-1",
-      "name": "Misuzu’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Misuzu",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-012-1",
-      "name": "Ume’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Ume",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-gashaticket-wednesday-fainal-26-013-1",
-      "name": "Rinami’s Special Ticket",
-      "description": "A ticket used in the Daily Gakuen Wednesday Final Season Gacha",
+      "name": "Tiket Spesial Rinami",
+      "description": "Tiket yang dipakai di Gacha Daily Gakuen Wednesday Final Season",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-hif-aniv-001",
-      "name": "H.I.F Pre-Campaign Exchange Coupon",
-      "description": "Item exchangeable for various rewards at the event shop",
+      "name": "Kupon Tukar Pra-Kampanye H.I.F",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
       "acquisitionRouteDescription": "Produce"
     },
     {
       "id": "item-Idolcardpiece-exchange-1",
-      "name": "Flower",
-      "description": "Item used in Exchange Shops",
-      "acquisitionRouteDescription": "Gacha, Idol Piece Exchange, etc."
+      "name": "Bunga",
+      "description": "Item yang dipakai di Exchange Shop",
+      "acquisitionRouteDescription": "Gacha, Tukar Potongan Idol, dll."
     },
     {
       "id": "item-limitovermaterial-1",
-      "name": "Lesson Note",
-      "description": "Item used for training Produce Idols",
-      "acquisitionRouteDescription": "Produce, Tasks, Achievements, etc."
+      "name": "Catatan Lesson",
+      "description": "Item buat melatih Produce Idol",
+      "acquisitionRouteDescription": "Produce, Task, Achievement, dll."
     },
     {
       "id": "item-limitovermaterial-2",
-      "name": "Veteran Note",
-      "description": "Item used for training Produce Idols",
-      "acquisitionRouteDescription": "Produce, Jobs, Coin Gacha, etc."
+      "name": "Catatan Veteran",
+      "description": "Item buat melatih Produce Idol",
+      "acquisitionRouteDescription": "Produce, Job, Gacha Koin, dll."
     },
     {
       "id": "item-limitovermaterial-2-a-1",
-      "name": "Sense Note (Vocal)",
-      "description": "Item used for training Sense Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Sense Produce Idols), etc."
+      "name": "Note Sense (Vocal)",
+      "description": "Item buat melatih Produce Idol Sense di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Sense), dll."
     },
     {
       "id": "item-limitovermaterial-2-a-2",
-      "name": "Sense Note (Dance)",
-      "description": "Item used for training Sense Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Sense Produce Idols), etc."
+      "name": "Note Sense (Dance)",
+      "description": "Item buat melatih Produce Idol Sense di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Sense), dll."
     },
     {
       "id": "item-limitovermaterial-2-a-3",
-      "name": "Sense Note (Visual)",
-      "description": "Item used for training Sense Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Sense Produce Idols), etc."
+      "name": "Note Sense (Visual)",
+      "description": "Item buat melatih Produce Idol Sense di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Sense), dll."
     },
     {
       "id": "item-limitovermaterial-2-b-1",
-      "name": "Logic Note (Vocal)",
-      "description": "Item used for training Logic Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Logic Produce Idols), etc."
+      "name": "Note Logic (Vocal)",
+      "description": "Item buat melatih Produce Idol Logic di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Logic), dll."
     },
     {
       "id": "item-limitovermaterial-2-b-2",
-      "name": "Logic Note (Dance)",
-      "description": "Item used for training Logic Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Logic Produce Idols), etc."
+      "name": "Note Logic (Dance)",
+      "description": "Item buat melatih Produce Idol Logic di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Logic), dll."
     },
     {
       "id": "item-limitovermaterial-2-b-3",
-      "name": "Logic Note (Visual)",
-      "description": "Item used for training Logic Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Logic Produce Idols), etc."
+      "name": "Note Logic (Visual)",
+      "description": "Item buat melatih Produce Idol Logic di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Logic), dll."
     },
     {
       "id": "item-limitovermaterial-2-c-1",
-      "name": "Anomaly Note (Vocal)",
-      "description": "Item used for training Anomaly Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Anomaly Produce Idols), etc."
+      "name": "Note Anomaly (Vocal)",
+      "description": "Item buat melatih Produce Idol Anomaly di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Anomaly), dll."
     },
     {
       "id": "item-limitovermaterial-2-c-2",
-      "name": "Anomaly Note (Dance)",
-      "description": "Item used for training Anomaly Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Anomaly Produce Idols), etc."
+      "name": "Note Anomaly (Dance)",
+      "description": "Item buat melatih Produce Idol Anomaly di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Anomaly), dll."
     },
     {
       "id": "item-limitovermaterial-2-c-3",
-      "name": "Anomaly Note (Visual)",
-      "description": "Item used for training Anomaly Produce Idols in Plan",
-      "acquisitionRouteDescription": "Produce (Plan: Anomaly Produce Idols), etc."
+      "name": "Note Anomaly (Visual)",
+      "description": "Item buat melatih Produce Idol Anomaly di Plan",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Anomaly), dll."
     },
     {
       "id": "item-limitovermaterial-3",
-      "name": "Master Note",
-      "description": "Item used for training Produce Idols",
-      "acquisitionRouteDescription": "Produce, Contest Exchange Shop, Events, etc."
+      "name": "Note Master",
+      "description": "Item buat melatih Produce Idol",
+      "acquisitionRouteDescription": "Produce, Exchange Shop Kontes, Event, dll."
     },
     {
       "id": "item-limitovermaterial-4",
-      "name": "Legend Note",
-      "description": "Item used for training Produce Idols",
-      "acquisitionRouteDescription": "Item Exchange etc."
+      "name": "Note Legend",
+      "description": "Item buat melatih Produce Idol",
+      "acquisitionRouteDescription": "Tukar Item, dll."
     },
     {
       "id": "item-medal-circle-battle-event-001",
-      "name": "Regional Tour Medal",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Regional Tour Event"
+      "name": "Medali Regional Tour",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Event Regional Tour"
     },
     {
       "id": "item-medal-event-all-001",
-      "name": "Hatsuboshi Trophy",
-      "description": "Item used in Hatsuboshi Trophy Exchange Shop",
-      "acquisitionRouteDescription": "Events, etc."
+      "name": "Trofi Hatsuboshi",
+      "description": "Item yang dipakai di Hatsuboshi Trophy Exchange Shop",
+      "acquisitionRouteDescription": "Event, dll."
     },
     {
       "id": "item-medal-main-story-event-001",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Obtained from Produce"
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Didapat dari Produce"
     },
     {
       "id": "item-medal-main-story-event-002",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-003",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Collect in Hatsuboshi Commu Events to exchange for items",
-      "acquisitionRouteDescription": "Obtained from Produce"
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Kumpulin di Event Commu Hatsuboshi buat ditukar item",
+      "acquisitionRouteDescription": "Didapat dari Produce"
     },
     {
       "id": "item-medal-main-story-event-004",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-005",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-006",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-007",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-008",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-009",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-main-story-event-010",
-      "name": "Hatsuboshi Bookmark",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pembatas Buku Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-research-event-006",
-      "name": "Seminar Tanuki",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tanuki Seminar",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-research-event-007",
-      "name": "Seminar Tanuki",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tanuki Seminar",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-research-event-008",
-      "name": "Seminar Tanuki",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tanuki Seminar",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-research-event-009",
-      "name": "Seminar Tanuki",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tanuki Seminar",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-research-event-010",
-      "name": "Seminar Tanuki",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Tanuki Seminar",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-character-introduction-001",
-      "name": "Days We Ran Together",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Hari-Hari Kita Berlari Bersama",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-001",
-      "name": "Friendly Popper",
-      "description": "Various rewards exchangeable at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Popper Persahabatan",
+      "description": "Berbagai reward yang bisa ditukar di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-002",
-      "name": "Scattered Leaves in the Winter Breeze",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Daun Berserakan di Angin Musim Dingin",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-003",
-      "name": "A tiebreaker",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Penentu Seri",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-004",
-      "name": "Shimmer of a New Star",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Kilau Bintang Baru",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-006",
-      "name": "Connecting Headband",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Ikat Kepala Penyambung",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-007",
-      "name": "Tomokatsu Coupon",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Kupon Tomokatsu",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-008",
-      "name": "Class 3-1 Memorial",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Kenangan Kelas 3-1",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-009",
-      "name": "Picnic Memories",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Kenangan Piknik",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-010",
-      "name": "The Scenery Seen with the Sparkling Stars",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Pemandangan yang Terlihat Bersama Bintang Gemerlap",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-011",
-      "name": "From everyone in the dorm",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Dari semua penghuni asrama",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-012",
-      "name": "Birthday Gift",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Hadiah Ulang Tahun",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-013",
-      "name": "Souvenirs from school trip",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Suvenir dari study tour",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-story-event-014",
-      "name": "Handmade Paper Chain",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Rantai Kertas Buatan Sendiri",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-medal-tour-event-001",
-      "name": "Osaka Tour Medal",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Live Tour Event"
+      "name": "Medali Tour Osaka",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Event Live Tour"
     },
     {
       "id": "item-medal-tour-event-002",
-      "name": "Shibuya Tour Medal",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Live Tour Event, Produce"
+      "name": "Medali Tour Shibuya",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Event Live Tour, Produce"
     },
     {
       "id": "item-medal-tour-event-006",
-      "name": "Hatsuboshi Festival Medal",
-      "description": "Item exchangeable for various rewards at the event shop",
-      "acquisitionRouteDescription": "Event \"Our Last Culture Festival\", Produce"
+      "name": "Medali Festival Hatsuboshi",
+      "description": "Item yang bisa ditukar dengan berbagai reward di shop event",
+      "acquisitionRouteDescription": "Event \"Festival Budaya Terakhir Kami\", Produce"
     },
     {
       "id": "item-memory_exchange-class1",
-      "name": "Sense Coin",
-      "description": "Coin used for Sense Gacha",
-      "acquisitionRouteDescription": "Produce (Plan: Sense Produce Idols), etc."
+      "name": "Koin Sense",
+      "description": "Koin buat Gacha Sense",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Sense), dll."
     },
     {
       "id": "item-memory_exchange-class2",
-      "name": "Logic Coin",
-      "description": "Coin used for Logic Gacha",
-      "acquisitionRouteDescription": "Produce (Plan: Logic Produce Idols), etc."
+      "name": "Koin Logic",
+      "description": "Koin buat Gacha Logic",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Logic), dll."
     },
     {
       "id": "item-memory_exchange-class3",
-      "name": "Anomaly Coin",
-      "description": "Coin used for Anomaly Gacha",
-      "acquisitionRouteDescription": "Produce (Plan: Anomaly Produce Idols), etc."
+      "name": "Koin Anomaly",
+      "description": "Koin buat Gacha Anomaly",
+      "acquisitionRouteDescription": "Produce (Produce Idol Plan: Anomaly), dll."
     },
     {
       "id": "item-memory-inherit",
-      "name": "Memory Fusion Ticket",
-      "description": "Ticket used for memory fusion",
-      "acquisitionRouteDescription": "Plan Coin Gacha, etc."
+      "name": "Tiket Fusion Memory",
+      "description": "Tiket buat fusion Memory",
+      "acquisitionRouteDescription": "Gacha Koin Plan, dll."
     },
     {
       "id": "item-money",
-      "name": "Money",
-      "description": "Item used for training and Money Exchange Shop",
-      "acquisitionRouteDescription": "Activity Expenses, Jobs, etc."
+      "name": "Uang",
+      "description": "Item buat latihan dan Money Exchange Shop",
+      "acquisitionRouteDescription": "Biaya Aktivitas, Job, dll."
     },
     {
       "id": "item-piece-idol_amao-1-000",
-      "name": "[Campus Life] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-1-001",
-      "name": "[First Love] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Love] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-2-000",
-      "name": "[Starting Cool] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Starting Cool] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-000",
-      "name": "[Fluorite] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Fluorite] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-001",
-      "name": "[Kimi to Semi Blue] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Kimi to Semi Blue] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_amao-3-002",
-      "name": "[Feel Jewel Dream] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Feel Jewel Dream] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-007",
-      "name": "[Campus mode!!] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-009",
-      "name": "[Yukidoke ni] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Yukidoke ni] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-013",
-      "name": "[Mirakuru na Nau(ﾟ∀ﾟ)! ] Mao Arimura’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Mirakuru na Nau(ﾟ∀ﾟ)! ] Potongan Mao Arimura",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-015",
-      "name": "[Mite] Mao Arimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Mite] Potongan Mao Arimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-017",
-      "name": "[SUGAR FLAVOR] Mao Arimura Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[SUGAR FLAVOR] Potongan Mao Arimura",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_amao-3-018",
-      "name": "[Shirube] Mao Arimura Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Shirube] Potongan Mao Arimura",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_atbm-1-000",
-      "name": "[School Life] Amaya Tsubame's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[School Life] Potongan Amaya Tsubame'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_atbm-2-000",
-      "name": "[Single-Minded] Amaya Tsubame's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Single-Minded] Potongan Amaya Tsubame'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_atbm-3-000",
-      "name": "[Rironbusou Shite] Amaya Tsubame's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Rironbusou Shite] Potongan Amaya Tsubame'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_atbm-3-012",
-      "name": "[Campus mode!!] Tsubame Amaya's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Tsubame Amaya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_atbm-3-015",
-      "name": "[Garakuta Road] Tsubame Amaya Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan Tsubame Amaya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_atbm-3-018",
-      "name": "【Kuraiai】Tsubame Amaya Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "【Kuraiai】 Potongan Tsubame Amaya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-1-000",
-      "name": "[Campus Life] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-1-001",
-      "name": "[First Voice] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Voice] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-2-000",
-      "name": "[Just Started Being Cute♡] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Just Started Being Cute♡] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-000",
-      "name": "[Sekaiichi Kawaii Watashi] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Sekaiichi Kawaii Watashi] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-001",
-      "name": "[Yellow Big Bang!] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Yellow Big Bang!] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-002",
-      "name": "[Kamurogiku] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kamurogiku] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-006",
-      "name": "[White Night! White Wish!] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[White Night! White Wish!] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-007",
-      "name": "[Campus mode!!] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-011",
-      "name": "[Ameagari no Iris] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Ameagari no Iris] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-013",
-      "name": "[Jiko Kouteikan Bakuage↑↑Shuki Shuki Song] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Jiko Kouteikan Bakuage↑↑Shuki Shuki Song] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-016",
-      "name": "[Gamushara ni Ikou!] Kotone Fujita's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Gamushara ni Ikou!] Potongan Kotone Fujita'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_fktn-3-019",
-      "name": "[GO MY WAY!!] Kotone Fujita Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[GO MY WAY!!] Potongan Kotone Fujita",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hkne-1-000",
-      "name": "[School Life] Kanae Hiwatari Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[School Life] Potongan Kanae Hiwatari",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hkne-2-000",
-      "name": "[Taking it  One Step at a Time] Kanae Hiwatari Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Taking it  One Step at a Time] Potongan Kanae Hiwatari",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hkne-3-000",
-      "name": "[Metamorphose] Kanae Hiwatari Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Metamorphose] Potongan Kanae Hiwatari",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-1-000",
-      "name": "[School life] Misuzu Hataya's piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[School life] Potongan Misuzu Hataya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-1-001",
-      "name": "[First Battle] Misuzu Hataya's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Battle] Potongan Misuzu Hataya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-2-000",
-      "name": "[Slowly, one step at a time] Misuzu Hataya's piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Slowly, one step at a time] Potongan Misuzu Hataya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-000",
-      "name": "[Tsuki no Kame] Misuzu Hataya's piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Tsuki no Kame] Potongan Misuzu Hataya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-005",
-      "name": "[Campus mode!!] Misuzu Hataya's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Misuzu Hataya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-010",
-      "name": "[Star-mine] Misuzu Hataya’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Star-mine] Potongan Misuzu Hataya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-014",
-      "name": "[Superlative] Misuzu Hataya's piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Superlative] Potongan Misuzu Hataya'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-015",
-      "name": "[ENDLESS DANCE] Misuzu Hataya Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[ENDLESS DANCE] Potongan Misuzu Hataya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-016",
-      "name": "[VEIL] Misuzu Hataya Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[VEIL] Potongan Misuzu Hataya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-018",
-      "name": "[Garakuta Road] Misuzu Hataya Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan Misuzu Hataya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hmsz-3-020",
-      "name": "[「Nee, icchau yo.」] Misuzu Hataya Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[「Nee, icchau yo.」] Potongan Misuzu Hataya",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-1-000",
-      "name": "[Campus Life] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-1-001",
-      "name": "[Beginner] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Beginner] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-2-000",
-      "name": "[Beginning of『My Self』] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Beginning of『My Self』] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-000",
-      "name": "[clumsy trick] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[clumsy trick] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-001",
-      "name": "[Kimi to Semi Blue] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kimi to Semi Blue] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-002",
-      "name": "[L.U.V] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[L.U.V] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-004",
-      "name": "[Welcome to Hatsuboshi Onsen] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Welcome to Hatsuboshi Onsen] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-007",
-      "name": "[Campus mode!!] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-008",
-      "name": "[Happy Millefeuille] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Happy Millefeuille] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-012",
-      "name": "[Howling over the World] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Howling over the World] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-013",
-      "name": "[36℃ U･B･U] Rinami Himesaki's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[36℃ U･B･U] Potongan Rinami Himesaki'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-017",
-      "name": "[Garakuta Road] Rinami Himesaki Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan Rinami Himesaki",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hrnm-3-018",
-      "name": "[SUGAR FLAVOR] Rinami Himesaki Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[SUGAR FLAVOR] Potongan Rinami Himesaki",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-1-000",
-      "name": "[Campus Life] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-1-001",
-      "name": "[First Voice] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Voice] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-2-000",
-      "name": "[I'm the Best!] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[I'm the Best!] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-000",
-      "name": "[Fighting My Way] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Fighting My Way] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-001",
-      "name": "[Boom Boom Pow] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Boom Boom Pow] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-002",
-      "name": "[Kamurogiku] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Kamurogiku] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_hski-3-006",
-      "name": "[Kokon Touzai Chochoi no Choi] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kokon Touzai Chochoi no Choi] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-008",
-      "name": "[Campus mode!!] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-011",
-      "name": "[Sakura Photograph] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Sakura Photograph] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-012",
-      "name": "[Ameagari no Iris] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Ameagari no Iris] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-015",
-      "name": "[Gamushara ni Ikou!!] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Gamushara ni Ikou!!] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_hski-3-017",
-      "name": "[Wildest Flower] Saki Hanami Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Wildest Flower] Potongan Saki Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-018",
-      "name": "【Garakuta Road】 Saki Hanami Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "【Garakuta Road】 Potongan Saki Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hski-3-019",
-      "name": "[GO MY WAY!!] Saki Hanami Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[GO MY WAY!!] Potongan Saki Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_hski-3-022",
-      "name": "[Agitato] Saki Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Agitato] Potongan Saki Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-1-000",
-      "name": "[Campus Life] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-1-001",
-      "name": "[First Battle] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Battle] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-2-000",
-      "name": "[Idol, Let's Begin!] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Idol, Let's Begin!] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-000",
-      "name": "[The Rolling Riceball] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[The Rolling Riceball] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-005",
-      "name": "[White Night! White Wish!] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[White Night! White Wish!] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-006",
-      "name": "[Campus mode!!] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-009",
-      "name": "[Gu-Su-Pi] Ume Hanami’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Gu-Su-Pi] Potongan Ume Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-012",
-      "name": "[Star-mine] Ume Hanami’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Star-mine] Potongan Ume Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-016",
-      "name": "[ENDLESS DANCE] Ume Hanami Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[ENDLESS DANCE] Potongan Ume Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-017",
-      "name": "[Masshiroi Page to Suisai no Shujinkou] Ume's piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Masshiroi Page to Suisai no Shujinkou] Potongan Ume'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-018",
-      "name": "[GO MY WAY!!] Ume Hanami Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[GO MY WAY!!] Potongan Ume Hanami",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_hume-3-022",
-      "name": "[Agitato] Ume Hanami's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Agitato] Potongan Ume Hanami'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_jsna-1-000",
-      "name": "[Campus Life] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-1-001",
-      "name": "[First Battle] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Battle] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-2-000",
-      "name": "[The Prima Stella] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[The Prima Stella] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-000",
-      "name": "[Chiisana Yabou] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Chiisana Yabou] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-002",
-      "name": "[Campus mode!!] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-003",
-      "name": "[Happy Millefeuille] Juo Sena's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Happy Millefeuille] Potongan Juo Sena'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-006",
-      "name": "[Our Chant] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Our Chant] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-011",
-      "name": "[Star-mine] Sena Juo’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Star-mine] Potongan Sena Juo",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-015",
-      "name": "[Sekirara] Sena Juo Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Sekirara] Potongan Sena Juo",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-016",
-      "name": "[ENDLESS DANCE] Sena Juo Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[ENDLESS DANCE] Potongan Sena Juo",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-017",
-      "name": "[Junkyard Road] Sena Juo Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Junkyard Road] Potongan Sena Juo",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-020",
-      "name": "[「Nee, icchau yo.」] Sena Juo Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[「Nee, icchau yo.」] Potongan Sena Juo",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_jsna-3-021",
-      "name": "[Roar] Sena Juo's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Roar] Potongan Sena Juo'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-1-000",
-      "name": "[Campus Life] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-1-001",
-      "name": "[Beginner] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Beginner] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-2-000",
-      "name": "[Step Forward with Pride] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Step Forward with Pride] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-000",
-      "name": "[Wonder Scale] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Wonder Scale] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-001",
-      "name": "[Hibi, Hakkenteki Step!] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Hibi, Hakkenteki Step!] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-002",
-      "name": "[Kasou Kyousoukyoku] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Kasou Kyousoukyoku] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-005",
-      "name": "[Welcome to Hatsuboshi Onsen] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Welcome to Hatsuboshi Onsen] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-007",
-      "name": "[Campus mode!!] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-009",
-      "name": "[Yukidoke ni] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Yukidoke ni] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-012",
-      "name": "[Howling over the World] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Howling over the World] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-014",
-      "name": "[Sora to Yakusoku] China Kuramoto's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Sora to Yakusoku] Potongan China Kuramoto'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-016",
-      "name": "[Michinaru Hirogaru] China Kuramoto Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Michinaru Hirogaru] Potongan China Kuramoto",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-018",
-      "name": "[Shirube] China Kuramoto Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Shirube] Potongan China Kuramoto",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kcna-3-019",
-      "name": "[Garakuta Road] China Kuramoto Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan China Kuramoto",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-1-000",
-      "name": "[Campus Life] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-1-001",
-      "name": "[Beginner] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Beginner] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-2-000",
-      "name": "[One Step Forward] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[One Step Forward] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-000",
-      "name": "[Hakusen] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Hakusen] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-001",
-      "name": "[Kamurogiku] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kamurogiku] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-005",
-      "name": "[White Night! White Wish!] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[White Night! White Wish!] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-006",
-      "name": "[Campus mode!!] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-008",
-      "name": "[Kyokkou] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kyokkou] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-010",
-      "name": "[Sakura Photograph] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Sakura Photograph] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-012",
-      "name": "[Howling over the World] Lilja Katsuragi’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Howling over the World] Potongan Lilja Katsuragi",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-015",
-      "name": "[Atmosphere] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Atmosphere] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-017",
-      "name": "[Tokimeki Emotion] Lilja Katsuragi Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Tokimeki Emotion] Potongan Lilja Katsuragi",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-018",
-      "name": "[Garakuta Road] Lilja Katsuragi Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan Lilja Katsuragi",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_kllj-3-022",
-      "name": "[Agitato] Lilja Katsuragi's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Agitato] Potongan Lilja Katsuragi'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-1-000",
-      "name": "[Campus Life] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-1-001",
-      "name": "[First Love] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Love] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-2-000",
-      "name": "[Least Suitable Thing] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Least Suitable Thing] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-000",
-      "name": "[Koukei] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Koukei] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-001",
-      "name": "[Contrast] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Contrast] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-002",
-      "name": "[Kasou Kyousoukyoku] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kasou Kyousoukyoku] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-007",
-      "name": "[Campus mode!!] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-008",
-      "name": "[Happy Millefeuille] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Happy Millefeuille] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_shro-3-012",
-      "name": "[SUNFADED] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[SUNFADED] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-014",
-      "name": "[Mirakuru na Nau(ﾟ∀ﾟ)! ] Hiro Shinosawa’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Mirakuru na Nau(ﾟ∀ﾟ)! ] Potongan Hiro Shinosawa",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-016",
-      "name": "[Michinaru Hirogaru] Hiro Shinosawa Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Michinaru Hirogaru] Potongan Hiro Shinosawa",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-018",
-      "name": "[Garakuta Road] Hiro Shinosawa Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan Hiro Shinosawa",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_shro-3-022",
-      "name": "[Me] Hiro Shinosawa's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Me] Potongan Hiro Shinosawa'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-1-000",
-      "name": "[Campus Life] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-1-001",
-      "name": "[First Love] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Love] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-2-000",
-      "name": "[Restart to Dreams] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Restart to Dreams] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-000",
-      "name": "[Tame-Lie-One-Step] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Tame-Lie-One-Step] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-001",
-      "name": "[Kimi to Semi Blue] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kimi to Semi Blue] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-002",
-      "name": "[Kakushita Watashi] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kakushita Watashi] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-007",
-      "name": "[Campus mode!!] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-010",
-      "name": "[Sakura Photograph] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Sakura Photograph] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-012",
-      "name": "[Love & Joy] Sumika Shiun's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Love & Joy] Potongan Sumika Shiun'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-014",
-      "name": "[Mirakuru na Nau(ﾟ∀ﾟ)! ] Sumika Shiun’s Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Mirakuru na Nau(ﾟ∀ﾟ)! ] Potongan Sumika Shiun",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-017",
-      "name": "[Tokimeki Emotion] Sumika Shiun Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Tokimeki Emotion] Potongan Sumika Shiun",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ssmk-3-018",
-      "name": "[Shirube] Sumika Shiun Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Shirube] Potongan Sumika Shiun",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-1-000",
-      "name": "[Campus Life] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus Life] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-1-001",
-      "name": "[First Voice] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[First Voice] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-2-000",
-      "name": "[Lone Wolf] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Lone Wolf] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-000",
-      "name": "[Luna say maybe] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Luna say maybe] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-001",
-      "name": "[IVY] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[IVY] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-002",
-      "name": "[Kasou Kyousoukyoku] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Kasou Kyousoukyoku] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-007",
-      "name": "[Campus mode!!] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Campus mode!!] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-009",
-      "name": "[Yukidoke ni] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Event rewards, etc."
+      "name": "[Yukidoke ni] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Reward event, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-011",
-      "name": "[Ameagari no Iris] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Ameagari no Iris] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-015",
-      "name": "[Gamushara ni Ikou!!] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Gamushara ni Ikou!!] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-016",
-      "name": "[Ittai Itsukara] Temari Tsukimura's Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Ittai Itsukara] Potongan Temari Tsukimura'",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-018",
-      "name": "[Garakuta Road] Temari Tsukimura Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[Garakuta Road] Potongan Temari Tsukimura",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-piece-idol_ttmr-3-021",
-      "name": "[「Nee, icchau yo.」] Temari Tsukimura Piece",
-      "description": "Item used for awakening and unlocking Produce Idols",
-      "acquisitionRouteDescription": "Gacha, etc."
+      "name": "[「Nee, icchau yo.」] Potongan Temari Tsukimura",
+      "description": "Item buat awakening dan membuka Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
     },
     {
       "id": "item-play-ticket_april-001",
-      "name": "Live Challenge Ticket",
-      "description": "An item that lets you challenge stages in Special Events",
-      "acquisitionRouteDescription": "Special Event"
+      "name": "Tiket Tantangan Live",
+      "description": "Item buat menantang stage di Event Spesial",
+      "acquisitionRouteDescription": "Event Spesial"
     },
     {
       "id": "item-play-ticket_tour-event-001",
-      "name": "Live Challenge Ticket (Osaka)",
-      "description": "Item that allows you to challenge stages in the Live Tour Event",
-      "acquisitionRouteDescription": "Live Tour Event"
+      "name": "Tiket Tantangan Live (Osaka)",
+      "description": "Item buat menantang stage di Event Live Tour",
+      "acquisitionRouteDescription": "Event Live Tour"
     },
     {
       "id": "item-play-ticket_tour-event-002",
-      "name": "Live Challenge Ticket (Shibuya)",
-      "description": "Item that allows you to challenge stages in the Live Tour Event",
-      "acquisitionRouteDescription": "Live Tour Event"
+      "name": "Tiket Tantangan Live (Shibuya)",
+      "description": "Item buat menantang stage di Event Live Tour",
+      "acquisitionRouteDescription": "Event Live Tour"
     },
     {
       "id": "item-play-ticket_tour-event-006",
-      "name": "Hatsuboshi Festival Ticket",
-      "description": "An item that allows you to challenge the stage in the event \"Our Last Culture Festival\"",
-      "acquisitionRouteDescription": "Event \"Our Last Culture Festival\""
+      "name": "Tiket Festival Hatsuboshi",
+      "description": "Item buat menantang stage di event \"Festival Budaya Terakhir Kami\"",
+      "acquisitionRouteDescription": "Event \"Festival Budaya Terakhir Kami\""
     },
     {
       "id": "item-primastellamaterial-common-001",
-      "name": "Prima Stella Note",
-      "description": "An item used to unlock a Produce Idol's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Item Exchange etc."
+      "name": "Note Prima Stella",
+      "description": "Item buat membuka \"Prima Stella\" Produce Idol",
+      "acquisitionRouteDescription": "Tukar Item, dll."
     },
     {
       "id": "item-primastellamaterial-idol_amao-001",
-      "name": "Mao's Prima Stella Light",
-      "description": "An item used to unlock Mao Arimura's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Mao",
+      "description": "Item buat membuka \"Prima Stella\" Mao Arimura",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_atbm-001",
-      "name": "Tsubame's Prima Stella",
-      "description": "An item used to unlock Tsubame Amaya's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Tsubame",
+      "description": "Item buat membuka \"Prima Stella\" Tsubame Amaya",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_fktn-001",
-      "name": "Kotone's Prima Stella",
-      "description": "An item used to unlock Kotone Fujita's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Kotone",
+      "description": "Item buat membuka \"Prima Stella\" Kotone Fujita",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_hmsz-001",
-      "name": "Misuzu's Prima Stella Light",
-      "description": "An item used to unlock Misuzu Hataya's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Misuzu",
+      "description": "Item buat membuka \"Prima Stella\" Misuzu Hataya",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_hrnm-001",
-      "name": "Rinami's Prima Stella Light",
-      "description": "An item used to unlock Rinami Himesaki's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Rinami",
+      "description": "Item buat membuka \"Prima Stella\" Rinami Himesaki",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_hski-001",
-      "name": "Saki's Prima Stella Light",
-      "description": "An item used to unlock Saki Hanami's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Saki",
+      "description": "Item buat membuka \"Prima Stella\" Saki Hanami",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_hume-001",
-      "name": "Ume's Prima Stella Light",
-      "description": "An item used to unlock Ume Hanami's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Ume",
+      "description": "Item buat membuka \"Prima Stella\" Ume Hanami",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_jsna-001",
-      "name": "Sena's Prima Stella",
-      "description": "An item used to unlock Sena Juo's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Sena",
+      "description": "Item buat membuka \"Prima Stella\" Sena Juo",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_kcna-001",
-      "name": "China's Prima Stella Light",
-      "description": "An item used to unlock China Kuramoto's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light China",
+      "description": "Item buat membuka \"Prima Stella\" China Kuramoto",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_kllj-001",
-      "name": "Lilja's Prima Stella Light",
-      "description": "An item used to unlock Lilja Katsuragi's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Lilja",
+      "description": "Item buat membuka \"Prima Stella\" Lilja Katsuragi",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_shro-001",
-      "name": "Hiro's Prima Stella Light",
-      "description": "An item used to unlock Hiro Shinosawa's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Hiro",
+      "description": "Item buat membuka \"Prima Stella\" Hiro Shinosawa",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_ssmk-001",
-      "name": "Sumika's Prima Stella Light",
-      "description": "An item used to unlock Sumika Shiun's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Sumika",
+      "description": "Item buat membuka \"Prima Stella\" Sumika Shiun",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-primastellamaterial-idol_ttmr-001",
-      "name": "Temari's Prima Stella Light",
-      "description": "An item used to unlock Temari Tsukimura's \"Prima Stella\"",
-      "acquisitionRouteDescription": "Achievements, etc."
+      "name": "Prima Stella Light Temari",
+      "description": "Item buat membuka \"Prima Stella\" Temari Tsukimura",
+      "acquisitionRouteDescription": "Achievement, dll."
     },
     {
       "id": "item-produce_continue-1",
-      "name": "Retry Ticket",
-      "description": "Ticket used for retries in Produce",
-      "acquisitionRouteDescription": "AP Exchange Shop, etc."
+      "name": "Tiket Coba Lagi",
+      "description": "Tiket buat retry di Produce",
+      "acquisitionRouteDescription": "Toko Tuker AP, dll."
     },
     {
       "id": "item-produce-produce_growth_panel_sheet_point-hif",
       "name": "H.I.F Bonus Pt",
-      "description": "Pt used to unlock and enhance H.I.F Bonuses",
-      "acquisitionRouteDescription": "Produce, etc."
+      "description": "Pt buat membuka dan meningkatkan H.I.F Bonus",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-produce-reroll-memory-001",
-      "name": "Memory Regeneration Ticket",
-      "description": "Ticket used for memory regeneration in Produce",
-      "acquisitionRouteDescription": "AP Exchange Shop, etc."
+      "name": "Tiket Regenerasi Memory",
+      "description": "Tiket buat regenerasi Memory di Produce",
+      "acquisitionRouteDescription": "Toko Tuker AP, dll."
     },
     {
       "id": "item-produceboostreward_limitovermaterial-1",
-      "name": "Increase Note Count Obtained",
-      "description": "Item that increases training item gain by 200% when used at Produce start",
-      "acquisitionRouteDescription": "AP Exchange Shop, etc."
+      "name": "Nambah Jumlah Note yang Didapat",
+      "description": "Item yang nambah perolehan item latihan 200% kalo dipakai di awal Produce",
+      "acquisitionRouteDescription": "Toko Tuker AP, dll."
     },
     {
       "id": "item-produceboostreward_support_card_enhance_point-1",
-      "name": "Support Upgrade Pt Gain Boost",
-      "description": "Item that increases Support Upgrade Pt gain by 200% when used at Produce start",
-      "acquisitionRouteDescription": "AP Exchange Shop, etc."
+      "name": "Boost Perolehan Support Upgrade Pt",
+      "description": "Item yang nambah perolehan Support Upgrade Pt 200% kalo dipakai di awal Produce",
+      "acquisitionRouteDescription": "Toko Tuker AP, dll."
     },
     {
       "id": "item-pvp_rate_coin-1",
-      "name": "Contest Medal",
-      "description": "Medals used in Exchange Shops",
-      "acquisitionRouteDescription": "Contest"
+      "name": "Medali Contest",
+      "description": "Medali yang dipakai di Exchange Shop",
+      "acquisitionRouteDescription": "Kontes"
     },
     {
       "id": "item-research-event-001",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-002",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-003",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-004",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-005",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-006",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-007",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-008",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-009",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-research-event-010",
-      "name": "Asari-Sensei's Sticker",
-      "description": "Item used to re-roll memory abilities in Asari-Sensei's Produce Seminar event",
-      "acquisitionRouteDescription": "Produce, etc."
+      "name": "Stiker Asari-Sensei",
+      "description": "Item buat re-roll kemampuan Memory di event Produce Seminar Asari-Sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     },
     {
       "id": "item-selectgashaticket-gasha-01055-ticket-001",
-      "name": "Guaranteed SSR Produce Idol Gacha Ticket",
-      "description": "Ticket for a Gacha that Guarantees 1 SSR Produce Idol",
+      "name": "Tiket Gacha Guaranteed SSR Produce Idol",
+      "description": "Tiket buat Gacha yang Garansi 1 SSR Produce Idol",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-selectgashaticket-gasha-01055-ticket-002",
-      "name": "SSR Produce Idol 10× Rate: 5-Pull Gacha Ticket",
-      "description": "Ticket for a 5-Pull Gacha with a 10× SSR Produce Idol Rate",
+      "name": "Tiket Gacha 5x Rate SSR Produce Idol 10×",
+      "description": "Tiket buat Gacha 5x dengan Rate SSR Produce Idol 10×",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-selectgashaticket-gasha-01070-ticket-001",
-      "name": "Guaranteed 2 SSR Produce Idols! 2-Pull Gacha Ticket",
-      "description": "Ticket for the 2-Pull Gacha that Guarantees 2 SSR Produce Idols",
+      "name": "Tiket Gacha Guaranteed 2 SSR Produce Idols! 2-Pull",
+      "description": "Tiket buat Gacha 2x yang Garansi 2 SSR Produce Idol",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-selectgashaticket-gasha-01070-ticket-002",
-      "name": "10× SSR Produce Idol Appearance Rate! 10-Pull Gacha Ticket",
-      "description": "Ticket for the 10-Pull Gacha with a 10× SSR Produce Idol Appearance Rate",
+      "name": "Tiket Gacha 10× SSR Produce Idol Appearance Rate! 10-Pull",
+      "description": "Tiket buat Gacha 10x dengan Rate Kemunculan SSR Produce Idol 10×",
       "acquisitionRouteDescription": ""
     },
     {
       "id": "item-selection-ticket-001",
-      "name": "Half-Anniversary Selection Ticket",
-      "description": "Ticket exchangeable for Produce Idols and Support Cards at the ticket shop",
-      "acquisitionRouteDescription": "Shop, etc."
+      "name": "Tiket Seleksi Half-Anniversary",
+      "description": "Tiket yang bisa ditukar Produce Idol dan Support Card di shop tiket",
+      "acquisitionRouteDescription": "Shop, dll."
     },
     {
       "id": "item-selection-ticket-002",
-      "name": "1st Anniversary Selection Tickets",
-      "description": "Ticket exchangeable for Produce Idols and Support Cards at the ticket shop",
-      "acquisitionRouteDescription": "Shop, etc."
+      "name": "Tiket Seleksi 1st Anniversary",
+      "description": "Tiket yang bisa ditukar Produce Idol dan Support Card di shop tiket",
+      "acquisitionRouteDescription": "Shop, dll."
     },
     {
       "id": "item-selection-ticket-003",
-      "name": "3 Million Downloads Commemorative Selection Ticket",
-      "description": "Ticket exchangeable for Produce Idols and Support Cards at the ticket shop",
-      "acquisitionRouteDescription": "Shop, etc."
+      "name": "Tiket Seleksi 3 Million Downloads Commemorative",
+      "description": "Tiket yang bisa ditukar Produce Idol dan Support Card di shop tiket",
+      "acquisitionRouteDescription": "Shop, dll."
     },
     {
       "id": "item-selection-ticket-004",
-      "name": "1.5th Anniversary Selection Ticket",
-      "description": "Ticket exchangeable for Produce Idols and Support Cards at the ticket shop",
-      "acquisitionRouteDescription": "Shop, etc."
+      "name": "Tiket Seleksi 1.5th Anniversary",
+      "description": "Tiket yang bisa ditukar Produce Idol dan Support Card di shop tiket",
+      "acquisitionRouteDescription": "Shop, dll."
     },
     {
       "id": "item-selection-ticket-005",
-      "name": "Support Card Selection Ticket",
-      "description": "A ticket that can be exchanged for Support Cards at the Ticket Exchange",
-      "acquisitionRouteDescription": "Pre-H.I.F Campaign Event Coin Gacha"
+      "name": "Tiket Seleksi Support Card",
+      "description": "Tiket yang bisa ditukar Support Card di Tukar Tiket",
+      "acquisitionRouteDescription": "Gacha Koin Event Kampanye Pra-H.I.F"
     },
     {
       "id": "item-selection-ticket-006",
-      "name": "2nd Anniversary Selection Ticket",
-      "description": "Ticket exchangeable for Produce Idols and Support Cards at the ticket shop",
-      "acquisitionRouteDescription": "Shop, etc."
+      "name": "Tiket Seleksi 2nd Anniversary",
+      "description": "Tiket yang bisa ditukar Produce Idol dan Support Card di shop tiket",
+      "acquisitionRouteDescription": "Shop, dll."
     },
     {
       "id": "item-selection-ticket-007",
-      "name": "Summer Vacation Support Selection Ticket",
-      "description": "A ticket that can be exchanged for Support Cards at the Ticket Exchange",
-      "acquisitionRouteDescription": "Summer Vacation Coin Gacha"
+      "name": "Tiket Seleksi Support Libur Musim Panas",
+      "description": "Tiket yang bisa ditukar Support Card di Tukar Tiket",
+      "acquisitionRouteDescription": "Gacha Koin Libur Musim Panas"
     },
     {
       "id": "item-selection-ticket-008",
-      "name": "Produce Support Selection Ticket",
-      "description": "A ticket that can be exchanged for Support Cards at the Ticket Exchange",
-      "acquisitionRouteDescription": "15 Million H.I.F Challenges Celebration! Produce Support Coin Gacha"
+      "name": "Tiket Seleksi Support Produce",
+      "description": "Tiket yang bisa ditukar Support Card di Tukar Tiket",
+      "acquisitionRouteDescription": "Gacha Koin Support Produce Spesial 15 Juta Tantangan H.I.F!"
     },
     {
       "id": "item-selection-ticket-009",
-      "name": "2.5th Anniversary Selection Ticket",
-      "description": "Ticket exchangeable for Produce Idols and Support Cards at the ticket shop",
-      "acquisitionRouteDescription": "Shop, etc."
+      "name": "Tiket Seleksi 2.5th Anniversary",
+      "description": "Tiket yang bisa ditukar Produce Idol dan Support Card di shop tiket",
+      "acquisitionRouteDescription": "Shop, dll."
     },
     {
       "id": "item-staminaregen-1",
-      "name": "AP Drink",
-      "description": "Drink that restores 20 AP",
-      "acquisitionRouteDescription": "Missions, Producer Level-Up Rewards, etc."
+      "name": "Minuman AP",
+      "description": "Minuman yang memulihkan 20 AP",
+      "acquisitionRouteDescription": "Mission, Reward Level-Up Producer, dll."
     },
     {
       "id": "item-support_card_enhance_point",
-      "name": "Support Upgrade Pt",
-      "description": "Points used to Upgrade Support Cards",
-      "acquisitionRouteDescription": "Produce, Jobs, Tasks, Achievements, etc."
+      "name": "Pt Penguatan Support",
+      "description": "Poin buat Upgrade Support Card",
+      "acquisitionRouteDescription": "Produce, Job, Task, Achievement, dll."
     },
     {
       "id": "item-support_card-exchange-1",
-      "name": "Support Badge",
-      "description": "Item used in Exchange Shops",
-      "acquisitionRouteDescription": "Support Conversion, etc."
+      "name": "Badge Support",
+      "description": "Item yang dipakai di Exchange Shop",
+      "acquisitionRouteDescription": "Konversi Support, dll."
     }
   ]
 }

@@ -117,18 +117,18 @@
     },
     {
       "characterId": "trda",
-      "name": "Dance Trainer",
-      "regexp": "Dance Trainer"
+      "name": "Trainer Dance",
+      "regexp": "Trainer Dance"
     },
     {
       "characterId": "trvi",
-      "name": "Visual Trainer",
-      "regexp": "Visual Trainer"
+      "name": "Trainer Visual",
+      "regexp": "Trainer Visual"
     },
     {
       "characterId": "trvo",
-      "name": "Vocal Trainer",
-      "regexp": "Vocal Trainer"
+      "name": "Trainer Vocal",
+      "regexp": "Trainer Vocal"
     },
     {
       "characterId": "ttmr",

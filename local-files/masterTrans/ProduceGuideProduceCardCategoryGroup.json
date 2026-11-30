@@ -7,67 +7,67 @@
   "data": [
     {
       "id": "CardPlayAggressive_group_20",
-      "description": "I recommend using \"Motivation\" skill cards"
+      "description": "Aku saranin pake Skill Card \"Motivation\""
     },
     {
       "id": "CardPlayAggressive_group_35",
-      "description": "I recommend using \"Motivation\" skill cards"
+      "description": "Aku saranin pake Skill Card \"Motivation\""
     },
     {
       "id": "CardPlayAggressive_Review_group_20",
-      "description": "It’s good to balance both \"Motivation\" together with \"Good Impression\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Motivation\" bareng \"Good Impression\""
     },
     {
       "id": "CardPlayAggressive_Review_group_35",
-      "description": "It’s good to balance both \"Motivation\" together with \"Good Impression\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Motivation\" bareng \"Good Impression\""
     },
     {
       "id": "Concentration_group_20",
-      "description": "It’s good to balance both \"Confident\" together with \"Preservation\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Pede\" bareng \"Preservation\""
     },
     {
       "id": "Concentration_group_35",
-      "description": "It’s good to balance both \"Confident\" together with \"Preservation\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Pede\" bareng \"Preservation\""
     },
     {
       "id": "FullPower_group_20",
-      "description": "It’s good to balance both \"Full Power Point\" together with \"Preservation\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Full Power Point\" bareng \"Preservation\""
     },
     {
       "id": "FullPower_group_35",
-      "description": "It’s good to balance both \"Full Power Point\" together with \"Preservation\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Full Power Point\" bareng \"Preservation\""
     },
     {
       "id": "LessonBuff_group_20",
-      "description": "It’s good to balance both \"Focus\" together with \"Good Shape\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Focus\" bareng \"Good Shape\""
     },
     {
       "id": "LessonBuff_group_35",
-      "description": "It’s good to balance both \"Focus\" together with \"Good Shape\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Focus\" bareng \"Good Shape\""
     },
     {
       "id": "ParameterBuff_group_20",
-      "description": "It’s good to balance both \"Good Shape\" together with \"Focus\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Good Shape\" bareng \"Focus\""
     },
     {
       "id": "ParameterBuff_group_35",
-      "description": "It’s good to balance both \"Good Shape\" together with \"Focus\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Good Shape\" bareng \"Focus\""
     },
     {
       "id": "Review_CardPlayAggressive_group_20",
-      "description": "It’s good to balance both \"Good Impression\" together with \"Motivation\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Good Impression\" bareng \"Motivation\""
     },
     {
       "id": "Review_CardPlayAggressive_group_35",
-      "description": "It’s good to balance both \"Good Impression\" together with \"Motivation\" skill cards"
+      "description": "Bagus buat seimbangin Skill Card \"Good Impression\" bareng \"Motivation\""
     },
     {
       "id": "Review_group_20",
-      "description": "I recommend using \"Good Impression\" skill cards"
+      "description": "Aku saranin pake Skill Card \"Good Impression\""
     },
     {
       "id": "Review_group_35",
-      "description": "I recommend using \"Good Impression\" skill cards"
+      "description": "Aku saranin pake Skill Card \"Good Impression\""
     }
   ]
 }

@@ -31,35 +31,35 @@
     },
     {
       "type": "ProduceEffectType_VocalGrowthRateAddition",
-      "name": "Vocal Param Bonus +"
+      "name": "Bonus Param Vocal +"
     },
     {
       "type": "ProduceEffectType_DanceGrowthRateAddition",
-      "name": "Dance Param Bonus +"
+      "name": "Bonus Param Dance +"
     },
     {
       "type": "ProduceEffectType_VisualGrowthRateAddition",
-      "name": "Visual Param Bonus +"
+      "name": "Bonus Param Visual +"
     },
     {
       "type": "ProduceEffectType_VocalGrowthRateDown",
-      "name": "Vocal Param Bonus -"
+      "name": "Bonus Param Vocal -"
     },
     {
       "type": "ProduceEffectType_DanceGrowthRateDown",
-      "name": "Dance Param Bonus -"
+      "name": "Bonus Param Dance -"
     },
     {
       "type": "ProduceEffectType_VisualGrowthRateDown",
-      "name": "Visual Param Bonus -"
+      "name": "Bonus Param Visual -"
     },
     {
       "type": "ProduceEffectType_StaminaRecoverFix",
-      "name": "Stamina Recovery "
+      "name": "Pemulihan Stamina "
     },
     {
       "type": "ProduceEffectType_StaminaRecoverMultiple",
-      "name": "Stamina Percentage Recovery "
+      "name": "Persentase Stamina Pulih "
     },
     {
       "type": "ProduceEffectType_StaminaReduceFix",
@@ -67,31 +67,31 @@
     },
     {
       "type": "ProduceEffectType_StaminaReduceMultiple",
-      "name": "Stamina Percentage Decrease "
+      "name": "Persentase Stamina Berkurang "
     },
     {
       "type": "ProduceEffectType_StaminaSpecify",
-      "name": "Stamina Change "
+      "name": "Perubahan Stamina "
     },
     {
       "type": "ProduceEffectType_StaminaRecoverValueUp",
-      "name": "Stamina Recovery Amount +"
+      "name": "Besaran Pemulihan Stamina +"
     },
     {
       "type": "ProduceEffectType_StaminaRecoverValueDown",
-      "name": "Stamina Recovery Amount -"
+      "name": "Besaran Pemulihan Stamina -"
     },
     {
       "type": "ProduceEffectType_StaminaReduceValueUp",
-      "name": "Stamina Decrease Amount +"
+      "name": "Besaran Pengurangan Stamina +"
     },
     {
       "type": "ProduceEffectType_StaminaReduceValueDown",
-      "name": "Stamina Decrease Amount -"
+      "name": "Besaran Pengurangan Stamina -"
     },
     {
       "type": "ProduceEffectType_StaminaRecoverDisable",
-      "name": "Stamina Recovery Inactive "
+      "name": "Pemulihan Stamina Nonaktif "
     },
     {
       "type": "ProduceEffectType_MaxStaminaAddition",
@@ -103,35 +103,35 @@
     },
     {
       "type": "ProduceEffectType_MaxStaminaReduceMultiple",
-      "name": "Max Stamina Percentage -"
+      "name": "Persentase Max Stamina -"
     },
     {
       "type": "ProduceEffectType_ProducePointReduceFix",
-      "name": "P-Points -"
+      "name": "P-Point -"
     },
     {
       "type": "ProduceEffectType_ProducePointReduceMultiple",
-      "name": "P-Points Percentage -"
+      "name": "Persentase P-Point -"
     },
     {
       "type": "ProduceEffectType_ProducePointSpecify",
-      "name": "P-Points Change "
+      "name": "Perubahan P-Point "
     },
     {
       "type": "ProduceEffectType_ProducePointAdditionValueUp",
-      "name": "P-Points Gain Amount +"
+      "name": "Besaran Perolehan P-Point +"
     },
     {
       "type": "ProduceEffectType_ProducePointAdditionValueDown",
-      "name": "P-Points Gain Amount -"
+      "name": "Besaran Perolehan P-Point -"
     },
     {
       "type": "ProduceEffectType_ProducePointReduceValueUp",
-      "name": "P-Points Decrease Amount +"
+      "name": "Besaran Pengurangan P-Point +"
     },
     {
       "type": "ProduceEffectType_ProducePointReduceValueDown",
-      "name": "P-Points Decrease Amount -"
+      "name": "Besaran Pengurangan P-Point -"
     },
     {
       "type": "ProduceEffectType_ProduceCardUpgrade",
@@ -139,55 +139,55 @@
     },
     {
       "type": "ProduceEffectType_ProduceCardDuplicate",
-      "name": "Copy "
+      "name": "Salin "
     },
     {
       "type": "ProduceEffectType_ProduceCardDuplicateUpgrade",
-      "name": "Copy and Upgrade "
+      "name": "Copy dan Upgrade "
     },
     {
       "type": "ProduceEffectType_ProduceCardChange",
-      "name": "Change "
+      "name": "Ganti "
     },
     {
       "type": "ProduceEffectType_ProduceCardChangeUpgrade",
-      "name": "Change and Upgrade "
+      "name": "Ganti dan Upgrade "
     },
     {
       "type": "ProduceEffectType_ProduceCardDelete",
-      "name": "Delete "
+      "name": "Hapus "
     },
     {
       "type": "ProduceEffectType_ProducePointAddition",
-      "name": "P-Points Gain"
+      "name": "Perolehan P-Point"
     },
     {
       "type": "ProduceEffectType_ProducePointGetDisable",
-      "name": "P-Points Gain Inactive "
+      "name": "Perolehan P-Point Nonaktif "
     },
     {
       "type": "ProduceEffectType_ProduceItemGetDisable",
-      "name": "P-Item Gain Inactive "
+      "name": "Perolehan P-Item Nonaktif "
     },
     {
       "type": "ProduceEffectType_ProduceDrinkGetDisable",
-      "name": "P-Drink Gain Inactive "
+      "name": "Perolehan P-Drink Nonaktif "
     },
     {
       "type": "ProduceEffectType_ProduceReward",
-      "name": "Reward Gain "
+      "name": "Perolehan Hadiah "
     },
     {
       "type": "ProduceEffectType_ProduceRewardSet",
-      "name": "Reward Gain "
+      "name": "Perolehan Hadiah "
     },
     {
       "type": "ProduceEffectType_AuditionParameterBonusMultiple",
-      "name": "Score Bonus Increase "
+      "name": "Kenaikan Bonus Score "
     },
     {
       "type": "ProduceEffectType_LessonSpChangeRatePermilAddition",
-      "name": "SP Lesson Occurrence Rate +"
+      "name": "Rate Kemunculan SP Lesson +"
     },
     {
       "type": "ProduceEffectType_LessonVocalSpChangeRatePermilAddition",
@@ -195,7 +195,7 @@
     },
     {
       "type": "ProduceEffectType_LessonDanceSpChangeRatePermilAddition",
-      "name": "Dance SP Lesson Occurrence Rate +"
+      "name": "Rate Kemunculan SP Lesson Dance +"
     },
     {
       "type": "ProduceEffectType_LessonVisualSpChangeRatePermilAddition",
@@ -203,175 +203,175 @@
     },
     {
       "type": "ProduceEffectType_LessonSpChangeRatePermilDown",
-      "name": "SP Lesson Occurrence Rate -"
+      "name": "Rate Kemunculan SP Lesson -"
     },
     {
       "type": "ProduceEffectType_ExamStatusEnchant",
-      "name": "Lesson Effect Occurrence "
+      "name": "Kemunculan Efek Lesson "
     },
     {
       "type": "ProduceEffectType_LessonPresentProduceCardRewardCountUp",
-      "name": "Lesson Reward Skill Card Options +"
+      "name": "Opsi Skill Card Hadiah Lesson +"
     },
     {
       "type": "ProduceEffectType_LessonPresentProduceCardRewardCountDown",
-      "name": "Lesson Reward Skill Card Options -"
+      "name": "Opsi Skill Card Hadiah Lesson -"
     },
     {
       "type": "ProduceEffectType_ShopPriceDiscountMultiple",
-      "name": "Consultation All Items Discount "
+      "name": "Diskon Semua Item Konsultasi "
     },
     {
       "type": "ProduceEffectType_ShopProduceCardPriceDiscountMultiple",
-      "name": "Consultation Skill Card Discount "
+      "name": "Diskon Skill Card Konsultasi "
     },
     {
       "type": "ProduceEffectType_ShopProduceDrinkPriceDiscountMultiple",
-      "name": "Consultation P-Drink Discount "
+      "name": "Diskon P-Drink Konsultasi "
     },
     {
       "type": "ProduceEffectType_ShopProduceCardUpgradePriceDiscountMultiple",
-      "name": "Consultation Skill Card Upgrade Discount "
+      "name": "Diskon Upgrade Skill Card Konsultasi "
     },
     {
       "type": "ProduceEffectType_ShopProduceCardUpgradePriceSpecify",
-      "name": "Consultation Skill Card Upgrade Change "
+      "name": "Ganti Upgrade Skill Card Konsultasi "
     },
     {
       "type": "ProduceEffectType_ShopProduceCardDeletePriceDiscountMultiple",
-      "name": "Consultation Skill Card Deletion Discount "
+      "name": "Diskon Hapus Skill Card Konsultasi "
     },
     {
       "type": "ProduceEffectType_ShopProduceCardDeletePriceSpecify",
-      "name": "Consultation Skill Card Upgrade Change "
+      "name": "Ganti Upgrade Skill Card Konsultasi "
     },
     {
       "type": "ProduceEffectType_ProduceResultRewardMoneyUp",
-      "name": "Produce Completion Money Gain +"
+      "name": "Money Didapet Pas Produce Kelar +"
     },
     {
       "type": "ProduceEffectType_ProduceResultRewardSupportCardEnhancePointUp",
-      "name": "Produce Completion Support Pt +"
+      "name": "Pt Support Pas Produce Kelar +"
     },
     {
       "type": "ProduceEffectType_SupportCardEventStaminaRecoverUp",
-      "name": "Support Event Stamina Recovery +"
+      "name": "Pemulihan Stamina Event Support +"
     },
     {
       "type": "ProduceEffectType_SupportCardEventProducePointAdditionValueUp",
-      "name": "Support Event P-Points Gain +"
+      "name": "Perolehan P-Point Event Support +"
     },
     {
       "type": "ProduceEffectType_SupportCardEventParameterAdditionValueUp",
-      "name": "Support Event Param Increase +"
+      "name": "Kenaikan Param Event Support +"
     },
     {
       "type": "ProduceEffectType_SupportCardEventProbabilityUp",
-      "name": "Support Event Occurrence Rate +"
+      "name": "Rate Kemunculan Event Support +"
     },
     {
       "type": "ProduceEffectType_LessonPresentProducePointUp",
-      "name": "Lesson Reward P-Points Gain +"
+      "name": "Perolehan P-Point Hadiah Lesson +"
     },
     {
       "type": "ProduceEffectType_SupportCardProduceCardUpgradeProbabilityUp",
-      "name": "Lesson Support Occurrence Rate +"
+      "name": "Rate Kemunculan Lesson Support +"
     },
     {
       "type": "ProduceEffectType_ProduceCardSelectRerollCountUp",
-      "name": "Re-roll Count +"
+      "name": "Jumlah Re-roll +"
     },
     {
       "type": "ProduceEffectType_ProducePointAdditionDisableTrigger",
-      "name": "Initial P-Points +"
+      "name": "P-Point Awal +"
     },
     {
       "type": "ProduceEffectType_ParameterLimitUp",
-      "name": "Param Limit Increase "
+      "name": "Batas Param Naik "
     },
     {
       "type": "ProduceEffectType_ExamTurnUp",
-      "name": "Turn Count +"
+      "name": "Jumlah Turn +"
     },
     {
       "type": "ProduceEffectType_ExamTurnDown",
-      "name": "Turn Count -"
+      "name": "Jumlah Turn -"
     },
     {
       "type": "ProduceEffectType_AuditionNpcEnhance",
-      "name": "Rival's score "
+      "name": "Score Rival "
     },
     {
       "type": "ProduceEffectType_ShopPriceUpMultiple",
-      "name": "Consultation All Items +"
+      "name": "Semua Item Konsultasi +"
     },
     {
       "type": "ProduceEffectType_ShopProduceCardPriceUpMultiple",
-      "name": "Consultation Skill Card +"
+      "name": "Skill Card Konsultasi +"
     },
     {
       "type": "ProduceEffectType_ShopProduceDrinkPriceUpMultiple",
-      "name": "Consultation P-Drink +"
+      "name": "P-Drink Konsultasi +"
     },
     {
       "type": "ProduceEffectType_ShopProduceCardUpgradePriceUpMultiple",
-      "name": "Consultation Skill Card Upgrade +"
+      "name": "Upgrade Skill Card Konsultasi +"
     },
     {
       "type": "ProduceEffectType_ShopProduceCardDeletePriceUpMultiple",
-      "name": "Consultation Skill Card Deletion +"
+      "name": "Hapus Skill Card Konsultasi +"
     },
     {
       "type": "ProduceEffectType_EventSchoolStaminaUp",
-      "name": "Class Stamina usage +"
+      "name": "Konsumsi Stamina Kelas +"
     },
     {
       "type": "ProduceEffectType_EventSchoolStaminaDown",
-      "name": "Class Stamina usage -"
+      "name": "Konsumsi Stamina Kelas -"
     },
     {
       "type": "ProduceEffectType_EventActivityProducePointUp",
-      "name": "Outing P-Points usage +"
+      "name": "Konsumsi P-Point Outing +"
     },
     {
       "type": "ProduceEffectType_EventActivityProducePointDown",
-      "name": "Outing P-Points usage -"
+      "name": "Konsumsi P-Point Outing -"
     },
     {
       "type": "ProduceEffectType_BeforeAuditionRefreshStaminaUp",
-      "name": "Pre-exam Stamina Recovery +"
+      "name": "Pemulihan Stamina Sebelum Ujian +"
     },
     {
       "type": "ProduceEffectType_BeforeAuditionRefreshStaminaDown",
-      "name": "Pre-exam Stamina Recovery -"
+      "name": "Pemulihan Stamina Sebelum Ujian -"
     },
     {
       "type": "ProduceEffectType_ProduceCardExcludeCountUp",
-      "name": "Skill Card Removal "
+      "name": "Buang Skill Card "
     },
     {
       "type": "ProduceEffectType_AuditionNpcWeaken",
-      "name": "Rival's score "
+      "name": "Score Rival "
     },
     {
       "type": "ProduceEffectType_StarPermilUp",
-      "name": "Star Quality Gain Increase "
+      "name": "Kenaikan Perolehan Kualitas Bintang "
     },
     {
       "type": "ProduceEffectType_StarAddition",
-      "name": "Gain Star Quality "
+      "name": "Bisa Kualitas Bintang "
     },
     {
       "type": "ProduceEffectType_ProduceCardChangeSelect",
-      "name": "Select Change "
+      "name": "Perubahan Pilihan "
     },
     {
       "type": "ProduceEffectType_ProduceDrinkPossessLimitUp",
-      "name": "P Drink Carry Limit Increase "
+      "name": "Batas Bawa P-Drink Naik "
     },
     {
       "type": "ProduceEffectType_ShopProduceCardPriceDiscountMultiplePermanent",
-      "name": "Consultation Skill Card Discount "
+      "name": "Diskon Skill Card Konsultasi "
     }
   ]
 }

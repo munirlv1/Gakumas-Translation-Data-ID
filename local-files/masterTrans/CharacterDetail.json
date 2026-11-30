@@ -77,19 +77,19 @@
       "characterId": "amao",
       "type": "CharacterDetailType_SpecialSkill",
       "order": 12,
-      "content": "Martial arts, dexterity"
+      "content": "Bela diri, kelincahan tangan"
     },
     {
       "characterId": "amao",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Caring for others, watching plays"
+      "content": "Ngemongin orang, nonton teater"
     },
     {
       "characterId": "amao",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A small 3rd-year aiming to be a cool idol. Admired as a\nsmall prince by juniors.She’s struggled with the gap\nbetween her ideal image and her physical growth\nsince she aspired to be a musical star in childhood."
+      "content": "Anak kelas 3 berbadan kecil yang pengen jadi idol keren. Dikagumin\njuniorku sebagai pangeran kecil. Dia selalu gak nyaman sama jarak\nantara citra idealnya dan pertumbuhan fisiknya\nsejak kecil bercita-cita jadi bintang musikal."
     },
     {
       "characterId": "atbm",
@@ -167,7 +167,7 @@
       "characterId": "atbm",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Secretarial skills, mathematics, calligraphy"
+      "content": "Skill sekretaris, matematika, kaligrafi"
     },
     {
       "characterId": "fktn",
@@ -239,7 +239,7 @@
       "characterId": "fktn",
       "type": "CharacterDetailType_SpecialSkill",
       "order": 12,
-      "content": "Dancing, getting along with others"
+      "content": "Nari, akrab sama orang lain"
     },
     {
       "characterId": "fktn",
@@ -251,7 +251,7 @@
       "characterId": "fktn",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A mood maker aiming to be a profitable idol.\nA talented dancer with low self-evaluation\nbut seems off-balance. Works many part-time\njobs, always tired."
+      "content": "Pembuat suasana yang ngejar jadi idol yang cuan.\nDancer berbakat tapi ngerasa rendah diri\ndan kayak gak seimbang. Kerja banyak part-time,\nselalu keliatan capek."
     },
     {
       "characterId": "hkne",
@@ -329,7 +329,7 @@
       "characterId": "hkne",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Serving My Lady, running the China Fan Club"
+      "content": "Ngelayanin My Lady, ngurus Fan Club China"
     },
     {
       "characterId": "hmsz",
@@ -401,19 +401,19 @@
       "characterId": "hmsz",
       "type": "CharacterDetailType_SpecialSkill",
       "order": 12,
-      "content": "Cooking, Floristry, Perfect Int. Clock"
+      "content": "Masak, Merangkai bunga, Jam Int. Sempurna"
     },
     {
       "characterId": "hmsz",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Napping, Taking Walks"
+      "content": "Tidur siang, Jalan-jalan"
     },
     {
       "characterId": "hmsz",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A former member of the number one middle school unit, \"SyngUp!\".\nShe was overshadowed by Temari Tsukimura and received somewhat\nlow praise, but her talent is the real deal. She gives the impression of\nbeing a complete idol with few flaws. There's plenty of room for further growth."
+      "content": "Mantan anggota unit SMP nomor satu, \"SyngUp!\".\nDulu dia ketutup sama Temari Tsukimura dan dapet\npujian yang agak kurang, tapi bakatnya beneran asli. Kesan yang dia kasih\nidol yang udah lengkap dan minim cela. Masih banyak ruang buat berkembang."
     },
     {
       "characterId": "hrnm",
@@ -491,13 +491,13 @@
       "characterId": "hrnm",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Café hopping, collecting cosmetics"
+      "content": "Keliling kafe, ngoleksi kosmetik"
     },
     {
       "characterId": "hrnm",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A mature 3rd-year. The older sister in the dorm,\ntaking care of others. Has been in a unit before\nbut didn’t do well."
+      "content": "Anak kelas 3 yang dewasa. Kakak perempuan di asrama,\nyang ngurusin yang lain. Dulu udah pernah masuk unit\ntapi hasilnya kurang bagus."
     },
     {
       "characterId": "hski",
@@ -557,7 +557,7 @@
       "characterId": "hski",
       "type": "CharacterDetailType_DominantHand",
       "order": 10,
-      "content": "Left"
+      "content": "Sisa"
     },
     {
       "characterId": "hski",
@@ -575,13 +575,13 @@
       "characterId": "hski",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "All kinds of competitions"
+      "content": "Segala Macam Kompetisi"
     },
     {
       "characterId": "hski",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "Top student of the entrance exam, an athlete\nwith excellent physical abilities, and quick\nto learn. While her growth is impressive,\nit’s hard to see major changes now."
+      "content": "Nilai tertinggi di ujian masuk, atlet\ndengan fisik luar biasa, dan cepat\nmenyerap pelajaran. Pertumbuhannya mengesankan,\ntapi sekarang susah lihat perubahan besar."
     },
     {
       "characterId": "hume",
@@ -659,13 +659,13 @@
       "characterId": "hume",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Competing with her sister"
+      "content": "Bersaing dengan saudarinya"
     },
     {
       "characterId": "hume",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A new student admitted as a backup.\nFull of energy, a former athlete with excellent physical ability."
+      "content": "Murid baru yang masuk sebagai cadangan.\nPenuh energi, mantan atlet dengan kemampuan fisik luar biasa."
     },
     {
       "characterId": "jsna",
@@ -743,13 +743,13 @@
       "characterId": "jsna",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Training, finding talented idols"
+      "content": "Latihan, nyari idol berbakat"
     },
     {
       "characterId": "jsna",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "Student Council President of Hatsuboshi Academy and last year's \"Prima Stella\".\nAdmired by many students as the \"Top Idol of the Academy\"."
+      "content": "Ketua OSIS Akademi Hatsuboshi sekaligus \"Prima Stella\" tahun lalu.\nDikagumin banyak murid sebagai \"Idol Teratas Akademi\"."
     },
     {
       "characterId": "kcna",
@@ -821,7 +821,7 @@
       "characterId": "kcna",
       "type": "CharacterDetailType_SpecialSkill",
       "order": 12,
-      "content": "Cheerful greetings, liked by animals"
+      "content": "Sapaan ceria, disukai hewan"
     },
     {
       "characterId": "kcna",
@@ -833,7 +833,7 @@
       "characterId": "kcna",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A pampered, cheerful girl aiming to be\na \"proper idol\" at Hatsuboshi Academy."
+      "content": "Cewek ceria yang dimanja, ngejar jadi\n\"idol beneran\" di Akademi Hatsuboshi."
     },
     {
       "characterId": "kllj",
@@ -911,13 +911,13 @@
       "characterId": "kllj",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Baking, Japanese anime"
+      "content": "Bikin kue, anime Jepang"
     },
     {
       "characterId": "kllj",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "An international freshman. Lacks experience in\nsinging or dancing, often shrinking with little\nconfidence. Doesn't seem suited for idols..."
+      "content": "Mahasiswa baru dari luar negeri. Minim pengalaman\nnyanyi dan nari, sering kelihatan ciut dan kurang\npercaya diri. Kayaknya gak cocok jadi idol..."
     },
     {
       "characterId": "shro",
@@ -977,7 +977,7 @@
       "characterId": "shro",
       "type": "CharacterDetailType_DominantHand",
       "order": 10,
-      "content": "Left"
+      "content": "Sisa"
     },
     {
       "characterId": "shro",
@@ -995,13 +995,13 @@
       "characterId": "shro",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Challenging weak subjects, growing houseplants"
+      "content": "Nantang pelajaran yang lemah, nanem tanaman hias"
     },
     {
       "characterId": "shro",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "A genius who graduated university at 14.\nGave up a promising future to pursue idol dreams.\nPerfect in academics but failed practicals.\nThe principal rated her highly."
+      "content": "Jenius yang lulus kuliah di umur 14.\nRela ninggalin masa depan cerah demi jadi idol.\nSempurna di akademik tapi gagal di praktik.\nKepala sekolah ngehargain dia banget."
     },
     {
       "characterId": "ssmk",
@@ -1061,7 +1061,7 @@
       "characterId": "ssmk",
       "type": "CharacterDetailType_DominantHand",
       "order": 10,
-      "content": "Left"
+      "content": "Sisa"
     },
     {
       "characterId": "ssmk",
@@ -1085,7 +1085,7 @@
       "characterId": "ssmk",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "Bright, energetic girl who can make friends with\nanyone. Once a world-class ballet dancer, but\nlacks motivation in class and lessons."
+      "content": "Cewek cerah dan energik yang bisa berteman\nsama siapa aja. Dulu ballerina kelas dunia, tapi\nkurang motivasi di kelas dan lesson."
     },
     {
       "characterId": "ttmr",
@@ -1163,13 +1163,13 @@
       "characterId": "ttmr",
       "type": "CharacterDetailType_Hobby",
       "order": 13,
-      "content": "Eating delicious food (currently refraining)"
+      "content": "Makan makanan enak (sekarang lagi nahan)"
     },
     {
       "characterId": "ttmr",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "Former member of the top middle school unit \"SyngUp!\".\nA first-year with professional singing skills but known\nfor bad behavior and causing trouble."
+      "content": "Mantan anggota unit SMP top \"SyngUp!\".\nAnak kelas 1 dengan skill nyanyi level pro tapi terkenal\nsuka berbuat onar dan bikin masalah."
     }
   ]
 }

@@ -7,271 +7,271 @@
   "data": [
     {
       "id": "CardPlayAggressive_group_20_CardPlayAggressive",
-      "label": "Motivation Boost Skill Cards"
+      "label": "Skill Card Motivation Boost"
     },
     {
       "id": "CardPlayAggressive_group_20_CardPlayAggressive_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "CardPlayAggressive_group_20_exam_block",
-      "label": "Energy Boost Skill Cards"
+      "label": "Skill Card Energy Boost"
     },
     {
       "id": "CardPlayAggressive_group_20_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "CardPlayAggressive_group_35_CardPlayAggressive",
-      "label": "Motivation Boost Skill Cards"
+      "label": "Skill Card Motivation Boost"
     },
     {
       "id": "CardPlayAggressive_group_35_CardPlayAggressive_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "CardPlayAggressive_group_35_exam_block",
-      "label": "Energy Boost Skill Cards"
+      "label": "Skill Card Energy Boost"
     },
     {
       "id": "CardPlayAggressive_group_35_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "CardPlayAggressive_Review_group_20_CardPlayAggressive",
-      "label": "Motivation Boost Skill Cards"
+      "label": "Skill Card Motivation Boost"
     },
     {
       "id": "CardPlayAggressive_Review_group_20_CardPlayAggressive_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "CardPlayAggressive_Review_group_20_exam_block",
-      "label": "Energy Boost Skill Cards"
+      "label": "Skill Card Energy Boost"
     },
     {
       "id": "CardPlayAggressive_Review_group_20_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "CardPlayAggressive_Review_group_20_Review",
-      "label": "Good Impression Skill Cards"
+      "label": "Skill Card Good Impression"
     },
     {
       "id": "CardPlayAggressive_Review_group_35_CardPlayAggressive",
-      "label": "Motivation Boost Skill Cards"
+      "label": "Skill Card Motivation Boost"
     },
     {
       "id": "CardPlayAggressive_Review_group_35_CardPlayAggressive_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "CardPlayAggressive_Review_group_35_exam_block",
-      "label": "Energy Boost Skill Cards"
+      "label": "Skill Card Energy Boost"
     },
     {
       "id": "CardPlayAggressive_Review_group_35_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "CardPlayAggressive_Review_group_35_Review",
-      "label": "Good Impression Skill Cards"
+      "label": "Skill Card Good Impression"
     },
     {
       "id": "Concentration_group_20_anomaly_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "Concentration_group_20_anomaly_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "Concentration_group_20_Concentration",
-      "label": "Confident Skill Cards"
+      "label": "Skill Card Percaya Diri"
     },
     {
       "id": "Concentration_group_20_Preservation\n",
-      "label": "Preservation Skill Cards"
+      "label": "Skill Card Hold"
     },
     {
       "id": "Concentration_group_35_anomaly_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "Concentration_group_35_anomaly_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "Concentration_group_35_Concentration",
-      "label": "Confident Skill Cards"
+      "label": "Skill Card Percaya Diri"
     },
     {
       "id": "Concentration_group_35_Preservation\n",
-      "label": "Preservation Skill Cards"
+      "label": "Skill Card Hold"
     },
     {
       "id": "FullPower_group_20_anomaly_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "FullPower_group_20_anomaly_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "FullPower_group_20_FullPower",
-      "label": "Full Power Point Skill Cards"
+      "label": "Skill Card Full Power Point"
     },
     {
       "id": "FullPower_group_20_Preservation",
-      "label": "Preservation Skill Cards"
+      "label": "Skill Card Hold"
     },
     {
       "id": "FullPower_group_35_anomaly_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "FullPower_group_35_anomaly_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "FullPower_group_35_FullPower",
-      "label": "Full Power Point Skill Cards"
+      "label": "Skill Card Full Power Point"
     },
     {
       "id": "FullPower_group_35_Preservation",
-      "label": "Preservation Skill Cards"
+      "label": "Skill Card Hold"
     },
     {
       "id": "LessonBuff_group_20_LessonBuff",
-      "label": "Focus Skill Cards"
+      "label": "Skill Card Focus"
     },
     {
       "id": "LessonBuff_group_20_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "LessonBuff_group_20_ParameterBuff",
-      "label": "Good Shape Skill Cards"
+      "label": "Skill Card Good Shape"
     },
     {
       "id": "LessonBuff_group_20_sense_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "LessonBuff_group_35_LessonBuff",
-      "label": "Focus Skill Cards"
+      "label": "Skill Card Focus"
     },
     {
       "id": "LessonBuff_group_35_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "LessonBuff_group_35_parameter_buff_multiple",
-      "label": "Excellent Shape Skill Cards"
+      "label": "Skill Card Excellent Shape"
     },
     {
       "id": "LessonBuff_group_35_ParameterBuff",
-      "label": "Good Shape Skill Cards"
+      "label": "Skill Card Good Shape"
     },
     {
       "id": "LessonBuff_group_35_sense_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "ParameterBuff_group_20_LessonBuff",
-      "label": "Focus Skill Cards"
+      "label": "Skill Card Focus"
     },
     {
       "id": "ParameterBuff_group_20_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "ParameterBuff_group_20_parameter_buff_multiple",
-      "label": "Excellent Shape Skill Cards"
+      "label": "Skill Card Excellent Shape"
     },
     {
       "id": "ParameterBuff_group_20_ParameterBuff",
-      "label": "Good Shape Skill Cards"
+      "label": "Skill Card Good Shape"
     },
     {
       "id": "ParameterBuff_group_20_sense_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "ParameterBuff_group_35_LessonBuff",
-      "label": "Focus Skill Cards"
+      "label": "Skill Card Focus"
     },
     {
       "id": "ParameterBuff_group_35_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "ParameterBuff_group_35_parameter_buff_multiple",
-      "label": "Excellent Shape Skill Cards"
+      "label": "Skill Card Excellent Shape"
     },
     {
       "id": "ParameterBuff_group_35_ParameterBuff",
-      "label": "Good Shape Skill Cards"
+      "label": "Skill Card Good Shape"
     },
     {
       "id": "ParameterBuff_group_35_sense_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "Review_CardPlayAggressive_group_20_CardPlayAggressive",
-      "label": "Motivation Boost Skill Cards"
+      "label": "Skill Card Motivation Boost"
     },
     {
       "id": "Review_CardPlayAggressive_group_20_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "Review_CardPlayAggressive_group_20_Review",
-      "label": "Good Impression Skill Cards"
+      "label": "Skill Card Good Impression"
     },
     {
       "id": "Review_CardPlayAggressive_group_20_Review_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "Review_CardPlayAggressive_group_35_CardPlayAggressive",
-      "label": "Motivation Boost Skill Cards"
+      "label": "Skill Card Motivation Boost"
     },
     {
       "id": "Review_CardPlayAggressive_group_35_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "Review_CardPlayAggressive_group_35_Review",
-      "label": "Good Impression Skill Cards"
+      "label": "Skill Card Good Impression"
     },
     {
       "id": "Review_CardPlayAggressive_group_35_Review_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "Review_group_20_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "Review_group_20_Review",
-      "label": "Good Impression Skill Cards"
+      "label": "Skill Card Good Impression"
     },
     {
       "id": "Review_group_20_Review_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     },
     {
       "id": "Review_group_35_logic_other",
-      "label": "Other Skill Cards"
+      "label": "Skill Card Lainnya"
     },
     {
       "id": "Review_group_35_Review",
-      "label": "Good Impression Skill Cards"
+      "label": "Skill Card Good Impression"
     },
     {
       "id": "Review_group_35_Review_score",
-      "label": "Score Boost Skill Cards"
+      "label": "Skill Card Penambah Score"
     }
   ]
 }

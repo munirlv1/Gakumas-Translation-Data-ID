@@ -7,11 +7,11 @@
   "data": [
     {
       "mediaMovieType": "MediaMovieType_Movie",
-      "name": "Movie"
+      "name": "Video"
     },
     {
       "mediaMovieType": "MediaMovieType_Birthday",
-      "name": "Birthday"
+      "name": "Ulang Tahun"
     },
     {
       "mediaMovieType": "MediaMovieType_Story",

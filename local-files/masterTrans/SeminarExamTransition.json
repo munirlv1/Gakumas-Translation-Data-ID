@@ -11,96 +11,96 @@
       "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
       "isLessonInt": 0,
       "seminarExamId": "seminar_gruop-03_01",
-      "description": "We were a little short of the target value. Good Shape has the effect of increasing the amount of parameter growth. Let's learn the tips to use it effectively in the exam training!",
-      "seminarExamGroupName": "Exam Training",
+      "description": "Nilainya agak kurang dari target. Good Shape punya efek naikin besaran pertumbuhan parameter. Ayo belajar tips biar bisa pake dengan efektif di latihan ujian!",
+      "seminarExamGroupName": "Latihan Ujian",
       "seminarExamName": "【Exam 1】Good Shape"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
       "isLessonInt": 1,
       "seminarExamId": "seminar_gruop-01_01",
-      "description": "We were a little short of the target value. Good Shape has the effect of increasing the amount of parameter growth. Let's learn the tips to use it effectively in the training!",
-      "seminarExamGroupName": "Basic Training",
+      "description": "Nilainya agak kurang dari target. Good Shape punya efek naikin besaran pertumbuhan parameter. Let's learn the tips to use it effectively in the training!",
+      "seminarExamGroupName": "Latihan Dasar",
       "seminarExamName": "【Basic 1】Good Shape"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamLessonBuff",
       "isLessonInt": 0,
       "seminarExamId": "seminar_gruop-03_02",
-      "description": "We were a little short of the target value. Focus has the effect of increasing the amount of parameter growth by the value. Let's learn the tips to use it effectively in the exam training!",
-      "seminarExamGroupName": "Exam Training",
+      "description": "Nilainya agak kurang dari target. Focus punya efek naikin pertumbuhan parameter sebesar nilainya. Ayo belajar tips biar bisa pake dengan efektif di latihan ujian!",
+      "seminarExamGroupName": "Latihan Ujian",
       "seminarExamName": "【Exam 2】Focus"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamLessonBuff",
       "isLessonInt": 1,
       "seminarExamId": "seminar_gruop-01_02",
-      "description": "We were a little short of the target value. Focus has the effect of increasing the amount of parameter growth by the value. Let's learn the tips to use it effectively in the training!",
-      "seminarExamGroupName": "Basic Training",
+      "description": "Nilainya agak kurang dari target. Focus punya efek naikin pertumbuhan parameter sebesar nilainya. Let's learn the tips to use it effectively in the training!",
+      "seminarExamGroupName": "Latihan Dasar",
       "seminarExamName": "【Basic 2】Focus"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamReview",
       "isLessonInt": 0,
       "seminarExamId": "seminar_gruop-03_03",
-      "description": "We were a little short of the target value. Good Impression has the effect of increasing parameters at the end of the turn. Let's learn the tips to use it effectively in the exam training!",
-      "seminarExamGroupName": "Exam Training",
+      "description": "Nilainya agak kurang dari target. Good Impression naikin parameter di akhir turn. Ayo belajar tips biar bisa pake dengan efektif di latihan ujian!",
+      "seminarExamGroupName": "Latihan Ujian",
       "seminarExamName": "【Exam 3】Good Impression"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamReview",
       "isLessonInt": 1,
       "seminarExamId": "seminar_gruop-01_03",
-      "description": "We were a little short of the target value. Good Impression has the effect of increasing parameters at the end of the turn. Let's learn the tips to use it effectively in the training!",
-      "seminarExamGroupName": "Basic Training",
+      "description": "Nilainya agak kurang dari target. Good Impression naikin parameter di akhir turn. Let's learn the tips to use it effectively in the training!",
+      "seminarExamGroupName": "Latihan Dasar",
       "seminarExamName": "【Basic 3】Good Impression"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamCardPlayAggressive",
       "isLessonInt": 0,
       "seminarExamId": "seminar_gruop-03_04",
-      "description": "We were a little short of the target value. Motivation has the effect of increasing the amount of energy growth by the value. Let's learn the tips to use it effectively in the exam training!",
-      "seminarExamGroupName": "Exam Training",
+      "description": "Nilainya agak kurang dari target. Motivation punya efek naikin pertumbuhan energi sebesar nilainya. Ayo belajar tips biar bisa pake dengan efektif di latihan ujian!",
+      "seminarExamGroupName": "Latihan Ujian",
       "seminarExamName": "【Exam 4】Motivation"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamCardPlayAggressive",
       "isLessonInt": 1,
       "seminarExamId": "seminar_gruop-01_04",
-      "description": "We were a little short of the target value. Motivation has the effect of increasing the amount of energy growth by the value. Let's learn the tips to use it effectively in the training!",
-      "seminarExamGroupName": "Basic Training",
+      "description": "Nilainya agak kurang dari target. Motivation punya efek naikin pertumbuhan energi sebesar nilainya. Let's learn the tips to use it effectively in the training!",
+      "seminarExamGroupName": "Latihan Dasar",
       "seminarExamName": "【Basic 4】Motivation"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamConcentration",
       "isLessonInt": 0,
       "seminarExamId": "seminar_gruop-03_05",
-      "description": "Didn't quite reach the target value. Being Confident increases parameter growth and stamina usage. Let's learn how to use it effectively in exam training!",
-      "seminarExamGroupName": "Exam Training",
-      "seminarExamName": "【Exam 6】Confident"
+      "description": "Belum nyampe target. Jadi Pede naikin pertumbuhan parameter tapi konsumsi Stamina juga naik. Ayo belajar cara pake yang efektif di latihan ujian!",
+      "seminarExamGroupName": "Latihan Ujian",
+      "seminarExamName": "【Exam 6】Pede"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamConcentration",
       "isLessonInt": 1,
       "seminarExamId": "seminar_gruop-01_07",
-      "description": "Didn't quite reach the target value. Being Confident increases parameter growth and stamina usage. Let's learn how to use it effectively in training!",
-      "seminarExamGroupName": "Basic Training",
-      "seminarExamName": "【Basic 8】Confident"
+      "description": "Belum nyampe target. Jadi Pede naikin pertumbuhan parameter tapi konsumsi Stamina juga naik. Ayo belajar cara pake yang efektif di latihan!",
+      "seminarExamGroupName": "Latihan Dasar",
+      "seminarExamName": "【Basic 8】Pede"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamFullPower",
       "isLessonInt": 0,
       "seminarExamId": "seminar_gruop-03_06",
-      "description": "Didn't quite reach the target value. Full Power increases parameter growth and allows one additional skill card use. Let's learn how to use it effectively in exam training!",
-      "seminarExamGroupName": "Exam Training",
+      "description": "Belum nyampe target. Full Power naikin pertumbuhan parameter dan ngasih satu pemakaian Skill Card tambahan. Ayo belajar cara pake yang efektif di latihan ujian!",
+      "seminarExamGroupName": "Latihan Ujian",
       "seminarExamName": "【Exam 5】Full Power"
     },
     {
       "examEffectType": "ProduceExamEffectType_ExamFullPower",
       "isLessonInt": 1,
       "seminarExamId": "seminar_gruop-01_08",
-      "description": "Didn't quite reach the target value. Full Power increases parameter growth and allows one additional skill card use. Let's learn how to use it effectively in training!",
-      "seminarExamGroupName": "Basic Training",
+      "description": "Belum nyampe target. Full Power naikin pertumbuhan parameter dan ngasih satu pemakaian Skill Card tambahan. Ayo belajar cara pake yang efektif di latihan!",
+      "seminarExamGroupName": "Latihan Dasar",
       "seminarExamName": "【Basic 7】Full Power"
     }
   ]

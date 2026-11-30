@@ -7,15 +7,15 @@
   "data": [
     {
       "id": "all-018-ttmr",
-      "name": "Hatsuboshi Gakuen HR #11: 360° Live!"
+      "name": "Hatsuboshi Gakuen HR #11: Live 360°!"
     },
     {
       "id": "all-live-01",
-      "name": "MOIW 2025 Commemoration"
+      "name": "Peringatan MOIW 2025"
     },
     {
       "id": "all-live-02",
-      "name": "Celebrating the 2nd Period H.I.F Selection Exam"
+      "name": "Merayakan Exam Seleksi H.I.F Periode 2"
     },
     {
       "id": "all-live-03",
@@ -43,11 +43,11 @@
     },
     {
       "id": "all-live-09",
-      "name": "Commemorating the Final Performance of the LIVE TOUR -Shirube-"
+      "name": "Peringatan Penampilan Terakhir LIVE TOUR -Shirube-"
     },
     {
       "id": "amao-001",
-      "name": "Master Achievement Mao"
+      "name": "Achievement Master Mao"
     },
     {
       "id": "amao-birthday-01",
@@ -55,79 +55,79 @@
     },
     {
       "id": "amao-birthday-02",
-      "name": "Mao Arimura Birthday 2025"
+      "name": "Ulang Tahun Mao Arimura 2025"
     },
     {
       "id": "atbm-001",
-      "name": "Master Achievement Tsubame"
+      "name": "Achievement Master Tsubame"
     },
     {
       "id": "atbm-birthday-01",
-      "name": "Tsubame Amaya's Birthday 2026"
+      "name": "Ulang Tahun Tsubame Amaya 2026"
     },
     {
       "id": "common-aprilfool2026-001",
-      "name": "Dream Stage on April 1st"
+      "name": "Dream Stage 1 April"
     },
     {
       "id": "common-frame-001",
-      "name": "Initial Frame 1"
+      "name": "Frame Awal 1"
     },
     {
       "id": "common-frame-002",
-      "name": "Initial Frame 2"
+      "name": "Frame Awal 2"
     },
     {
       "id": "common-frame-003",
-      "name": "Initial Frame 3"
+      "name": "Frame Awal 3"
     },
     {
       "id": "common-frame-004",
-      "name": "Initial Frame 4"
+      "name": "Frame Awal 4"
     },
     {
       "id": "common-frame-005",
-      "name": "Initial Frame 5"
+      "name": "Frame Awal 5"
     },
     {
       "id": "common-frame-006",
-      "name": "Initial Frame 6"
+      "name": "Frame Awal 6"
     },
     {
       "id": "common-frame-007",
-      "name": "Initial Frame 7"
+      "name": "Frame Awal 7"
     },
     {
       "id": "common-frame-008",
-      "name": "Initial Frame 8"
+      "name": "Frame Awal 8"
     },
     {
       "id": "common-frame-009",
-      "name": "Initial Frame 9"
+      "name": "Frame Awal 9"
     },
     {
       "id": "common-frame-010",
-      "name": "Initial Frame 10"
+      "name": "Frame Awal 10"
     },
     {
       "id": "common-frame-valentine-001",
-      "name": "[Do you like... my sweets?]②"
+      "name": "[Kamu suka... manisan buatanku?]②"
     },
     {
       "id": "common-frame-valentine-002",
-      "name": "[Do you like... my sweets?]①"
+      "name": "[Kamu suka... manisan buatanku?]①"
     },
     {
       "id": "event-story-001",
-      "name": "Idols of Class 1-1"
+      "name": "Idol Kelas 1-1"
     },
     {
       "id": "event-story-002",
-      "name": "Idols of Class 1-2"
+      "name": "Idol Kelas 1-2"
     },
     {
       "id": "event-story-005",
-      "name": "Idols of Student Council"
+      "name": "Idol OSIS"
     },
     {
       "id": "event-story-006",
@@ -135,71 +135,71 @@
     },
     {
       "id": "event-story-013",
-      "name": "Class of 3-1's Field Trip"
+      "name": "Studi Tur Kelas 3-1"
     },
     {
       "id": "event-story-014",
-      "name": "Hatsuboshi Sports Festival"
+      "name": "Pekan Olahraga Hatsuboshi"
     },
     {
       "id": "event-story-016",
-      "name": "BFFs? A Trio's Daily Antics"
+      "name": "Sahabat? Keseharian Trio"
     },
     {
       "id": "event-story-017",
-      "name": "Class of 3-1's daily life"
+      "name": "Keseharian kelas 3-1"
     },
     {
       "id": "event-story-020",
-      "name": "Lilja & Sumika's Daily Life"
+      "name": "Keseharian Lilja & Sumika"
     },
     {
       "id": "event-story-021",
-      "name": "Sena & Tsubame's Daily Life"
+      "name": "Keseharian Sena & Tsubame"
     },
     {
       "id": "event-story-022",
-      "name": "Kotone & Mao's Daily Life"
+      "name": "Keseharian Kotone & Mao"
     },
     {
       "id": "event-story-023",
-      "name": "Temari & Hiro's Daily Life"
+      "name": "Keseharian Temari & Hiro"
     },
     {
       "id": "event-story-024",
-      "name": "1st Year Student Council Members's Daily Life"
+      "name": "Keseharian Anggota OSIS Tahun Pertama"
     },
     {
       "id": "event-story-025",
-      "name": "Our Last Culture Festival"
+      "name": "Festival Budaya Terakhir Kami"
     },
     {
       "id": "first-live-01",
-      "name": "First Voice Performance"
+      "name": "Penampilan Suara Pertama"
     },
     {
       "id": "first-live-02",
-      "name": "First Spirit Performance"
+      "name": "Penampilan First Spirit"
     },
     {
       "id": "first-live-03",
-      "name": "First Love Performance"
+      "name": "Penampilan First Love"
     },
     {
       "id": "first-live-05",
-      "name": "The 1st Period Spotlight Star"
+      "name": "Spotlight Star Periode 1"
     },
     {
       "id": "first-live-06",
-      "name": "The 1st Period Harmony Star"
+      "name": "Harmony Star Periode 1"
     },
     {
       "id": "first-live-07",
-      "name": "The 1st Period"
+      "name": "Periode 1"
     },
     {
       "id": "fktn-001",
-      "name": "Master Achievement Kotone"
+      "name": "Achievement Master Kotone"
     },
     {
       "id": "fktn-birthday-01",
@@ -207,15 +207,15 @@
     },
     {
       "id": "fktn-birthday-02",
-      "name": "Kotone Fujita's Birthday 2026"
+      "name": "Ulang Tahun Kotone Fujita 2026"
     },
     {
       "id": "hkne-001",
-      "name": "Kanae Master Achievement"
+      "name": "Achievement Master Kanae"
     },
     {
       "id": "hmsz-001",
-      "name": "Master Achievement Misuzu"
+      "name": "Achievement Master Misuzu"
     },
     {
       "id": "hmsz-birthday-01",
@@ -223,11 +223,11 @@
     },
     {
       "id": "hmsz-birthday-02",
-      "name": "Misuzu Hataya's Birthday 2026"
+      "name": "Ulang Tahun Misuzu Hataya 2026"
     },
     {
       "id": "hrnm-001",
-      "name": "Master Achievement Rinami"
+      "name": "Achievement Master Rinami"
     },
     {
       "id": "hrnm-birthday-01",
@@ -235,23 +235,23 @@
     },
     {
       "id": "hrnm-birthday-02",
-      "name": "Rinami HImesaki's Birthday 2026"
+      "name": "Ulang Tahun Rinami HImesaki 2026"
     },
     {
       "id": "hski-001",
-      "name": "Master Achievement Saki"
+      "name": "Achievement Master Saki"
     },
     {
       "id": "hski-birthday-01",
-      "name": "Try it now"
+      "name": "Coba Sekarang"
     },
     {
       "id": "hski-birthday-02",
-      "name": "Saki Hanami's Birthday 2026"
+      "name": "Ulang Tahun Saki Hanami 2026"
     },
     {
       "id": "hume-001",
-      "name": "Master Achievement Ume"
+      "name": "Achievement Master Ume"
     },
     {
       "id": "hume-birthday-01",
@@ -259,11 +259,11 @@
     },
     {
       "id": "hume-birthday-02",
-      "name": "Ume Hanami's Birthday 2026"
+      "name": "Ulang Tahun Ume Hanami 2026"
     },
     {
       "id": "jsna-001",
-      "name": "Master Achievement Sena"
+      "name": "Achievement Master Sena"
     },
     {
       "id": "jsna-birthday-01",
@@ -271,27 +271,27 @@
     },
     {
       "id": "jsna-birthday-02",
-      "name": "Sena Juo Birthday 2025"
+      "name": "Ulang Tahun Sena Juo 2025"
     },
     {
       "id": "kcna-001",
-      "name": "Master Achievement China"
+      "name": "Achievement Master China"
     },
     {
       "id": "kcna-birthday-01",
-      "name": "Full of Admiration"
+      "name": "Penuh Kekaguman"
     },
     {
       "id": "kcna-birthday-02",
-      "name": "China Kuramoto Birthday 2025"
+      "name": "Ulang Tahun China Kuramoto 2025"
     },
     {
       "id": "kcna-birthday-03",
-      "name": "China Kuramoto's Birthday 2026"
+      "name": "Ulang Tahun China Kuramoto 2026"
     },
     {
       "id": "kllj-001",
-      "name": "Master Achievement Lilja"
+      "name": "Achievement Master Lilja"
     },
     {
       "id": "kllj-birthday-01",
@@ -299,11 +299,11 @@
     },
     {
       "id": "kllj-birthday-02",
-      "name": "Lilja Katsuragi Birthday 2025"
+      "name": "Ulang Tahun Lilja Katsuragi 2025"
     },
     {
       "id": "kllj-birthday-03",
-      "name": "Lilja Katsuragi Birthday 2026"
+      "name": "Ulang Tahun Lilja Katsuragi 2026"
     },
     {
       "id": "master-ranking-01-amao-01",
@@ -483,407 +483,407 @@
     },
     {
       "id": "master-ranking-02-amao-01",
-      "name": "2nd N.I.A Master Ranking Mao Arimura Gold+"
+      "name": "N.I.A Master Ranking ke-2 Mao Arimura Gold+"
     },
     {
       "id": "master-ranking-02-amao-02",
-      "name": "2nd N.I.A Master Ranking Mao Arimura Gold"
+      "name": "N.I.A Master Ranking ke-2 Mao Arimura Gold"
     },
     {
       "id": "master-ranking-02-amao-03",
-      "name": "2nd N.I.A Master Ranking Mao Arimura Silver"
+      "name": "N.I.A Master Ranking ke-2 Mao Arimura Silver"
     },
     {
       "id": "master-ranking-02-amao-04",
-      "name": "2nd N.I.A Master Ranking Mao Arimura Bronze"
+      "name": "N.I.A Master Ranking ke-2 Mao Arimura Bronze"
     },
     {
       "id": "master-ranking-02-fktn-01",
-      "name": "2nd N.I.A Master Ranking Kotone Fujita Gold+"
+      "name": "N.I.A Master Ranking ke-2 Kotone Fujita Gold+"
     },
     {
       "id": "master-ranking-02-fktn-02",
-      "name": "2nd N.I.A Master Ranking Kotone Fujita Gold"
+      "name": "N.I.A Master Ranking ke-2 Kotone Fujita Gold"
     },
     {
       "id": "master-ranking-02-fktn-03",
-      "name": "2nd N.I.A Master Ranking Kotone Fujita Silver"
+      "name": "N.I.A Master Ranking ke-2 Kotone Fujita Silver"
     },
     {
       "id": "master-ranking-02-fktn-04",
-      "name": "2nd N.I.A Master Ranking Kotone Fujita Bronze"
+      "name": "N.I.A Master Ranking ke-2 Kotone Fujita Bronze"
     },
     {
       "id": "master-ranking-02-hmsz-01",
-      "name": "2nd N.I.A Master Ranking Misuzu Hataya Gold+"
+      "name": "N.I.A Master Ranking ke-2 Misuzu Hataya Gold+"
     },
     {
       "id": "master-ranking-02-hmsz-02",
-      "name": "2nd N.I.A Master Ranking Misuzu Hataya Gold"
+      "name": "N.I.A Master Ranking ke-2 Misuzu Hataya Gold"
     },
     {
       "id": "master-ranking-02-hmsz-03",
-      "name": "2nd N.I.A Master Ranking Misuzu Hataya Silver"
+      "name": "N.I.A Master Ranking ke-2 Misuzu Hataya Silver"
     },
     {
       "id": "master-ranking-02-hmsz-04",
-      "name": "2nd N.I.A Master Ranking Misuzu Hataya Bronze"
+      "name": "N.I.A Master Ranking ke-2 Misuzu Hataya Bronze"
     },
     {
       "id": "master-ranking-02-hrnm-01",
-      "name": "2nd N.I.A Master Ranking Rinami Himesaki Gold+"
+      "name": "N.I.A Master Ranking ke-2 Rinami Himesaki Gold+"
     },
     {
       "id": "master-ranking-02-hrnm-02",
-      "name": "2nd N.I.A Master Ranking Rinami Himesaki Gold"
+      "name": "N.I.A Master Ranking ke-2 Rinami Himesaki Gold"
     },
     {
       "id": "master-ranking-02-hrnm-03",
-      "name": "2nd N.I.A Master Ranking Rinami Himesaki Silver"
+      "name": "N.I.A Master Ranking ke-2 Rinami Himesaki Silver"
     },
     {
       "id": "master-ranking-02-hrnm-04",
-      "name": "2nd N.I.A Master Ranking Rinami Himesaki Bronze"
+      "name": "N.I.A Master Ranking ke-2 Rinami Himesaki Bronze"
     },
     {
       "id": "master-ranking-02-hski-01",
-      "name": "2nd N.I.A Master Ranking Saki Hanami Gold+"
+      "name": "N.I.A Master Ranking ke-2 Saki Hanami Gold+"
     },
     {
       "id": "master-ranking-02-hski-02",
-      "name": "2nd N.I.A Master Ranking Saki Hanami Gold"
+      "name": "N.I.A Master Ranking ke-2 Saki Hanami Gold"
     },
     {
       "id": "master-ranking-02-hski-03",
-      "name": "2nd N.I.A Master Ranking Saki Hanami Silver"
+      "name": "N.I.A Master Ranking ke-2 Saki Hanami Silver"
     },
     {
       "id": "master-ranking-02-hski-04",
-      "name": "2nd N.I.A Master Ranking Saki Hanami Bronze"
+      "name": "N.I.A Master Ranking ke-2 Saki Hanami Bronze"
     },
     {
       "id": "master-ranking-02-hume-01",
-      "name": "2nd N.I.A Master Ranking Ume Hanami Gold+"
+      "name": "N.I.A Master Ranking ke-2 Ume Hanami Gold+"
     },
     {
       "id": "master-ranking-02-hume-02",
-      "name": "2nd N.I.A Master Ranking Ume Hanami Gold"
+      "name": "N.I.A Master Ranking ke-2 Ume Hanami Gold"
     },
     {
       "id": "master-ranking-02-hume-03",
-      "name": "2nd N.I.A Master Ranking Ume Hanami Silver"
+      "name": "N.I.A Master Ranking ke-2 Ume Hanami Silver"
     },
     {
       "id": "master-ranking-02-hume-04",
-      "name": "2nd N.I.A Master Ranking Ume Hanami Bronze"
+      "name": "N.I.A Master Ranking ke-2 Ume Hanami Bronze"
     },
     {
       "id": "master-ranking-02-jsna-01",
-      "name": "2nd N.I.A Master Ranking Sena Juo Gold+"
+      "name": "N.I.A Master Ranking ke-2 Sena Juo Gold+"
     },
     {
       "id": "master-ranking-02-jsna-02",
-      "name": "2nd N.I.A Master Ranking Sena Juo Gold"
+      "name": "N.I.A Master Ranking ke-2 Sena Juo Gold"
     },
     {
       "id": "master-ranking-02-jsna-03",
-      "name": "2nd N.I.A Master Ranking Sena Juo Silver"
+      "name": "N.I.A Master Ranking ke-2 Sena Juo Silver"
     },
     {
       "id": "master-ranking-02-jsna-04",
-      "name": "2nd N.I.A Master Ranking Sena Juo Bronze"
+      "name": "N.I.A Master Ranking ke-2 Sena Juo Bronze"
     },
     {
       "id": "master-ranking-02-kcna-01",
-      "name": "2nd N.I.A Master Ranking China Kuramoto Gold+"
+      "name": "N.I.A Master Ranking ke-2 China Kuramoto Gold+"
     },
     {
       "id": "master-ranking-02-kcna-02",
-      "name": "2nd N.I.A Master Ranking China Kuramoto Gold"
+      "name": "N.I.A Master Ranking ke-2 China Kuramoto Gold"
     },
     {
       "id": "master-ranking-02-kcna-03",
-      "name": "2nd N.I.A Master Ranking China Kuramoto Silver"
+      "name": "N.I.A Master Ranking ke-2 China Kuramoto Silver"
     },
     {
       "id": "master-ranking-02-kcna-04",
-      "name": "2nd N.I.A Master Ranking China Kuramoto Bronze"
+      "name": "N.I.A Master Ranking ke-2 China Kuramoto Bronze"
     },
     {
       "id": "master-ranking-02-kllj-01",
-      "name": "2nd N.I.A Master Ranking Lilja Katsuragi Gold+"
+      "name": "N.I.A Master Ranking ke-2 Lilja Katsuragi Gold+"
     },
     {
       "id": "master-ranking-02-kllj-02",
-      "name": "2nd N.I.A Master Ranking Lilja Katsuragi Gold"
+      "name": "N.I.A Master Ranking ke-2 Lilja Katsuragi Gold"
     },
     {
       "id": "master-ranking-02-kllj-03",
-      "name": "2nd N.I.A Master Ranking Lilja Katsuragi Silver"
+      "name": "N.I.A Master Ranking ke-2 Lilja Katsuragi Silver"
     },
     {
       "id": "master-ranking-02-kllj-04",
-      "name": "2nd N.I.A Master Ranking Lilja Katsuragi Bronze"
+      "name": "N.I.A Master Ranking ke-2 Lilja Katsuragi Bronze"
     },
     {
       "id": "master-ranking-02-shro-01",
-      "name": "2nd N.I.A Master Ranking Hiro Shinosawa Gold+"
+      "name": "N.I.A Master Ranking ke-2 Hiro Shinosawa Gold+"
     },
     {
       "id": "master-ranking-02-shro-02",
-      "name": "2nd N.I.A Master Ranking Hiro Shinosawa Gold"
+      "name": "N.I.A Master Ranking ke-2 Hiro Shinosawa Gold"
     },
     {
       "id": "master-ranking-02-shro-03",
-      "name": "2nd N.I.A Master Ranking Hiro Shinosawa Silver"
+      "name": "N.I.A Master Ranking ke-2 Hiro Shinosawa Silver"
     },
     {
       "id": "master-ranking-02-shro-04",
-      "name": "2nd N.I.A Master Ranking Hiro Shinosawa Bronze"
+      "name": "N.I.A Master Ranking ke-2 Hiro Shinosawa Bronze"
     },
     {
       "id": "master-ranking-02-ssmk-01",
-      "name": "2nd N.I.A Master Ranking Sumika Shiun Gold+"
+      "name": "N.I.A Master Ranking ke-2 Sumika Shiun Gold+"
     },
     {
       "id": "master-ranking-02-ssmk-02",
-      "name": "2nd N.I.A Master Ranking Sumika Shiun Gold"
+      "name": "N.I.A Master Ranking ke-2 Sumika Shiun Gold"
     },
     {
       "id": "master-ranking-02-ssmk-03",
-      "name": "2nd N.I.A Master Ranking Sumika Shiun Silver"
+      "name": "N.I.A Master Ranking ke-2 Sumika Shiun Silver"
     },
     {
       "id": "master-ranking-02-ssmk-04",
-      "name": "2nd N.I.A Master Ranking Sumika Shiun Bronze"
+      "name": "N.I.A Master Ranking ke-2 Sumika Shiun Bronze"
     },
     {
       "id": "master-ranking-02-ttmr-01",
-      "name": "2nd N.I.A Master Ranking Temari Tsukimura Gold+"
+      "name": "N.I.A Master Ranking ke-2 Temari Tsukimura Gold+"
     },
     {
       "id": "master-ranking-02-ttmr-02",
-      "name": "2nd N.I.A Master Ranking Temari Tsukimura Gold"
+      "name": "N.I.A Master Ranking ke-2 Temari Tsukimura Gold"
     },
     {
       "id": "master-ranking-02-ttmr-03",
-      "name": "2nd N.I.A Master Ranking Temari Tsukimura Silver"
+      "name": "N.I.A Master Ranking ke-2 Temari Tsukimura Silver"
     },
     {
       "id": "master-ranking-02-ttmr-04",
-      "name": "2nd N.I.A Master Ranking Temari Tsukimura Bronze"
+      "name": "N.I.A Master Ranking ke-2 Temari Tsukimura Bronze"
     },
     {
       "id": "master-ranking-03-amao-01",
-      "name": "3rd N.I.A Master Ranking Mao Arimura Gold+"
+      "name": "N.I.A Master Ranking ke-3 Mao Arimura Gold+"
     },
     {
       "id": "master-ranking-03-amao-02",
-      "name": "3rd N.I.A Master Ranking Mao Arimura Gold"
+      "name": "N.I.A Master Ranking ke-3 Mao Arimura Gold"
     },
     {
       "id": "master-ranking-03-amao-03",
-      "name": "3rd N.I.A Master Ranking Mao Arimura Silver"
+      "name": "N.I.A Master Ranking ke-3 Mao Arimura Silver"
     },
     {
       "id": "master-ranking-03-amao-04",
-      "name": "3rd N.I.A Master Ranking Mao Arimura Bronze"
+      "name": "N.I.A Master Ranking ke-3 Mao Arimura Bronze"
     },
     {
       "id": "master-ranking-03-fktn-01",
-      "name": "3rd N.I.A Master Ranking Kotone Fujita Gold"
+      "name": "N.I.A Master Ranking ke-3 Kotone Fujita Gold"
     },
     {
       "id": "master-ranking-03-fktn-02",
-      "name": "3rd N.I.A Master Ranking Kotone Fujita Gold+"
+      "name": "N.I.A Master Ranking ke-3 Kotone Fujita Gold+"
     },
     {
       "id": "master-ranking-03-fktn-03",
-      "name": "3rd N.I.A Master Ranking Kotone Fujita Silver"
+      "name": "N.I.A Master Ranking ke-3 Kotone Fujita Silver"
     },
     {
       "id": "master-ranking-03-fktn-04",
-      "name": "3rd N.I.A Master Ranking Kotone Fujita Bronze"
+      "name": "N.I.A Master Ranking ke-3 Kotone Fujita Bronze"
     },
     {
       "id": "master-ranking-03-hmsz-01",
-      "name": "3rd N.I.A Master Ranking Misuzu Hataya Gold"
+      "name": "N.I.A Master Ranking ke-3 Misuzu Hataya Gold"
     },
     {
       "id": "master-ranking-03-hmsz-02",
-      "name": "3rd N.I.A Master Ranking Misuzu Hataya Gold+"
+      "name": "N.I.A Master Ranking ke-3 Misuzu Hataya Gold+"
     },
     {
       "id": "master-ranking-03-hmsz-03",
-      "name": "3rd N.I.A Master Ranking Misuzu Hataya Silver"
+      "name": "N.I.A Master Ranking ke-3 Misuzu Hataya Silver"
     },
     {
       "id": "master-ranking-03-hmsz-04",
-      "name": "3rd N.I.A Master Ranking Misuzu Hataya Bronze"
+      "name": "N.I.A Master Ranking ke-3 Misuzu Hataya Bronze"
     },
     {
       "id": "master-ranking-03-hrnm-01",
-      "name": "3rd N.I.A Master Ranking Rinami Himesaki Gold+"
+      "name": "N.I.A Master Ranking ke-3 Rinami Himesaki Gold+"
     },
     {
       "id": "master-ranking-03-hrnm-02",
-      "name": "3rd N.I.A Master Ranking Rinami Himesaki Gold"
+      "name": "N.I.A Master Ranking ke-3 Rinami Himesaki Gold"
     },
     {
       "id": "master-ranking-03-hrnm-03",
-      "name": "3rd N.I.A Master Ranking Rinami Himesaki Silver"
+      "name": "N.I.A Master Ranking ke-3 Rinami Himesaki Silver"
     },
     {
       "id": "master-ranking-03-hrnm-04",
-      "name": "3rd N.I.A Master Ranking Rinami Himesaki Bronze"
+      "name": "N.I.A Master Ranking ke-3 Rinami Himesaki Bronze"
     },
     {
       "id": "master-ranking-03-hski-01",
-      "name": "3rd N.I.A Master Ranking Saki Hanami Gold+"
+      "name": "N.I.A Master Ranking ke-3 Saki Hanami Gold+"
     },
     {
       "id": "master-ranking-03-hski-02",
-      "name": "3rd N.I.A Master Ranking Saki Hanami Gold"
+      "name": "N.I.A Master Ranking ke-3 Saki Hanami Gold"
     },
     {
       "id": "master-ranking-03-hski-03",
-      "name": "3rd N.I.A Master Ranking Saki Hanami Silver"
+      "name": "N.I.A Master Ranking ke-3 Saki Hanami Silver"
     },
     {
       "id": "master-ranking-03-hski-04",
-      "name": "3rd N.I.A Master Ranking Saki Hanami Bronze"
+      "name": "N.I.A Master Ranking ke-3 Saki Hanami Bronze"
     },
     {
       "id": "master-ranking-03-hume-01",
-      "name": "3rd N.I.A Master Ranking Ume Hanami Gold+"
+      "name": "N.I.A Master Ranking ke-3 Ume Hanami Gold+"
     },
     {
       "id": "master-ranking-03-hume-02",
-      "name": "3rd N.I.A Master Ranking Ume Hanami Gold"
+      "name": "N.I.A Master Ranking ke-3 Ume Hanami Gold"
     },
     {
       "id": "master-ranking-03-hume-03",
-      "name": "3rd N.I.A Master Ranking Ume Hanami Silver"
+      "name": "N.I.A Master Ranking ke-3 Ume Hanami Silver"
     },
     {
       "id": "master-ranking-03-hume-04",
-      "name": "3rd N.I.A Master Ranking Ume Hanami Bronze"
+      "name": "N.I.A Master Ranking ke-3 Ume Hanami Bronze"
     },
     {
       "id": "master-ranking-03-jsna-01",
-      "name": "3rd N.I.A Master Ranking Sena Juo Gold+"
+      "name": "N.I.A Master Ranking ke-3 Sena Juo Gold+"
     },
     {
       "id": "master-ranking-03-jsna-02",
-      "name": "3rd N.I.A Master Ranking Sena Juo Gold"
+      "name": "N.I.A Master Ranking ke-3 Sena Juo Gold"
     },
     {
       "id": "master-ranking-03-jsna-03",
-      "name": "3rd N.I.A Master Ranking Sena Juo Silver"
+      "name": "N.I.A Master Ranking ke-3 Sena Juo Silver"
     },
     {
       "id": "master-ranking-03-jsna-04",
-      "name": "3rd N.I.A Master Ranking Sena Juo Bronze"
+      "name": "N.I.A Master Ranking ke-3 Sena Juo Bronze"
     },
     {
       "id": "master-ranking-03-kcna-01",
-      "name": "3rd N.I.A Master Ranking China Kuramoto Gold+"
+      "name": "N.I.A Master Ranking ke-3 China Kuramoto Gold+"
     },
     {
       "id": "master-ranking-03-kcna-02",
-      "name": "3rd N.I.A Master Ranking China Kuramoto Gold"
+      "name": "N.I.A Master Ranking ke-3 China Kuramoto Gold"
     },
     {
       "id": "master-ranking-03-kcna-03",
-      "name": "3rd N.I.A Master Ranking China Kuramoto Silver"
+      "name": "N.I.A Master Ranking ke-3 China Kuramoto Silver"
     },
     {
       "id": "master-ranking-03-kcna-04",
-      "name": "3rd N.I.A Master Ranking China Kuramoto Bronze"
+      "name": "N.I.A Master Ranking ke-3 China Kuramoto Bronze"
     },
     {
       "id": "master-ranking-03-kllj-01",
-      "name": "3rd N.I.A Master Ranking Lilja Katsuragi Gold+"
+      "name": "N.I.A Master Ranking ke-3 Lilja Katsuragi Gold+"
     },
     {
       "id": "master-ranking-03-kllj-02",
-      "name": "3rd N.I.A Master Ranking Lilja Katsuragi Gold"
+      "name": "N.I.A Master Ranking ke-3 Lilja Katsuragi Gold"
     },
     {
       "id": "master-ranking-03-kllj-03",
-      "name": "3rd N.I.A Master Ranking Lilja Katsuragi Silver"
+      "name": "N.I.A Master Ranking ke-3 Lilja Katsuragi Silver"
     },
     {
       "id": "master-ranking-03-kllj-04",
-      "name": "3rd N.I.A Master Ranking Lilja Katsuragi Bronze"
+      "name": "N.I.A Master Ranking ke-3 Lilja Katsuragi Bronze"
     },
     {
       "id": "master-ranking-03-shro-01",
-      "name": "3rd N.I.A Master Ranking Hiro Shinosawa Gold+"
+      "name": "N.I.A Master Ranking ke-3 Hiro Shinosawa Gold+"
     },
     {
       "id": "master-ranking-03-shro-02",
-      "name": "3rd N.I.A Master Ranking Hiro Shinosawa Gold"
+      "name": "N.I.A Master Ranking ke-3 Hiro Shinosawa Gold"
     },
     {
       "id": "master-ranking-03-shro-03",
-      "name": "3rd N.I.A Master Ranking Hiro Shinosawa Silver"
+      "name": "N.I.A Master Ranking ke-3 Hiro Shinosawa Silver"
     },
     {
       "id": "master-ranking-03-shro-04",
-      "name": "3rd N.I.A Master Ranking Hiro Shinosawa Bronze"
+      "name": "N.I.A Master Ranking ke-3 Hiro Shinosawa Bronze"
     },
     {
       "id": "master-ranking-03-ssmk-01",
-      "name": "3rd N.I.A Master Ranking Sumika Shiun Gold"
+      "name": "N.I.A Master Ranking ke-3 Sumika Shiun Gold"
     },
     {
       "id": "master-ranking-03-ssmk-02",
-      "name": "3rd N.I.A Master Ranking Sumika Shiun Gold+"
+      "name": "N.I.A Master Ranking ke-3 Sumika Shiun Gold+"
     },
     {
       "id": "master-ranking-03-ssmk-03",
-      "name": "3rd N.I.A Master Ranking Sumika Shiun Silver"
+      "name": "N.I.A Master Ranking ke-3 Sumika Shiun Silver"
     },
     {
       "id": "master-ranking-03-ssmk-04",
-      "name": "3rd N.I.A Master Ranking Sumika Shiun Bronze"
+      "name": "N.I.A Master Ranking ke-3 Sumika Shiun Bronze"
     },
     {
       "id": "master-ranking-03-ttmr-01",
-      "name": "3rd N.I.A Master Ranking Temari Tsukimura Gold+"
+      "name": "N.I.A Master Ranking ke-3 Temari Tsukimura Gold+"
     },
     {
       "id": "master-ranking-03-ttmr-02",
-      "name": "3rd N.I.A Master Ranking Temari Tsukimura Gold"
+      "name": "N.I.A Master Ranking ke-3 Temari Tsukimura Gold"
     },
     {
       "id": "master-ranking-03-ttmr-03",
-      "name": "3rd N.I.A Master Ranking Temari Tsukimura Silver"
+      "name": "N.I.A Master Ranking ke-3 Temari Tsukimura Silver"
     },
     {
       "id": "master-ranking-03-ttmr-04",
-      "name": "3rd N.I.A Master Ranking Temari Tsukimura Bronze"
+      "name": "N.I.A Master Ranking ke-3 Temari Tsukimura Bronze"
     },
     {
       "id": "normal-001",
-      "name": "Business Card BG"
+      "name": "BG Kartu Nama"
     },
     {
       "id": "normal-002",
-      "name": "Nice to Meet You, Hatsuboshi Academy"
+      "name": "Salam Kenal, Akademi Hatsuboshi"
     },
     {
       "id": "panel-mission-001",
-      "name": "Idols' Off-Shots"
+      "name": "Foto Lepas Idol"
     },
     {
       "id": "panel-mission-002",
-      "name": "A Meal Scene from One Day"
+      "name": "Suatu Hari Saat Makan"
     },
     {
       "id": "panel-mission-006-01",
-      "name": "The Cutest in the World?"
+      "name": "Termanis di Dunia?"
     },
     {
       "id": "panel-mission-007",
@@ -891,35 +891,35 @@
     },
     {
       "id": "pr-comic-01",
-      "name": "“GOLD RUSH” Volume 8 Release Commemorative Serial Code Campaign 1"
+      "name": "Kampanye Kode Serial Peringatan Rilis Volume 8 “GOLD RUSH” 1"
     },
     {
       "id": "pr-comic-02",
-      "name": "“GOLD RUSH” Volume 8 Release Commemorative Serial Code Campaign 2"
+      "name": "Kampanye Kode Serial Peringatan Rilis Volume 8 “GOLD RUSH” 2"
     },
     {
       "id": "pr-comic-03",
-      "name": "“GOLD RUSH” Volume 8 Release Commemorative Serial Code Campaign 3"
+      "name": "Kampanye Kode Serial Peringatan Rilis Volume 8 “GOLD RUSH” 3"
     },
     {
       "id": "pr-comic-04",
-      "name": "“GOLD RUSH” Volume 8 Release Commemorative Serial Code Campaign 4"
+      "name": "Kampanye Kode Serial Peringatan Rilis Volume 8 “GOLD RUSH” 4"
     },
     {
       "id": "pr-comic-05",
-      "name": "“GOLD RUSH” Volume 8 Release Commemorative Serial Code Campaign 5"
+      "name": "Kampanye Kode Serial Peringatan Rilis Volume 8 “GOLD RUSH” 5"
     },
     {
       "id": "pr-comic-06",
-      "name": "“GOLD RUSH” Volume 8 Release Commemorative Serial Code Campaign 6"
+      "name": "Kampanye Kode Serial Peringatan Rilis Volume 8 “GOLD RUSH” 6"
     },
     {
       "id": "shibuya-ooh-001",
-      "name": "DEBUT LIVE Initial TOUR Celebration"
+      "name": "Perayaan TOUR Awal DEBUT LIVE"
     },
     {
       "id": "shro-001",
-      "name": "Master Achievement Hiro"
+      "name": "Achievement Master Hiro"
     },
     {
       "id": "shro-birthday-01",
@@ -927,11 +927,11 @@
     },
     {
       "id": "shro-birthday-02",
-      "name": "Hiro Shinosawa Birthday 2025"
+      "name": "Ulang Tahun Hiro Shinosawa 2025"
     },
     {
       "id": "ssmk-001",
-      "name": "Master Achievement Sumika"
+      "name": "Achievement Master Sumika"
     },
     {
       "id": "ssmk-birthday-01",
@@ -939,303 +939,303 @@
     },
     {
       "id": "ssmk-birthday-02",
-      "name": "Sumika Shiun Birthday 2025"
+      "name": "Ulang Tahun Sumika Shiun 2025"
     },
     {
       "id": "ssmk-birthday-03",
-      "name": "Sumika Shiun Birthday 2026"
+      "name": "Ulang Tahun Sumika Shiun 2026"
     },
     {
       "id": "story-bg-dormitory-amaoroom-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-corridor-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-corridor-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-fktnroom-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-fktnroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-gate-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-gate-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-gate-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-hskiroom-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-hskiroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-humeroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-kllj-ssmkroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-shroroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-ttmrroom-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-dormitory-ttmrroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-beachhouse-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-beachhouse-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-dream-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-livehouse-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-negative-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-outstage-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-positive-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-river-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-river-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-sea-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-sea-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-sea-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-sky-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-sky-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-other-summerstage-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-aquarium-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-arcade-street-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-arcade-street-01-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-cafe-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-gamecenter-in-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-gamecenter-out-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-karaoke-in-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-kcnahouse-corridor-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-kcnahouse-kcnaroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-kcnahouse-out-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-maidcafe-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-mall-entrance-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-mall-passage-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-proom-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-proom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-spa-resort-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-sports-facilities-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-station-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-summer-festival-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-themepark-gate-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-themepark-in-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-themepark-in-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-themepark-outstage-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-themepark-picnicarea-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-townstreet-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-townstreet-00-night",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-townstreet-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-outschool-train-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-cafeteria-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-councilroom-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-councilroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-entrance-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-entrance-01-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-ground-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-nurseoffice-00-evening",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-nurseoffice-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-pclassroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-principal-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-store-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "story-bg-school-teachersroom-00-noon",
-      "name": "Commu Background"
+      "name": "Latar Commu"
     },
     {
       "id": "summer-greeting",
-      "name": "Summer Greeting from Kunio Juo"
+      "name": "Salam Musim Panas dari Kunio Juo"
     },
     {
       "id": "ttmr-001",
-      "name": "Master Achievement Temari"
+      "name": "Achievement Master Temari"
     },
     {
       "id": "ttmr-birthday-01",
-      "name": "So Many Dreams to Fulfill"
+      "name": "Banyak Mimpi yang Harus Diwujudkan"
     },
     {
       "id": "ttmr-birthday-02",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "ttmr-birthday-03",
-      "name": "Tsukimura Temari Birthday Live Stream 2026"
+      "name": "Live Stream Ulang Tahun Tsukimura Temari 2026"
     }
   ]
 }

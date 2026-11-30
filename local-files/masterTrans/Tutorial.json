@@ -53,7 +53,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepPresentReceive",
       "texts": [
-        "Congratulations on clearing the lesson! You can earn rewards by achieving the lesson goals."
+        "Selamat, Lesson-nya selesai! Kamu bisa bisa reward dengan mencapai tujuan Lesson."
       ],
       "title": ""
     },
@@ -66,7 +66,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepPresentReceive",
       "texts": [
-        "It looks like you can pick one from these. Let’s select this skill card as the reward!"
+        "Kayaknya kamu bisa pilih satu dari ini. Ayo pilih Skill Card ini sebagai reward!"
       ],
       "title": ""
     },
@@ -90,9 +90,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepPresentReceive",
       "texts": [
-        "Clearing the lesson goals grants you rewards useful for production."
+        "Menyelesaikan tujuan Lesson memberi kamu reward yang berguna buat Produce."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -114,7 +114,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "It seems like your stamina is low."
+        "Kayaknya Stamina kamu udah rendah."
       ],
       "title": ""
     },
@@ -127,7 +127,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Lower",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Choose [Rest] to let the idol recover."
+        "Pilih [Rest] biar idol-nya pulih."
       ],
       "title": ""
     },
@@ -140,9 +140,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "When stamina is low, recover by selecting [Rest] to prepare for lessons and exams."
+        "Kalo Stamina rendah, pulihkan dengan memilih [Rest] buat persiapan Lesson dan Exam."
       ],
-      "title": "Stamina and Rest"
+      "title": "Stamina dan Istirahat"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -164,9 +164,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Compete with other idols, and placing in the top 3 will mean passing the exam."
+        "Bersaing dengan idol lain, dan masuk 3 besar berarti lulus Exam."
       ],
-      "title": "Exam Basics"
+      "title": "Dasar-Dasar Exam"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -177,7 +177,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "Use skill cards, just like during lessons, to increase your score and compete for rankings."
+        "Pakai Skill Card kayak pas Lesson buat naikin skor dan bersaing di ranking."
       ],
       "title": ""
     },
@@ -190,7 +190,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "Here, you can check your current score and ranking."
+        "Di sini kamu bisa cek skor dan ranking kamu sekarang."
       ],
       "title": ""
     },
@@ -203,7 +203,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "At the end of the exam, ranking in the top 3 will mean you pass."
+        "Di akhir Exam, masuk 3 besar berarti kamu lulus."
       ],
       "title": ""
     },
@@ -216,7 +216,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "Let’s use a skill card to raise your score!"
+        "Ayo pakai Skill Card buat naikin skor!"
       ],
       "title": ""
     },
@@ -229,7 +229,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "Your score rose significantly compared to lessons. In exams, bonuses are applied based on your parameters."
+        "Skormu naik jauh dibanding Lesson. Di Exam, bonus diterapkan berdasarkan Param kamu."
       ],
       "title": ""
     },
@@ -242,7 +242,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "You can check bonuses here. Keep in mind they change every turn!"
+        "Kamu bisa cek bonusnya di sini. Ingat, bonusnya berubah tiap Turn!"
       ],
       "title": ""
     },
@@ -255,7 +255,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "Only three turns left. Do your best in the exam!"
+        "Tinggal 3 Turn. Lakuin yang terbaik di Exam!"
       ],
       "title": ""
     },
@@ -268,9 +268,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepAuditionExamEnd",
       "texts": [
-        "In exams, score bonuses are applied each turn. The higher the parameters, the greater the score bonuses."
+        "Di Exam, bonus skor diterapkan tiap Turn. Makin tinggi Param, makin besar bonus skornya."
       ],
-      "title": "Exam Basics"
+      "title": "Dasar-Dasar Exam"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -314,7 +314,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "During live performances, you can take up to 50 photos. Capture the idol’s moments!"
+        "Selama Live performance, kamu bisa ambil sampai 50 foto. Abadikan momen idol-nya!"
       ],
       "title": ""
     },
@@ -327,9 +327,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Result",
       "texts": [
-        "The live shows you can participate in are determined by production results and idol growth."
+        "Live yang bisa kamu ikuti ditentukan dari hasil Produce dan pertumbuhan idol."
       ],
-      "title": "About Lives"
+      "title": "Tentang Live"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -340,7 +340,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Result",
       "texts": [
-        "Production results can be obtained as [Memories]."
+        "Hasil produce bisa didapet sebagai [Memory]."
       ],
       "title": ""
     },
@@ -353,9 +353,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Result",
       "texts": [
-        "The performance of the Memories depends on the evaluation of the production."
+        "Performa Memory tergantung penilaian Produce."
       ],
-      "title": "About Memories"
+      "title": "Tentang Memory"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -366,7 +366,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Result",
       "texts": [
-        "You can choose a photo to turn into a [Memory]. Pick your favorite one!"
+        "Kamu bisa pilih foto buat dijadikan [Memory]. Pilih yang paling kamu suka!"
       ],
       "title": ""
     },
@@ -390,7 +390,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "When your Producer Level increases, new skill cards and P-Drinks are unlocked, appearing during production."
+        "Saat Producer Level naik, Skill Card dan P-Drink baru kebuka dan muncul selama Produce."
       ],
       "title": "Producer Lv"
     },
@@ -403,7 +403,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Let’s get started with production! This time, there’s only a final exam, so don’t worry, I’ll guide you!"
+        "Ayo mulai Produce-nya! Kali ini cuma ada Exam terakhir, jadi santai aja, aku yang bakal mandu kamu!"
       ],
       "title": ""
     },
@@ -416,11 +416,11 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Pass the exam and aim to perform in the live show. To participate, you must pass both the midterm and final exams. ",
-        "To pass exams, improving the idol’s parameters is key. Train their parameters to prepare. ",
-        "Each exam has specific criteria. Training to meet these criteria makes passing easier."
+        "Lulus Exam dan bertujuan tampil di Live. Buat ikut, kamu harus lulus midterm dan final exam. ",
+        "Buat lulus Exam, naikin Param idol itu kuncinya. Latih Param-nya buat persiapan. ",
+        "Tiap Exam punya kriteria khusus. Latihan buat memenuhi kriteria itu bikin lulus lebih gampang."
       ],
-      "title": "Purpose of Produce"
+      "title": "Tujuan Produce"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -431,7 +431,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Check the idol’s parameters, advice, and evaluation criteria here."
+        "Cek Param idol, advice, dan kriteria penilaian di sini."
       ],
       "title": ""
     },
@@ -444,7 +444,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "First, let’s do a Visual Lesson and raise Visual!"
+        "Pertama, ayo lakuin Lesson Visual dan naikin Visual!"
       ],
       "title": ""
     },
@@ -468,7 +468,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check the required parameters to clear the lesson and the idol’s current parameters here."
+        "Kamu bisa cek Param yang dibutuhin buat lulus Lesson dan Param idol sekarang di sini."
       ],
       "title": ""
     },
@@ -481,7 +481,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "During lessons, you can perform actions for a set number of turns. This time, it seems you have three turns left!"
+        "Selama Lesson, kamu bisa melakukan aksi dalam jumlah Turn tertentu. Kali ini kayaknya kamu punya 3 Turn tersisa!"
       ],
       "title": ""
     },
@@ -494,7 +494,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "In lessons, you can select and use skill cards from here."
+        "Di Lesson, kamu bisa milih dan pakai Skill Card dari sini."
       ],
       "title": ""
     },
@@ -520,7 +520,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Your Visual parameter increased, bringing you closer to clearing the lesson!"
+        "Param Visual kamu naik, makin dekat buat lulus Lesson-nya!"
       ],
       "title": ""
     },
@@ -533,7 +533,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Stamina is decreasing. Using skill cards sometimes requires stamina."
+        "Stamina lagi berkurang. Pakai Skill Card kadang butuh Stamina."
       ],
       "title": ""
     },
@@ -546,7 +546,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Next, try selecting this skill card!"
+        "Sekarang, coba pilih Skill Card ini!"
       ],
       "title": ""
     },
@@ -559,7 +559,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "{ExamEffectType.ExamBlock}Energy has increased! {ExamEffectType.ExamBlock}When stamina decreases, Energy is prioritized for usage instead."
+        "{ExamEffectType.ExamBlock}Energy udah nambah! {ExamEffectType.ExamBlock}Kalo Stamina berkurang, Energy yang dipakai dulu."
       ],
       "title": ""
     },
@@ -573,9 +573,9 @@
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
         "",
-        "Using skill cards requires stamina. When Energy is available, it’s consumed instead of stamina."
+        "Pakai Skill Card butuh Stamina. Kalo ada Energy, itu yang dipakai dulu, bukan Stamina."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -623,7 +623,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The skill card you obtained from the previous lesson is in your hand. Try selecting it!"
+        "Skill Card yang kamu bisa dari Lesson sebelumnya ada di tanganmu. Coba pilih!"
       ],
       "title": ""
     },
@@ -636,7 +636,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Thanks to the Skill Card effect, {ExamEffectType.ExamReview}Good Impression was applied!"
+        "Berkat efek Skill Card, {ExamEffectType.ExamReview}Good Impression diterapkan!"
       ],
       "title": ""
     },
@@ -649,7 +649,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Your parameter increased at the end of the turn!\nLooks like {ExamEffectType.ExamReview}Good Impression activated."
+        "Param kamu naik di akhir Turn!\nKayaknya {ExamEffectType.ExamReview}Good Impression aktif."
       ],
       "title": ""
     },
@@ -662,7 +662,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check your current effects by tapping the icon.\nLet’s look at the effect of {ExamEffectType.ExamReview}Good Impression!\n"
+        "Kamu bisa cek efek yang aktif sekarang dengan nekan ikonnya.\nAyo liat efek {ExamEffectType.ExamReview}Good Impression!\n"
       ],
       "title": ""
     },
@@ -675,7 +675,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "{ExamEffectType.ExamReview}Good Impression seems to be an effect that increases parameters at the end of the turn."
+        "{ExamEffectType.ExamReview}Good Impression kayaknya efek yang naikin Param di akhir Turn."
       ],
       "title": ""
     },
@@ -688,7 +688,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can also check the effects of P-items by tapping their icons."
+        "Kamu juga bisa cek efek P-Item dengan nekan ikonnya."
       ],
       "title": ""
     },
@@ -701,7 +701,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The P Item you have now seems to work well with {ExamEffectType.ExamReview}Good Impression."
+        "P-Item yang kamu punya sekarang kayaknya cocok banget sama {ExamEffectType.ExamReview}Good Impression."
       ],
       "title": ""
     },
@@ -714,7 +714,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "This time, try selecting a Skill Card with the effect {ExamEffectType.ExamReview}Good Impression!"
+        "Kali ini, coba pilih Skill Card dengan efek {ExamEffectType.ExamReview}Good Impression!"
       ],
       "title": ""
     },
@@ -727,7 +727,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Thanks to the increased {ExamEffectType.ExamReview}Good Impression, your parameters went up a lot!"
+        "Berkat {ExamEffectType.ExamReview}Good Impression yang naik, Param kamu naik banyak!"
       ],
       "title": ""
     },
@@ -740,7 +740,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Also, thanks to the P Item effect, {ExamEffectType.ExamReview}Good Impression increased!"
+        "Selain itu, berkat efek P-Item, {ExamEffectType.ExamReview}Good Impression bertambah!"
       ],
       "title": ""
     },
@@ -753,10 +753,10 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check detailed information on active effects during lessons by tapping the icons. ",
-        "P-items activate effects when conditions are met. Starting P-items depend on the produced idol."
+        "Kamu bisa cek info detail efek aktif selama Lesson dengan nekan ikonnya. ",
+        "P-Item ngaktifin efek kalo syaratnya terpenuhi. P-Item awal tergantung idol yang di-Produce."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -767,7 +767,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Use everything you’ve learned to train the parameters as much as possible!"
+        "Pake semua yang udah kamu pelajari buat nglatih Param semaksimal mungkin!"
       ],
       "title": ""
     },
@@ -780,7 +780,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Don’t worry,you can do it!"
+        "Santai, kamu pasti bisa!"
       ],
       "title": ""
     },
@@ -804,7 +804,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Let’s get started with production! This time, there’s only a final exam, so don’t worry, I’ll guide you!"
+        "Ayo mulai Produce-nya! Kali ini cuma ada Exam terakhir, jadi santai aja, aku yang bakal mandu kamu!"
       ],
       "title": ""
     },
@@ -817,11 +817,11 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Pass the exam and aim to perform in the live show. To participate, you must pass both the midterm and final exams. ",
-        "To pass exams, improving the idol’s parameters is key. Train their parameters to prepare. ",
-        "Each exam has specific criteria. Training to meet these criteria makes passing easier."
+        "Lulus Exam dan bertujuan tampil di Live. Buat ikut, kamu harus lulus midterm dan final exam. ",
+        "Buat lulus Exam, naikin Param idol itu kuncinya. Latih Param-nya buat persiapan. ",
+        "Tiap Exam punya kriteria khusus. Latihan buat memenuhi kriteria itu bikin lulus lebih gampang."
       ],
-      "title": "Purpose of Produce"
+      "title": "Tujuan Produce"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -832,7 +832,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Check the idol’s parameters, advice, and evaluation criteria here."
+        "Cek Param idol, advice, dan kriteria penilaian di sini."
       ],
       "title": ""
     },
@@ -845,7 +845,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Let’s start with a dance lesson to raise the Dance parameter!"
+        "Ayo mulai dari Lesson Dance buat naikin Param Dance!"
       ],
       "title": ""
     },
@@ -869,7 +869,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check the required parameters to clear the lesson and the idol’s current parameters here."
+        "Kamu bisa cek Param yang dibutuhin buat lulus Lesson dan Param idol sekarang di sini."
       ],
       "title": ""
     },
@@ -882,7 +882,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "During lessons, you can perform actions for a set number of turns. This time, it seems you have three turns left!"
+        "Selama Lesson, kamu bisa melakukan aksi dalam jumlah Turn tertentu. Kali ini kayaknya kamu punya 3 Turn tersisa!"
       ],
       "title": ""
     },
@@ -895,7 +895,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "In lessons, you can select and use skill cards from here."
+        "Di Lesson, kamu bisa milih dan pakai Skill Card dari sini."
       ],
       "title": ""
     },
@@ -921,7 +921,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Your Dance parameter increased, bringing you closer to clearing the lesson!"
+        "Param Dance kamu naik, makin dekat buat lulus Lesson-nya!"
       ],
       "title": ""
     },
@@ -934,7 +934,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Stamina is decreasing. Using skill cards sometimes requires stamina."
+        "Stamina lagi berkurang. Pakai Skill Card kadang butuh Stamina."
       ],
       "title": ""
     },
@@ -947,7 +947,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Next, try selecting this skill card!"
+        "Sekarang, coba pilih Skill Card ini!"
       ],
       "title": ""
     },
@@ -960,7 +960,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "{ExamEffectType.ExamBlock}Energy has increased! {ExamEffectType.ExamBlock}When stamina decreases, Energy is prioritized for usage instead."
+        "{ExamEffectType.ExamBlock}Energy udah nambah! {ExamEffectType.ExamBlock}Kalo Stamina berkurang, Energy yang dipakai dulu."
       ],
       "title": ""
     },
@@ -974,9 +974,9 @@
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
         "",
-        "Using skill cards requires stamina. When Energy is available, it’s consumed instead of stamina."
+        "Pakai Skill Card butuh Stamina. Kalo ada Energy, itu yang dipakai dulu, bukan Stamina."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -1024,7 +1024,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The skill card you obtained from the previous lesson is in your hand. Try selecting it!"
+        "Skill Card yang kamu bisa dari Lesson sebelumnya ada di tanganmu. Coba pilih!"
       ],
       "title": ""
     },
@@ -1037,7 +1037,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Thanks to the Skill Card effect, {ExamEffectType.ExamParameterBuff}Good Shape was applied!"
+        "Berkat efek Skill Card, {ExamEffectType.ExamParameterBuff}Good Shape diterapkan!"
       ],
       "title": ""
     },
@@ -1050,7 +1050,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Thanks to this P-Item effect, your parameters increased!"
+        "Berkat efek P-Item ini, Param kamu naik!"
       ],
       "title": ""
     },
@@ -1063,7 +1063,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check your current effects by tapping the icon. Let’s look at the effect of {ExamEffectType.ExamParameterBuff}Good Shape!\n"
+        "Kamu bisa cek efek yang aktif sekarang dengan nekan ikonnya. Ayo liat efek {ExamEffectType.ExamParameterBuff}Good Shape!\n"
       ],
       "title": ""
     },
@@ -1076,7 +1076,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "{ExamEffectType.ExamParameterBuff}Good Shape seems to be an effect that increases the amount of parameter gain."
+        "{ExamEffectType.ExamParameterBuff}Good Shape kayaknya efek yang nambahin jumlah perolehan Param."
       ],
       "title": ""
     },
@@ -1089,7 +1089,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can also check the effects of P-items by tapping their icons."
+        "Kamu juga bisa cek efek P-Item dengan nekan ikonnya."
       ],
       "title": ""
     },
@@ -1102,7 +1102,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The P Item you have now seems to work well with {ExamEffectType.ExamParameterBuff}Good Shape."
+        "P-Item yang kamu punya sekarang kayaknya cocok banget sama {ExamEffectType.ExamParameterBuff}Good Shape."
       ],
       "title": ""
     },
@@ -1115,7 +1115,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Try selecting a Skill Card while under the effect of {ExamEffectType.ExamParameterBuff}Good Shape!"
+        "Coba pilih Skill Card selagi kena efek {ExamEffectType.ExamParameterBuff}Good Shape!"
       ],
       "title": ""
     },
@@ -1128,7 +1128,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Thanks to {ExamEffectType.ExamParameterBuff}Good Shape, your parameters went up a lot!"
+        "Berkat {ExamEffectType.ExamParameterBuff}Good Shape, Param kamu naik banyak!"
       ],
       "title": ""
     },
@@ -1141,10 +1141,10 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check detailed information on active effects during lessons by tapping the icons. ",
-        "P-items activate effects when conditions are met. Starting P-items depend on the produced idol."
+        "Kamu bisa cek info detail efek aktif selama Lesson dengan nekan ikonnya. ",
+        "P-Item ngaktifin efek kalo syaratnya terpenuhi. P-Item awal tergantung idol yang di-Produce."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -1155,7 +1155,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Use everything you’ve learned to train the parameters as much as possible!"
+        "Pake semua yang udah kamu pelajari buat nglatih Param semaksimal mungkin!"
       ],
       "title": ""
     },
@@ -1168,7 +1168,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Don’t worry,you can do it!"
+        "Santai, kamu pasti bisa!"
       ],
       "title": ""
     },
@@ -1192,7 +1192,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Let’s get started with production! This time, there’s only a final exam, so don’t worry, I’ll guide you!"
+        "Ayo mulai Produce-nya! Kali ini cuma ada Exam terakhir, jadi santai aja, aku yang bakal mandu kamu!"
       ],
       "title": ""
     },
@@ -1205,11 +1205,11 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Pass the exam and aim to perform in the live show. To participate, you must pass both the midterm and final exams. ",
-        "To pass exams, improving the idol’s parameters is key. Train their parameters to prepare. ",
-        "Each exam has specific criteria. Training to meet these criteria makes passing easier."
+        "Lulus Exam dan bertujuan tampil di Live. Buat ikut, kamu harus lulus midterm dan final exam. ",
+        "Buat lulus Exam, naikin Param idol itu kuncinya. Latih Param-nya buat persiapan. ",
+        "Tiap Exam punya kriteria khusus. Latihan buat memenuhi kriteria itu bikin lulus lebih gampang."
       ],
-      "title": "Purpose of Produce"
+      "title": "Tujuan Produce"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -1220,7 +1220,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Check the idol’s parameters, advice, and evaluation criteria here."
+        "Cek Param idol, advice, dan kriteria penilaian di sini."
       ],
       "title": ""
     },
@@ -1233,7 +1233,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Next",
       "texts": [
-        "Let’s start with a dance lesson to raise the Dance parameter!"
+        "Ayo mulai dari Lesson Dance buat naikin Param Dance!"
       ],
       "title": ""
     },
@@ -1257,7 +1257,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check the required parameters to clear the lesson and the idol’s current parameters here."
+        "Kamu bisa cek Param yang dibutuhin buat lulus Lesson dan Param idol sekarang di sini."
       ],
       "title": ""
     },
@@ -1270,7 +1270,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "During lessons, you can perform actions for a set number of turns. This time, it seems you have three turns left!"
+        "Selama Lesson, kamu bisa melakukan aksi dalam jumlah Turn tertentu. Kali ini kayaknya kamu punya 3 Turn tersisa!"
       ],
       "title": ""
     },
@@ -1283,7 +1283,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "In lessons, you can select and use skill cards from here."
+        "Di Lesson, kamu bisa milih dan pakai Skill Card dari sini."
       ],
       "title": ""
     },
@@ -1309,7 +1309,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Your Dance parameter increased, bringing you closer to clearing the lesson!"
+        "Param Dance kamu naik, makin dekat buat lulus Lesson-nya!"
       ],
       "title": ""
     },
@@ -1322,7 +1322,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Stamina is decreasing. Using skill cards sometimes requires stamina."
+        "Stamina lagi berkurang. Pakai Skill Card kadang butuh Stamina."
       ],
       "title": ""
     },
@@ -1335,7 +1335,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Next, try selecting this skill card!"
+        "Sekarang, coba pilih Skill Card ini!"
       ],
       "title": ""
     },
@@ -1348,7 +1348,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "{ExamEffectType.ExamBlock}Energy has increased! {ExamEffectType.ExamBlock}When stamina decreases, Energy is prioritized for usage instead."
+        "{ExamEffectType.ExamBlock}Energy udah nambah! {ExamEffectType.ExamBlock}Kalo Stamina berkurang, Energy yang dipakai dulu."
       ],
       "title": ""
     },
@@ -1362,9 +1362,9 @@
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
         "",
-        "Using skill cards requires stamina. When Energy is available, it’s consumed instead of stamina."
+        "Pakai Skill Card butuh Stamina. Kalo ada Energy, itu yang dipakai dulu, bukan Stamina."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -1412,7 +1412,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The skill card you obtained from the previous lesson is in your hand. Try selecting it!"
+        "Skill Card yang kamu bisa dari Lesson sebelumnya ada di tanganmu. Coba pilih!"
       ],
       "title": ""
     },
@@ -1425,7 +1425,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The skill card’s effect applied {ExamEffectType.ExamLessonBuff}Focus!"
+        "Efek Skill Card-nya ngasih {ExamEffectType.ExamLessonBuff}Focus!"
       ],
       "title": ""
     },
@@ -1438,7 +1438,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check the current effects by tapping the icon. Let’s view the {ExamEffectType.ExamLessonBuff}Focus effect!"
+        "Kamu bisa cek efek yang aktif sekarang dengan nekan ikonnya. Ayo liat efek {ExamEffectType.ExamLessonBuff}Focus!"
       ],
       "title": ""
     },
@@ -1451,7 +1451,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "{ExamEffectType.ExamLessonBuff}Focus increases the amount of parameter growth."
+        "{ExamEffectType.ExamLessonBuff}Focus nambahin jumlah pertumbuhan Param."
       ],
       "title": ""
     },
@@ -1464,7 +1464,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can also check the effects of P-items by tapping their icons."
+        "Kamu juga bisa cek efek P-Item dengan nekan ikonnya."
       ],
       "title": ""
     },
@@ -1477,7 +1477,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "The P-item you currently have seems to synergize well with {ExamEffectType.ExamLessonBuff}Focus."
+        "P-Item yang kamu punya sekarang kayaknya sinergi banget sama {ExamEffectType.ExamLessonBuff}Focus."
       ],
       "title": ""
     },
@@ -1490,7 +1490,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Try selecting a skill card while {ExamEffectType.ExamLessonBuff}Focus is active!"
+        "Coba pilih Skill Card pas {ExamEffectType.ExamLessonBuff}Focus aktif!"
       ],
       "title": ""
     },
@@ -1503,7 +1503,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Thanks to {ExamEffectType.ExamLessonBuff}Focus, your parameters increased significantly!"
+        "Berkat {ExamEffectType.ExamLessonBuff}Focus, Param kamu naik signifikan!"
       ],
       "title": ""
     },
@@ -1516,7 +1516,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Additionally, the effect of the P-item boosted {ExamEffectType.ExamLessonBuff}Focus!"
+        "Selain itu, efek P-Item makin nguatin {ExamEffectType.ExamLessonBuff}Focus!"
       ],
       "title": ""
     },
@@ -1529,10 +1529,10 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "You can check detailed information on active effects during lessons by tapping the icons. ",
-        "P-items activate effects when conditions are met. Starting P-items depend on the produced idol."
+        "Kamu bisa cek info detail efek aktif selama Lesson dengan nekan ikonnya. ",
+        "P-Item ngaktifin efek kalo syaratnya terpenuhi. P-Item awal tergantung idol yang di-Produce."
       ],
-      "title": "Lesson Basics"
+      "title": "Dasar-Dasar Lesson"
     },
     {
       "tutorialType": "TutorialType_GameStart",
@@ -1543,7 +1543,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Use everything you’ve learned to train the parameters as much as possible!"
+        "Pake semua yang udah kamu pelajari buat nglatih Param semaksimal mungkin!"
       ],
       "title": ""
     },
@@ -1556,7 +1556,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_StepLessonEnd",
       "texts": [
-        "Don’t worry,you can do it!"
+        "Santai, kamu pasti bisa!"
       ],
       "title": ""
     },
@@ -1580,7 +1580,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Clearing tasks unlocks new features and Hatsuboshi Commu, as well as rewards like Producer Exp."
+        "Menyelesaikan task bakal buka fitur baru dan Hatsuboshi Commu, plus hadiah kayak Producer Exp."
       ],
       "title": ""
     },
@@ -1593,8 +1593,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "By sending idols to work, you can earn various rewards.\n",
-        "Work can sometimes result in great success, increasing reward amounts. Idols in Good Shape always achieve great success."
+        "Dengan ngirim idol buat kerja, kamu bisa bisa berbagai reward.\n",
+        "Work kadang bisa hasilin great success yang nambah jumlah reward. Idol dengan Good Shape selalu great success."
       ],
       "title": ""
     },
@@ -1607,7 +1607,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "When you awaken the talents of produced idols, initial P-items and lesson bonuses are Upgraded."
+        "Saat kamu bangkitin bakat idol yang di-Produce, P-Item awal dan bonus Lesson di-Upgrade."
       ],
       "title": ""
     },
@@ -1631,10 +1631,10 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "You can compete against producers nationwide.\nIn contests, you use parameters, skill cards, and P-items linked to Memories obtained from production.\n",
-        "Compete on stage and aim for higher scores. The producer with the most stage wins emerges victorious.\n",
-        "Contests have grades, with higher rankings leading to promotion. Higher grades offer better rewards.\n",
-        "Collect contest medals to exchange for luxurious rewards at the item shop."
+        "Kamu bisa bersaing dengan Producer dari seluruh negeri.\nDi Contest, kamu pakai Param, Skill Card, dan P-Item yang terikat ke Memory hasil Produce.\n",
+        "Bersaing di Stage dan incar skor lebih tinggi. Producer dengan kemenangan Stage terbanyak yang menang.\n",
+        "Contest punya Grade, ranking lebih tinggi bikin naik Grade. Grade lebih tinggi nawarin reward lebih bagus.\n",
+        "Kumpulkan medali Contest buat ditukar dengan reward mewah di item shop."
       ],
       "title": ""
     },
@@ -1647,7 +1647,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Lower",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "To participate in a contest, assemble a unit."
+        "Buat ikut Contest, susun dulu unit-nya."
       ],
       "title": ""
     },
@@ -1660,7 +1660,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "You can use the [Auto] feature to assemble your unit quickly."
+        "Kamu bisa pakai fitur [Auto] buat nyusun unit dengan cepat."
       ],
       "title": ""
     },
@@ -1673,7 +1673,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "You can use the [Auto] feature to assemble your unit quickly."
+        "Kamu bisa pakai fitur [Auto] buat nyusun unit dengan cepat."
       ],
       "title": ""
     },
@@ -1697,9 +1697,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Memories have plans set for each stage, dictating how they can be assembled. ",
-        "Main and sub Memories are assignable. The same idol’s Memories can be used in both. ",
-        "Main Memories reflect all their stats in performance matches, while sub Memories reflect only part of them."
+        "Memory punya Plan yang diatur buat tiap Stage, nentuin gimana mereka bisa disusun. ",
+        "Memory utama dan sub bisa dipasang. Memory idol yang sama bisa dipakai di keduanya. ",
+        "Memory utama nampilin semua stat-nya di performance match, sedangkan Memory sub cuma sebagian."
       ],
       "title": ""
     },
@@ -1712,7 +1712,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Let’s head back and join the contest!"
+        "Ayo balik dan ikut Contest-nya!"
       ],
       "title": ""
     },
@@ -1725,7 +1725,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "In the Coin Gacha, you can use coins obtained during production to draw for rewards like support cards and training items."
+        "Di Coin Gacha, kamu bisa pakai coin yang didapat selama Produce buat draw reward kayak Support Card dan item latihan."
       ],
       "title": ""
     },
@@ -1738,7 +1738,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Money accumulates over time and can be collected. The amount increases with your Producer Level, along with storage limits."
+        "Uang menumpuk seiring waktu dan bisa dikumpulkan. Jumlahnya naik sesuai Producer Level, bareng batas penyimpanannya."
       ],
       "title": ""
     },
@@ -1751,7 +1751,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Mission Pass rewards are earned as Mission Pass Points accumulate, obtainable through daily and weekly missions."
+        "Reward Mission Pass didapat saat Mission Pass Point terkumpul, bisa diperoleh lewat mission harian dan mingguan."
       ],
       "title": ""
     },
@@ -1764,7 +1764,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "In your profile, set support cards and Memories that other producers can rent. Earn Friend Coins based on rental usage."
+        "Di profil, atur Support Card dan Memory yang bisa dipinjam Producer lain. Bisa Friend Coin sesuai pemakaian pinjaman."
       ],
       "title": ""
     },
@@ -1777,7 +1777,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        " You can create your own original business card and share its image on social media. Not only can you customize your profile, but you can also display images of your assigned idols, support cards, and photos.\n※SNS sharing is not available in the DMM GAMES version."
+        " Kamu bisa bikin business card original sendiri dan bagikan gambarnya di media sosial. Kamu gak cuma bisa kustomisasi profil, tapi juga nampilin gambar idol jatahmu, Support Card, dan foto.\n※Berbagi di SNS gak tersedia di versi DMM GAMES."
       ],
       "title": ""
     },
@@ -1790,7 +1790,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "The Friend menu allows you to view followed and follower producers. Rented support cards and Memories can be used during production."
+        "Menu Friend bikin kamu bisa liat Producer yang kamu follow dan yang follow kamu. Support Card dan Memory yang dipinjam bisa dipakai selama Produce."
       ],
       "title": ""
     },
@@ -1803,9 +1803,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Achievements can be obtained by meeting various conditions. Since you can earn rewards such as experience points for raising Producer Lv, actively collect achievements!  ",
-        "When the stars you earn from obtaining achievements reach a certain number, you can obtain a Master Achievement. Master Achievements rank up according to the number of stars you have earned, granting you rewards.  ",
-        "True End Achievements can be obtained by reaching the True End. Acquiring a True End Achievement will increase your idol’s parameters.  \n"
+        "Achievement bisa didapat dengan memenuhi berbagai syarat. Karena kamu bisa bisa reward kayak experience point buat naikin Producer Lv, kumpulkan achievement secara aktif!  ",
+        "Saat bintang yang kamu bisa dari achievement mencapai jumlah tertentu, kamu bisa bisa Master Achievement. Master Achievement naik rank sesuai jumlah bintang yang kamu kumpulkan dan ngasih reward.  ",
+        "True End Achievement bisa didapat dengan mencapai True End. Mendapatkan True End Achievement bakal naikin Param idol kamu.  \n"
       ],
       "title": ""
     },
@@ -1818,7 +1818,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Training your produced idol strengthens their initial skill cards and parameters, making production more advantageous. Additionally, the produced idol's image will be unlocked."
+        "Melatih idol yang kamu Produce nguatin Skill Card awal dan Param mereka, bikin Produce lebih menguntungkan. Selain itu, gambar idol yang di-Produce bakal kebuka."
       ],
       "title": ""
     },
@@ -1831,8 +1831,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Leveling up support cards unlocks support abilities and support events. Support abilities are also Upgraded with higher levels. ",
-        "When a support card is limit-broken, its maximum level increases."
+        "Naikin level Support Card membuka support ability dan support event. Support ability juga di-Upgrade seiring level naik. ",
+        "Saat Support Card di-limit break, level maksimalnya naik."
       ],
       "title": ""
     },
@@ -1856,8 +1856,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "In a Circle, you can connect with producers across the country. ",
-        "In a Circle, you can request training items from members, receive donated items, and earn Friend Coins by donating items yourself."
+        "Di Circle, kamu bisa terhubung dengan Producer dari seluruh negeri. ",
+        "Di Circle, kamu bisa minta item latihan dari anggota, menerima item donasi, dan bisa Friend Coin dengan berdonasi item sendiri."
       ],
       "title": ""
     },
@@ -1925,12 +1925,12 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        " Custom business cards can be created from [Business Card > Create New > Custom Business Card]. ",
+        " Kartu nama custom bisa dibikin dari [Kartu Nama > Bikin Baru > Kartu Nama Custom]. ",
         " While template business cards could only specify a background, custom business cards allow multiple specifications. ",
-        " Animated business cards can be created by recording a P Live video and setting a specified part of the recorded video as the business card. You can trim the video within a specified duration and set it accordingly. ",
-        " Custom business cards allow for various edits. Create your own unique business card! You can check the operation method from the icon at the top left of the custom business card screen. ",
-        " The content currently in use for a custom business card can be checked in the layer window. You can use up to 100 layers. ",
-        " When shared on social media, other producers can directly access your profile in Gakuen Idolmaster from the shared SNS link.\n※This feature is not available in the DMM GAMES version."
+        " Animated business card bisa dibuat dengan merekam video P Live dan nyetel bagian tertentu dari video rekaman itu sebagai business card. Kamu bisa motong videonya dalam durasi tertentu dan mengaturnya. ",
+        " Custom business card bisa diedit macam-macam. Bikin business card unikmu sendiri! Kamu bisa cek cara pengoperasiannya dari ikon di kiri atas layar custom business card. ",
+        " Konten yang lagi dipakai buat custom business card bisa dicek di layer window. Kamu bisa pakai sampai 100 layer. ",
+        " Saat dibagikan di media sosial, Producer lain bisa langsung akses profil kamu di Gakuen Idolmaster dari link SNS yang dibagikan.\n※Fitur ini gak tersedia di versi DMM GAMES."
       ],
       "title": ""
     },
@@ -2032,7 +2032,7 @@
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
         "",
-        "Each produced idol has a specific [Plan]. Skill cards and P items available during production differ depending on the Plan."
+        "Tiap idol yang di-Produce punya [Plan] khusus. Skill Card dan P-Item yang tersedia selama Produce beda tergantung Plan-nya."
       ],
       "title": ""
     },
@@ -2045,8 +2045,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Support cards are cards you can include in your production team. They trigger various effects to assist production. ",
-        "Support cards have types, which determine the parameters raised and effects triggered during production."
+        "Support Card itu kartu yang bisa kamu masukin ke tim Produce. Mereka memicu berbagai efek buat bantu Produce. ",
+        "Support Card punya tipe, yang nentuin Param yang naik dan efek yang terpicu selama Produce."
       ],
       "title": ""
     },
@@ -2059,7 +2059,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "For Memories, you can rent up to one Memory from friends or other producers. The number of rentals per day is limited."
+        "Buat Memory, kamu bisa minjam sampai satu Memory dari teman atau Producer lain. Jumlah pinjaman per hari dibatasi."
       ],
       "title": ""
     },
@@ -2072,10 +2072,10 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Lessons include Vocal, Dance, and Visual, which increase their respective parameters. Achieving lesson goals rewards you with skill cards or P drinks. ",
-        "In production, you can choose from various schedules. Select the most appropriate schedule for the situation. ",
-        "Special lessons before exams provide a bonus if goals are achieved, equally boosting Vocal, Dance, and Visual parameters. ",
-        "Before exams, stamina is automatically restored based on maximum stamina."
+        "Lesson terdiri dari Vocal, Dance, dan Visual, yang naikin Param masing-masing. Mencapai tujuan Lesson ngasih kamu Skill Card atau P-Drink. ",
+        "Di Produce, kamu bisa milih dari berbagai jadwal. Pilih jadwal yang paling pas buat situasinya. ",
+        "Lesson khusus sebelum Exam ngasih bonus kalo tujuannya tercapai, nguatin Param Vocal, Dance, dan Visual sama rata. ",
+        "Sebelum Exam, Stamina otomatis dipulihin sesuai Stamina maksimal."
       ],
       "title": ""
     },
@@ -2088,7 +2088,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Classes and outings have options that vary in effect. Check the costs and triggered effects to make situationally appropriate choices."
+        "Class dan Outing punya opsi yang efeknya beda-beda. Cek biaya dan efek yang terpicu biar pilihanmu pas sama situasi."
       ],
       "title": ""
     },
@@ -2101,7 +2101,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Choosing allowance grants skill cards, P-Points, and P drinks as rewards."
+        "Milih Tunjangan ngasih Skill Card, P-Poin, dan P-Drink sebagai hadiah."
       ],
       "title": ""
     },
@@ -2114,8 +2114,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "In consultations, you can exchange P-Points for skill cards or P drinks. The available items change each time. ",
-        "Using P drinks boosts parameters or restores stamina, but they can only be used during lessons or exams."
+        "Di Consultation, kamu bisa tukar P-Point dengan Skill Card atau P-Drink. Item yang tersedia berganti tiap kali. ",
+        "Pakai P-Drink naikin parameter atau mulihin Stamina, tapi cuma bisa dipakai selama Lesson atau Exam."
       ],
       "title": ""
     },
@@ -2128,7 +2128,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Effects that automatically activate when conditions are met during specified turns. Tap the icons displayed during lessons to check activation conditions."
+        "Efek yang otomatis aktif saat syaratnya terpenuhi di Turn tertentu. Ketuk ikon yang muncul selama Lesson buat cek syarat aktifnya."
       ],
       "title": ""
     },
@@ -2141,7 +2141,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Upper",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Tap here to check the details of support and troubles."
+        "Ketuk di sini buat cek detail support dan trouble."
       ],
       "title": ""
     },
@@ -2154,7 +2154,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Lower",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Review effect details and activation conditions to plan your strategy carefully!"
+        "Pelajari detail efek dan syarat aktifnya buat nyusun strategi dengan teliti!"
       ],
       "title": ""
     },
@@ -2167,7 +2167,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "If you max out parameters after clearing lesson goals, it results in a Perfect Lesson. Perfect Lessons end the session, and your remaining turns restore stamina."
+        "Kalo Param mentok setelah mencapai tujuan Lesson, hasilnya Perfect Lesson. Perfect Lesson mengakhiri sesi, dan sisa Turn kamu memulihkan Stamina."
       ],
       "title": ""
     },
@@ -2180,8 +2180,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "True End is a special ending viewable by achieving specific achievements and ranking first in the final exam. ",
-        "Tap [True End Conditions] to check the necessary achievements for True End."
+        "True End itu ending spesial yang bisa diliat dengan mencapai achievement tertentu dan ranking 1 di Final Exam. ",
+        "Ketuk [True End Conditions] buat cek achievement yang dibutuhin buat True End."
       ],
       "title": ""
     },
@@ -2194,7 +2194,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "The [Pro] difficulty has been unlocked. [Pro] difficulty increases idol parameters more easily, but the challenge level is higher."
+        "Difficulty [Pro] udah kebuka. Difficulty [Pro] lebih gampang naikin Param idol, tapi tantangannya lebih tinggi."
       ],
       "title": ""
     },
@@ -2207,7 +2207,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Skill cards can be customized using P-Points. Customized upgrades the effects of skill cards. Only one card can be costumized per consultation, and the required P-Points increase with each costumization."
+        "Skill Card bisa dikustomisasi pakai P-Point. Kustomisasi nge-Upgrade efek Skill Card. Cuma satu kartu yang bisa dikustomisasi per Consultation, dan P-Point yang dibutuhin naik tiap kustomisasi."
       ],
       "title": ""
     },
@@ -2220,7 +2220,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Skill cards can be deleted using P-Points. Deleted cards are removed from your collection. Only one card can be deleted per consultation, and the required P-Points increase with each deletion."
+        "Skill Card bisa dihapus pakai P-Point. Kartu yang dihapus hilang dari koleksimu. Cuma satu kartu yang bisa dihapus per Consultation, dan P-Point yang dibutuhin naik tiap penghapusan."
       ],
       "title": ""
     },
@@ -2233,9 +2233,9 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "The [Master] difficulty has been unlocked. [Master] difficulty is more challenging than [Pro] but increases idol parameters even further. Only idols with a Bond Lv of 10 or higher can attempt this. ",
-        "Challenge P items can be selected before starting production in [Master] difficulty. They increase the PERFECT cap for lessons and SP lessons. ",
-        "Up to three Challenge P items can be unlocked for each idol by meeting specific conditions and can be chosen accordingly."
+        "Difficulty [Master] udah kebuka. Difficulty [Master] lebih menantang dari [Pro] tapi naikin Param idol lebih jauh lagi. Cuma idol dengan Bond Lv 10 atau lebih yang bisa nyoba ini. ",
+        "Challenge P-Item bisa dipilih sebelum mulai Produce di difficulty [Master]. Itu naikin batas PERFECT buat Lesson dan Lesson SP. ",
+        "Sampai tiga Challenge P-Item bisa dibuka buat tiap idol dengan memenuhi syarat tertentu dan bisa dipilih sesuai itu."
       ],
       "title": ""
     },
@@ -2391,7 +2391,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "You can now unlock and enhance H.I.F Bonuses.\nLet's give it a try!"
+        "Sekarang kamu bisa buka dan nguatin H.I.F Bonus.\nAyo coba!"
       ],
       "title": ""
     },
@@ -2415,7 +2415,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Top",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Let's unlock one of these Bonus Panels"
+        "Ayo buka salah satu Bonus Panel ini"
       ],
       "title": ""
     },
@@ -2439,7 +2439,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Top",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "Now that an H.I.F Bonus has been unlocked, parameter increases and in-produce effects will activate"
+        "Karena H.I.F Bonus udah kebuka, kenaikan Param dan efek di dalam Produce bakal aktif"
       ],
       "title": ""
     },
@@ -2452,7 +2452,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Top",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        "By unlocking and enhancing H.I.F Bonuses, you'll be able to progress through H.I.F more advantageously!"
+        "Dengan membuka dan nguatin H.I.F Bonus, kamu bisa jalanin H.I.F lebih menguntungkan!"
       ],
       "title": ""
     },
@@ -2564,7 +2564,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [],
-      "title": "Kunio Juo's Idol Intensive Month 〜Twinkling of the Stars〜"
+      "title": "Bulan Intensif Idol Kunio Juo 〜Twinkling of the Stars〜"
     },
     {
       "tutorialType": "TutorialType_StoryEvent",
@@ -2630,8 +2630,8 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
-        " The “Master” difficulty for “N.I.A” has been unlocked.\nIt is more difficult than “Pro,” but parameters increase more easily, and fan votes are easier to gather.\nOnly idols who have reached Bond Lv 20 can attempt it. ",
-        " Challenge P Items are P Items that can be selected before starting Produce on “Master” difficulty.\nTheir effects increase the amount of parameters gained from the Audition Bonus when clearing auditions.\n"
+        " Difficulty “Master” buat “N.I.A” udah kebuka.\nIni lebih sulit dari “Pro”, tapi Param lebih gampang naik, dan fan vote lebih gampang dikumpulkan.\nCuma idol yang udah mencapai Bond Lv 20 yang bisa nyoba. ",
+        " Challenge P-Item itu P-Item yang bisa dipilih sebelum mulai Produce di difficulty “Master”.\nEfeknya nambah jumlah Param yang didapat dari Audition Bonus saat menyelesaikan Audition.\n"
       ],
       "title": "N.I.A Master"
     },
@@ -2688,7 +2688,7 @@
       "navigationPositionType": "TutorialNavigationPositionType_Unknown",
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [],
-      "title": "Skill Card Switch"
+      "title": "Ganti Skill Card"
     },
     {
       "tutorialType": "TutorialType_CompetitionPreOpen",
@@ -2700,7 +2700,7 @@
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [
         "",
-        " Select one stage and perform.\nUp to three idols can participate in a relay-style performance,\nand you compete for the highest score based on the total score earned.\n\n※The number of idols you can use changes depending on the Grade."
+        " Pilih satu Stage dan tampil.\nSampai tiga idol bisa ikut dalam performance relay,\ndan kamu bersaing buat skor tertinggi berdasarkan total skor yang didapat.\n\n※Jumlah idol yang bisa kamu pakai beda tergantung Grade."
       ],
       "title": ""
     },

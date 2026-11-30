@@ -47,7 +47,7 @@
     },
     {
       "id": "memory_tag_11",
-      "defaultName": "P-Points"
+      "defaultName": "P-Point"
     },
     {
       "id": "memory_tag_12",
@@ -79,7 +79,7 @@
     },
     {
       "id": "memory_tag_19",
-      "defaultName": "Reduced ST usage "
+      "defaultName": "Konsumsi ST Berkurang "
     },
     {
       "id": "memory_tag_20",
@@ -91,7 +91,7 @@
     },
     {
       "id": "memory_tag_22",
-      "defaultName": "Confident"
+      "defaultName": "Pede"
     },
     {
       "id": "memory_tag_23",
@@ -99,7 +99,7 @@
     },
     {
       "id": "memory_tag_24",
-      "defaultName": "Growth Effect"
+      "defaultName": "Efek Pertumbuhan"
     }
   ]
 }
